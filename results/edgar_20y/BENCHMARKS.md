@@ -2,8 +2,8 @@
 
 Two machines were used (details in `docs/ENVIRONMENT.md`):
 
-1. **Machine A**, a 2-core Linux machine without Docker (15 Nov 2026): batch (section 1), file-source streaming (section 2b) and dashboard queries (section 3).
-2. **Machine B**, a laptop running the full Docker Compose stack (29 Nov 2026): streaming through Kafka and the Kafka restart test (sections 2a and 2c).
+1. **Machine A**, a 2-core Linux machine without Docker (15 Nov 2026): batch (section 1), file-source streaming (section 2b) and statistics queries to PostgreSQL (section 3).
+2. **Machine B**, a laptop running the full Docker Compose stack (29 Nov 2026): the batch on 1–8 cores (section 1b) and all Kafka runs (sections 2a, 2c and 2e–2h).
 
 The model and runners are the same on both. Charts: `charts/` (made by `charts/make_charts.py`).
 
@@ -26,7 +26,7 @@ Medians of 3 runs; the spread between runs was at most 2.3 s.
    - pandas: about 2 s fixed cost plus 6.0 s per 10,000 filings
    - Spark on 2 cores: about 19 s fixed cost (start-up and task scheduling) plus 4.0 s per 10,000 filings
    - Spark on 1 core: about 20 s fixed cost plus 6.4 s per 10,000 filings
-3. **Estimated** break-even for Spark on 2 cores is around 83,000 filings, about 1.5× the 20-year data (55,716 filings). This is an extrapolation, not a measurement.
+3. **Estimated** break-even for Spark on 2 cores is around 80,000–85,000 filings, about 1.5× the 20-year data (55,716 filings). This is an extrapolation, not a measurement.
 4. Going from 1 to 2 cores makes Spark 1.36× faster on 20 years (55.7 s to 41.0 s). On 1 core Spark never catches pandas: it has the same per-filing cost plus the start-up.
 5. Spark uses 5–7× more memory than pandas here (the JVM plus Python workers).
 
@@ -65,7 +65,7 @@ How latency is measured, for every run below:
 | 100 / s | 10 s | 3,000 | 5.3 s (5.26–5.70) | 10.2 s | 11.4 s | 80.2 / s | all |
 
 1. With 1-second batches, the typical alert lands in about 1 second and the slow end stays near 3 seconds, including at 1,000 filing items per second. All of EDGAR files roughly 1,300 8-Ks a week (our 229 companies about 50), far below these rates.
-2. The runs are short: at 1,000 per second each run sends 10,000 filings in 10 seconds, and the measured rate is 831–870 alerts per second. Part of the gap is the last batch finishing after sending stops (the 100/s runs measure 94–96/s for the same reason), the sustained run in 2e shows the job keeps up.
+2. The runs are short: at 1,000 per second each run sends 10,000 items in 10 seconds, and the measured rate is 831–870 alerts per second. Part of the gap is the last batch finishing after sending stops (the 100/s runs measure 94–96/s for the same reason); the sustained run in 2e shows the job keeps up.
 3. The batch interval, not the load, sets the delay: 10-second batches give about 5 s typical and 10 s at the slow end.
 4. Every message produced exactly one alert in all 12 runs (`sent = unique_received`).
 
@@ -86,19 +86,19 @@ The two sources were measured on different machines, so the gap between them (Ka
 
 `make benchmark-restart`. Result: `bench-kafka/restart-test.json`.
 
-1. 3,000 filings sent through Kafka at 100 per second.
+1. 3,000 filing items sent through Kafka at 100 per second.
 2. After 12 s the stream job was killed with SIGKILL, with 1,159 alerts stored.
 3. It was restarted on the same checkpoint while the producer kept sending.
 4. Final count: **3,000 alerts, 3,000 unique, 0 lost, 0 duplicated.**
-5. The stream logs show 1,159 records processed before the kill (batches 0–10) and 1,841 after (batches 11–15), exactly 3,000. The kill fell between two batches, so no filing was processed twice in this run: it shows that nothing is lost. That a replayed batch is absorbed by the unique key (accession_no, item_code) with `ON CONFLICT DO NOTHING` is shown by the integration test `test_replay_and_retry_are_idempotent`, which writes the same batch twice through the stream's write path against PostgreSQL.
+5. The stream logs show 1,159 records processed before the kill (batches 0–10) and 1,841 after (batches 11–15), exactly 3,000. The kill fell between two batches, so no item was processed twice in this run: it shows that nothing is lost. That a replayed batch is absorbed by the unique key (accession_no, item_code) with `ON CONFLICT DO NOTHING` is shown by the integration test `test_replay_and_retry_are_idempotent`, which writes the same batch twice through the stream's write path against PostgreSQL.
 
 ### 2e. Sustained 1,000 per second through Kafka (Machine B)
 
 `make benchmark-sustained` (`--plan 1000:1:75000 --repeats 1`), 29 Nov 2026. Raw: `bench-kafka-sustained/`.
 
-75,000 real filings sent at 1,000 per second for 75 s, one-second trigger. All 75,000 produced exactly one alert. Overall: p50 0.94 s, p95 1.50 s, max 3.43 s, 970 alerts/s over the run including start-up and the final batch. Latency by 15-second slice of the run:
+75,000 real filing items sent at 1,000 per second for 75 s, one-second trigger. All 75,000 produced exactly one alert. Overall: p50 0.94 s, p95 1.50 s, max 3.43 s, 970 alerts/s over the run including start-up and the final batch. Latency by 15-second slice of the run:
 
-| Seconds | Filings | p50 | p95 | Max |
+| Seconds | Items | p50 | p95 | Max |
 |---|---|---|---|---|
 | 0–15 | 15,000 | 0.99 s | 3.00 s | 3.43 s |
 | 15–30 | 15,000 | 0.88 s | 1.36 s | 1.64 s |
@@ -106,13 +106,13 @@ The two sources were measured on different machines, so the gap between them (Ka
 | 45–60 | 15,000 | 0.91 s | 1.39 s | 1.56 s |
 | 60–75 | 15,000 | 0.99 s | 1.51 s | 2.33 s |
 
-Latency does not grow after warm-up, and the last alert was stored 2.2 s after the last filing was sent, so the stream keeps up with 1,000 per second on this laptop.
+Latency does not grow after warm-up, and the last alert was stored 2.2 s after the last item was sent, so the stream keeps up with 1,000 per second on this laptop.
 
 ### 2f. Duplicate test through Kafka (Machine B)
 
 `make benchmark-duplicate`, 29 Nov 2026. Result: `bench-kafka/duplicate-test.json`.
 
-The same 1,000 filings were sent through Kafka twice (100 per second, the stream running throughout). The stream's log counts 2,000 records processed; the alerts table held 1,000 alerts after round 1 and still 1,000 after round 2. All 1,000 repeats were absorbed by the unique key: 0 stored twice, 0 lost.
+The same 1,000 filing items were sent through Kafka twice (100 per second, the stream running throughout). The stream's log counts 2,000 records processed; the alerts table held 1,000 alerts after round 1 and still 1,000 after round 2. All 1,000 repeats were absorbed by the unique key: 0 stored twice, 0 lost.
 
 ### 2g. Ten random kills through Kafka (Machine B)
 
@@ -120,11 +120,11 @@ The same 1,000 filings were sent through Kafka twice (100 per second, the stream
 
 15,000 items sent at 100 per second; the stream was killed with SIGKILL ten times at random intervals of 3–8 s and restarted on the same checkpoint each time. Final: 15,000 alerts, 15,000 unique, 0 lost, 0 duplicated. At every kill the stored alerts equalled the records already logged as processed (`kills` in the JSON), and the logged records total 15,000: all ten kills fell between batches, so no batch was replayed. Each batch finishes in a small part of its one-second interval. Together with the single kill in 2c, 11 kills, none mid-batch: these runs show that nothing is lost after a crash; absorption of a replayed batch is shown by the duplicate test (2f) and `test_replay_and_retry_are_idempotent`.
 
-### 2d. End-to-end check (Machine B)
+### 2h. End-to-end check (Machine B)
 
 With the full stack running, 10 recent real filings were sent through Kafka (the same two steps as `make replay-recent`: `scripts.make_recent_replay`, then `ingest.producer --kafka`); 10 alerts were stored (`../laptop-run/live-path-through-kafka.log`).
 
-## 3. Dashboard queries: precomputed vs computed on demand
+## 3. Statistics requests to PostgreSQL (E4): precomputed vs computed on demand
 
 `python -m bench.queries --users 1 10 50 --requests 300` (3 runs)
 
@@ -147,4 +147,4 @@ Medians of 3 runs. Precomputing cuts slow-end time by 38–65% and serves 1.6–
 1. They ran on single machines, not a cluster. Spark's advantage is meant to come from many machines, which we did not test.
 2. Kafka ran as one broker with 4 partitions and no replication, inside Docker on a laptop. A production deployment would use several brokers.
 3. There were 3 repetitions per setting. The run-to-run spread is reported, but there's no formal confidence interval.
-4. The break-even point (about 83,000 filings) is a straight-line estimate beyond the data we measured.
+4. The break-even point (about 80,000–85,000 filings on Machine A) is a straight-line estimate beyond the data we measured.

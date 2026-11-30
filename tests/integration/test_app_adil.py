@@ -1,5 +1,4 @@
 """Dashboard: every page renders without errors, offline (no database)."""
-import os
 from pathlib import Path
 
 import pytest

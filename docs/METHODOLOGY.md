@@ -27,7 +27,7 @@ The market can react to a filing only once it is public during trading hours.
 
 Half-day closes (13:00) are treated as 16:00, so a filing accepted between 13:00 and 16:00 on a half-day gets that day as day 0, one day early (a few days a year). `day0_from_session` handles sources that already supply trading-session fields; it is kept and tested but not used for `data/edgar_20y`.
 
-Example: Alphabet's results were accepted after the close on 29 Oct 2026, so day 0 is 30 Oct 2026.
+Example: Alphabet's results were accepted at 16:01 New York time on Wednesday 28 Oct 2026, after the close, so day 0 is Thursday 29 Oct 2026.
 
 ## 3. Reactions
 
@@ -64,15 +64,15 @@ The intervals assume independent cases. Filings by the same company, or in the s
 
 1. **Usual move** for a kind of news: the median $|CAR[0,5]|$ of past cases (3.5% for results filings). The median is used on screen because one extreme case cannot distort it; the report's tables use the mean $|CAR|$ from the statistics table.
 2. **How unusual a move is:** the share of past cases of the same kind with a smaller $|CAR|$ in the same window. Example: Alphabet's results were accepted at 16:01 New York time on 28 Oct 2026, so day 0 is 29 Oct; its CAR[0,1] of −11.9% (known after the close on 30 Oct) was larger in size than 95% of the 18,046 earlier results filings whose one-month window had finished by 30 Oct.
-4. **Filing titles:** results filings are labelled with the month they were reported (for example "reported Oct 2026"), not a fiscal quarter, because fiscal years differ by company.
-3. **No look-ahead:** for a chosen date, past cases include only filings whose one-month window had finished by that date, and a filing's own reaction uses prices only up to that date. A test checks this.
+3. **Filing titles:** results filings are labelled with the month they were reported (for example "reported Oct 2026"), not a fiscal quarter, because fiscal years differ by company.
+4. **No look-ahead:** for a chosen date, past cases include only filings whose one-month window had finished by that date, and a filing's own reaction uses prices only up to that date. A test checks this.
 
 ## 6. Raw price changes vs market-adjusted (Q3)
 
 `python -m bench.raw_vs_adjusted` reruns the same pipeline with SPY held flat, which gives raw price changes, and compares them with the adjusted results (`results/edgar_20y/raw_vs_adjusted.csv`):
 
-1. Over one month, raw changes overstate the average reaction 2.1 to 5.8 times for the eight largest kinds of news, and show the stock rising after 59–60% of filings, against 50–54% after adjustment. The difference is the market's general rise from 2005 to 2026.
-2. The raw mean exceeds the adjusted mean by 0.9–1.1 percentage points for each of these kinds, close to SPY's average one-month return over the period (1.0%).
+1. Over one month, raw changes overstate the average reaction about 2 to 6 times for the eight largest kinds of news, and show the stock rising after 59–60% of filings, against 50–54% after adjustment. The difference is the market's general rise from 2005 to 2026.
+2. The raw mean exceeds the adjusted mean by 0.8–1.4 percentage points for each of these kinds, close to SPY's average one-month return over the period (1.0%).
 3. The spread (standard deviation) is lower after adjustment in 72 of the 81 groups, and in all 24 groups with at least 1,000 cases. This is largely expected, since stocks move with the market.
 
 ## 7. Published context

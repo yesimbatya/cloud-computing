@@ -37,8 +37,8 @@ fig,ax=plt.subplots(figsize=(10,5.6)); style(ax)
 bars(ax,labels,[("Typical (median)",[sg.loc[k,"visible_p50_ms"] for k in keys],C1,"{:.1f} s"),
                 ("Slow end (95th percentile)",[sg.loc[k,"visible_p95_ms"] for k in keys],C2,"{:.1f} s")],width=.34)
 ax.set_ylabel("Seconds from filing sent to alert in database")
-ax.set_title("Alerts land in 2–3 s even at 1,000 filings/s; the batch interval sets the delay",loc="left",fontsize=15,fontweight="bold")
-ax.legend(frameon=False,loc="upper left"); fig.text(0.01,0.01,"Spark Structured Streaming, file source (not Kafka), real filings replayed; median of 3 runs; every filing arrived exactly once.",fontsize=9.5,color=INK2)
+ax.set_title("Alerts land in 2–3 s even at 1,000 items/s; the batch interval sets the delay",loc="left",fontsize=15,fontweight="bold")
+ax.legend(frameon=False,loc="upper left"); fig.text(0.01,0.01,"Spark Structured Streaming, file source (not Kafka), real filing items replayed; median of 3 runs; every item produced exactly one alert.",fontsize=9.5,color=INK2)
 fig.tight_layout(rect=(0,.03,1,1)); fig.savefig(R+"charts/stream_latency.png",dpi=200)
 # 3 queries
 q=pd.concat([pd.read_csv(f) for f in glob.glob(R+"bench-queries/e4-r*.csv")]).groupby(["users","mode"]).median(numeric_only=True)
@@ -59,5 +59,5 @@ bars(ax,labels,[("Typical (median)",[kg.loc[kk,"visible_p50_ms"] for kk in keys]
                 ("Slow end (95th percentile)",[kg.loc[kk,"visible_p95_ms"] for kk in keys],C2,"{:.1f} s")],width=.34)
 ax.set_ylabel("Seconds from filing sent to alert in database")
 ax.set_title("Through Kafka, alerts land in about 1 s typically, 3 s at the slow end",loc="left",fontsize=15,fontweight="bold")
-ax.legend(frameon=False,loc="upper left"); fig.text(0.01,0.01,"Kafka 3.9 -> Spark Structured Streaming -> PostgreSQL, Docker on a laptop; median of 3 runs; every filing arrived once.",fontsize=9.5,color=INK2)
+ax.legend(frameon=False,loc="upper left"); fig.text(0.01,0.01,"Kafka 3.9 -> Spark Structured Streaming -> PostgreSQL, Docker on a laptop; median of 3 runs; every item produced exactly one alert.",fontsize=9.5,color=INK2)
 fig.tight_layout(rect=(0,.03,1,1)); fig.savefig(R+"charts/kafka_latency.png",dpi=200)

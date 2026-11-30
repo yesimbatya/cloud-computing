@@ -2,7 +2,7 @@
 
 COMP4651 Cloud Computing and Big Data Systems, HKUST, Fall 2026 · Group 9 · Wide route
 
-When a US company files a Form 8-K (quarterly results, a new CEO, a major deal), its share price often moves the next day. This system measures the market-adjusted reaction to every 8-K filed by 300 large US companies since 2005 (60,792 filings), and puts each new filing in that context within seconds: "filings like this usually move a stock ±3.5% in a week; this one moved more than 19 in 20 past cases".
+When a US company files a Form 8-K (quarterly results, a new CEO, a major deal), its share price often moves the next day. This system measures the market-adjusted reaction to every 8-K filed since 2005 by 300 large US-listed companies (60,792 filings from the 229 that file 8-Ks; the other 71 are foreign companies that report on Form 6-K), and puts each new filing in that context within seconds: "filings like this usually move a stock ±3.5% in a week; this one moved more than 19 in 20 past cases".
 
 ![Dashboard](docs/screenshots/2-overview.png)
 
@@ -22,7 +22,7 @@ flowchart LR
     C --> G["Streamlit dashboard<br/>localhost:8501"]
 ```
 
-The stream never recalculates history: it looks up the stored statistics for the filing's kind of news, so an alert takes about two seconds.
+The stream never recalculates history: it looks up the stored statistics for the filing's kind of news, so an alert is stored about one second after a filing enters Kafka.
 
 | Technology | Role |
 |---|---|
@@ -86,14 +86,14 @@ All results come from `data/edgar_20y` (frozen on 15 Nov 2026). Integration test
 | `make robustness` | `results/edgar_20y/robustness.json`, `robustness.csv` | Q1: CAR recomputed from raw prices for 500 random reactions (all match); Q2: item overlap with results filings, single-item statistics, company-clustered t |
 | `python -m bench.raw_vs_adjusted` | `results/edgar_20y/raw_vs_adjusted.csv` | Q3: raw price changes vs market-adjusted reactions |
 | `make benchmark-batch` | `results/edgar_20y/bench-batch/measurements.csv` | E1: pandas vs Spark (1 and 2 cores) on 1, 5 and 20 years |
-| `make benchmark-stream` | `results/edgar_20y/bench-kafka/measurements.csv` | E3: through Kafka with 1-s batches, typical latency 0.9–1.4 s and slow end (p95) at most 3.1 s at up to 1,000 filings/s; every filing arrived once |
+| `make benchmark-stream` | `results/edgar_20y/bench-kafka/measurements.csv` | E3: through Kafka with 1-s batches, typical latency 0.9–1.4 s and slow end (p95) at most 3.1 s at up to 1,000 filing items/s; every item produced exactly one alert |
 | `make benchmark-restart` | `results/edgar_20y/bench-kafka/restart-test.json` | E3: stream killed after 1,159 of 3,000 alerts and restarted: 3,000 alerts, 0 lost, 0 duplicated |
-| `make benchmark-sustained` | `results/edgar_20y/bench-kafka-sustained/measurements.csv` | E3: 75,000 filings at 1,000/s for 75 s: p50 0.94 s, p95 1.50 s, no growing backlog |
-| `make benchmark-duplicate` | `results/edgar_20y/bench-kafka/duplicate-test.json` | E3: same 1,000 filings sent twice: 2,000 processed, 1,000 alerts stored |
+| `make benchmark-sustained` | `results/edgar_20y/bench-kafka-sustained/measurements.csv` | E3: 75,000 filing items at 1,000/s for 75 s: p50 0.94 s, p95 1.50 s, no growing backlog |
+| `make benchmark-duplicate` | `results/edgar_20y/bench-kafka/duplicate-test.json` | E3: same 1,000 filing items sent twice: 2,000 processed, 1,000 alerts stored |
 | `make benchmark-cores` | `results/edgar_20y/bench-batch-laptop/measurements.csv` | E2: Spark on 1–8 cores; on 20 years 8-core Spark 18.6 s vs pandas 27.8 s |
 | `make benchmark-kills` | `results/edgar_20y/bench-kafka/restart-test-10-kills.json` | E3: ten random kills, 15,000 of 15,000 alerts, 0 lost, 0 duplicated (all kills fell between batches) |
 | `make benchmark-stream-files` | `results/edgar_20y/bench-stream/measurements.csv` | E3 without Kafka (Spark file source), for comparison |
-| `make benchmark-queries` | `results/edgar_20y/bench-queries/e4-r*.csv` | E4: dashboard queries, precomputed vs on demand, 1/10/50 users |
+| `make benchmark-queries` | `results/edgar_20y/bench-queries/e4-r*.csv` | E4: statistics requests to PostgreSQL, precomputed vs on demand, 1/10/50 users |
 | `make test` | `results/final-tests.txt` | 101 tests passed, 0 skipped |
 | `make charts` | `results/edgar_20y/charts/*.png` | Charts drawn from the CSV files above |
 
@@ -132,7 +132,7 @@ Without PostgreSQL the integration tests are skipped, and `-rs` lists them.
 
 ## Known limitations
 
-1. **One machine:** Spark runs in local mode on one computer; we did not measure a multi-node cluster.
+1. **Single machines:** Spark runs in local mode (up to 8 cores); we did not measure a multi-node cluster or a cloud deployment.
 2. **Survivorship bias:** today's 300 large companies and their current tickers.
 3. **Simple market adjustment:** stock return minus SPY return (no per-stock beta).
 4. **Daily prices:** no intraday reactions.

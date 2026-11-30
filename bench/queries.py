@@ -1,11 +1,10 @@
-"""E4: dashboard queries, precomputed statistics vs the same aggregates computed on demand.
+"""E4: statistics queries to PostgreSQL, precomputed statistics vs the same aggregates computed on demand.
 
 python -m bench.queries --users 1 10 50 --requests 300 --out results/edgar_20y/bench-queries/e4.csv
 Each request opens its own connection; the app cache is bypassed.
 """
 import argparse
 from concurrent.futures import ThreadPoolExecutor
-import json
 from pathlib import Path
 import time
 import numpy as np

@@ -1,5 +1,4 @@
 """Independent edge cases found during the November audit."""
-import math
 import pandas as pd
 import pytest
 from core.alerts import build_alerts

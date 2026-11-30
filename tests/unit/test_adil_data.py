@@ -4,7 +4,7 @@ import json
 import pandas as pd
 import pytest
 
-from app.adil.data import RECENT_DAYS, build_view, busy_dates, load_bundle, mark_alerts, resolve_as_of, with_arrivals
+from app.adil.data import build_view, busy_dates, load_bundle, mark_alerts, resolve_as_of, with_arrivals
 
 DEMO = "2026-10-30"  # Amazon, Exxon, Chevron, Starbucks results and a Meta deal that day
 

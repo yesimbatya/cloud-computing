@@ -65,10 +65,10 @@ robustness:     ## Q1/Q2: CAR recomputed from raw prices; item overlap; single-i
 benchmark-batch: ## E1: pandas vs Spark on the last 1/5/20 years, 3 repeats
 	$(RUN) python -m bench.batch --data $(DATA) --years 1 5 20 --cores 1 2 4 --partitions 16 --repeats 3 --out results/edgar_20y/bench-batch
 
-benchmark-queries: ## E4: dashboard queries, precomputed vs on demand, 1/10/50 users (after batch-real)
+benchmark-queries: ## E4: statistics queries, precomputed vs on demand, 1/10/50 users (after batch-real)
 	$(RUN) python -m bench.queries --users 1 10 50 --requests 300 --out results/edgar_20y/bench-queries/e4.csv
 
-benchmark-stream: ## E3: streaming through Kafka at 10/100/1,000 filings/s, 1 s and 10 s batches, 3 repeats
+benchmark-stream: ## E3: streaming through Kafka at 10/100/1,000 filing items/s, 1 s and 10 s batches, 3 repeats
 	docker compose up -d postgres kafka
 	docker compose stop stream
 	$(RUN) python -m bench.stream_matrix --source kafka --bootstrap kafka:19092 --data $(DATA) --repeats 3 --out results/edgar_20y/bench-kafka
@@ -91,7 +91,7 @@ benchmark-kills: ## E3: kill the stream ten times at random moments while 15,000
 	docker compose stop stream
 	$(RUN) python -m bench.stream_matrix --source kafka --bootstrap kafka:19092 --data $(DATA) --restart-test --kills 10 --restart-messages 15000 --out results/edgar_20y/bench-kafka
 
-benchmark-duplicate: ## E3: send the same 1,000 filings twice through Kafka; the second copy must be absorbed
+benchmark-duplicate: ## E3: send the same 1,000 filing items twice through Kafka; the second copy must be absorbed
 	docker compose up -d postgres kafka
 	docker compose stop stream
 	$(RUN) python -m bench.stream_matrix --source kafka --bootstrap kafka:19092 --data $(DATA) --duplicate-test --out results/edgar_20y/bench-kafka

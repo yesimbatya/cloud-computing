@@ -33,9 +33,9 @@ Line counts are from `wc -l` on 29 Nov 2026 and include blank lines.
 | `ingest/` | 3 | 288 | Replay producer (Kafka or files, fixed rate), live refresh from EDGAR, price download |
 | `storage/` | 2 | 147 | PostgreSQL schema and helpers (`COPY`, `ON CONFLICT DO NOTHING`), typed Parquet readers |
 | `app/` | 10 | 1,859 | Streamlit dashboard, view model with no look-ahead, custom chart components (JavaScript/CSS), offline HTML shell |
-| `bench/` | 6 | 641 | Experiments: correctness and independent recomputation (Q1), single-item robustness (Q2), raw vs adjusted (Q3), batch matrix (E1, E2), streaming matrix, sustained run, restart, ten-kill and duplicate tests (E3), query benchmark (E4) |
+| `bench/` | 6 | 640 | Experiments: correctness and independent recomputation (Q1), single-item robustness (Q2), raw vs adjusted (Q3), batch matrix (E1, E2), streaming matrix, sustained run, restart, ten-kill and duplicate tests (E3), query benchmark (E4) |
 | `scripts/` | 4 | 430 | Dataset builder from SEC EDGAR and Yahoo, recent-filings replay cut, synthetic test data, offline HTML build |
-| `tests/` | 20 | 967 | 101 unit and integration tests, including a hand-worked golden fixture |
+| `tests/` | 20 | 965 | 101 unit and integration tests, including a hand-worked golden fixture |
 | Build and run | — | — | `Dockerfile`, `docker-compose.yml` (6 services), `Makefile` |
 
 Total: about 5,100 lines of our own Python, JavaScript, CSS and HTML.
