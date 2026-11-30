@@ -1,0 +1,1 @@
+SYNTHETIC sample data (scripts/make_sample_data.py) - not real market results

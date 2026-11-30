@@ -1,0 +1,43 @@
+docker :  Container 
+8k-impact-engine-postgres-1 Running 
+At C:\Academic\Year 3 HKUST\Semester 
+5\COMP4651 Cloud 
+Computing\Project\run_laptop_checks.ps1:68 
+char:5
++     docker compose run --rm tools python 
+-m bench.stream_matrix --sou ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: 
+    ( Container 8k-i...gres-1 Running :Str  
+  ing) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommand 
+   Error
+ 
+ Container 8k-impact-engine-postgres-1 
+Waiting 
+ Container 8k-impact-engine-postgres-1 
+Healthy 
+ Container 
+8k-impact-engine-tools-run-8fd3119d81bd 
+Creating 
+ Container 
+8k-impact-engine-tools-run-8fd3119d81bd 
+Created 
+{'t': '2026-11-29T04:55:02.410749+00:00', 'event': 'stream started'}
+{'t': '2026-11-29T04:55:02.412189+00:00', 'event': 'replay started', 'messages': 3000, 'rate_per_s': 100}
+/app/bench/stream_matrix.py:71: 
+DeprecationWarning: key_serializer does not 
+implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, 
+self.topic)
+/app/bench/stream_matrix.py:71: 
+DeprecationWarning: value_serializer does 
+not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, 
+self.topic)
+{'t': '2026-11-29T04:55:14.431908+00:00', 'event': 'stream killed (SIGKILL)', 'alerts_stored': 1159}
+{'t': '2026-11-29T04:55:26.764396+00:00', 'event': 'stream restarted on the same checkpoint'}
+{'t': '2026-11-29T04:55:32.415866+00:00', 'event': 'replay finished', 'sent': 3000}
+{'t': '2026-11-29T04:55:44.557947+00:00', 'event': 'final count', 'alerts': 3000, 'unique': 3000}
+{"source": "kafka", "rate_per_s": 100, "sent": 3000, "alerts_when_killed": 1159, "alerts_after_restart": 3000, "unique_alerts": 3000, "lost": 0, "duplicates": 0, "kill_after_s": 12}

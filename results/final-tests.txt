@@ -1,0 +1,55 @@
+# Final test run: `docker compose run --rm tools python -m pytest -q -rs`
+# Machine B (laptop, Docker Desktop), 29 Nov 2026, run from a fresh unzip of the submitted ZIP (commit 7c461c1).
+# PowerShell wrapper lines removed; the unedited log is results/laptop-run-final/tests-in-docker.log.
+
+........................................................................ [ 71%]
+.............................                                            [100%]
+=============================== warnings summary ===============================
+tests/integration/test_db_and_stream.py::test_streaming_job_from_files
+  /usr/local/lib/python3.13/site-packages/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+    require_minimum_pandas_version()
+
+tests/integration/test_db_and_stream.py::test_streaming_job_from_files
+tests/integration/test_spark_batch.py::test_golden_fixture_matches_pandas
+tests/integration/test_spark_batch.py::test_sample_data_matches_pandas
+tests/integration/test_spark_batch.py::test_sample_data_matches_pandas
+  /usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+    require_minimum_pandas_version()
+
+tests/integration/test_db_and_stream.py: 6 warnings
+tests/integration/test_spark_batch.py: 21 warnings
+  /usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/types.py:1032: Pandas4Warning: The copy keyword is deprecated and will be removed in a future version. Copy-on-Write is active in pandas since 3.0 which utilizes a lazy copy mechanism that defers copies until necessary. Use .copy() to make an eager copy if necessary.
+    return pser.astype(pandas_type, copy=False)
+
+tests/integration/test_db_and_stream.py::test_dashboard_renders_with_live_alerts
+tests/integration/test_db_and_stream.py::test_dashboard_renders_with_live_alerts
+tests/integration/test_db_and_stream.py::test_dashboard_renders_with_live_alerts
+tests/integration/test_db_and_stream.py::test_dashboard_renders_with_live_alerts
+tests/integration/test_db_and_stream.py::test_dashboard_renders_with_live_alerts
+tests/integration/test_db_and_stream.py::test_dashboard_renders_with_live_alerts
+  /app/app/adil_app.py:73: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+    return pd.read_sql("SELECT accession_no, item_code, ticker, processed_at FROM alerts "
+
+tests/integration/test_spark_batch.py::test_golden_fixture_matches_pandas
+tests/integration/test_spark_batch.py::test_sample_data_matches_pandas
+  /usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/functions.py:777: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+    require_minimum_pandas_version()
+
+tests/integration/test_spark_batch.py::test_golden_fixture_matches_pandas
+tests/integration/test_spark_batch.py::test_sample_data_matches_pandas
+  /usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/typehints.py:505: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+    require_minimum_pandas_version()
+
+tests/integration/test_spark_batch.py::test_golden_fixture_matches_pandas
+tests/integration/test_spark_batch.py::test_sample_data_matches_pandas
+tests/integration/test_spark_batch.py::test_sample_data_matches_pandas
+tests/integration/test_spark_batch.py::test_sample_data_matches_pandas
+  /usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/types.py:1007: Pandas4Warning: The copy keyword is deprecated and will be removed in a future version. Copy-on-Write is active in pandas since 3.0 which utilizes a lazy copy mechanism that defers copies until necessary. Use .copy() to make an eager copy if necessary.
+    return pser.astype(pandas_type, copy=False)
+
+tests/integration/test_spark_batch.py::test_sample_data_matches_pandas
+  /usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/types.py:1015: Pandas4Warning: The copy keyword is deprecated and will be removed in a future version. Copy-on-Write is active in pandas since 3.0 which utilizes a lazy copy mechanism that defers copies until necessary. Use .copy() to make an eager copy if necessary.
+    return pser.astype(pandas_type, copy=False)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+101 passed, 47 warnings in 221.06s (0:03:41)

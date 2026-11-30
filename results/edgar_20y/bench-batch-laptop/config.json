@@ -1,0 +1,18 @@
+{
+  "args": {
+    "data": "data/edgar_20y",
+    "out": "results/edgar_20y/bench-batch-laptop",
+    "years": "[1, 5, 20]",
+    "cores": "[1, 2, 4, 8]",
+    "partitions": "[16]",
+    "repeats": "3"
+  },
+  "python": "3.13.18 (main, Nov 24 2026, 05:01:16) [GCC 14.2.0]",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "logical_cpus": 20,
+  "data_sha256": {
+    "filing_items.parquet": "0e98dffccc25c3be04bebc09daf8b601fca48cea480b8a4481f5be034a9c0519",
+    "prices.parquet": "1b5e141b38e9a9e8b5c24150daa10e828aec571e57ac5f12ae081182a24fa231"
+  },
+  "method": "fresh processes, end-to-end wall time incl startup and writes; sampled tree RSS, 50ms"
+}

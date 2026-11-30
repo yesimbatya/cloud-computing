@@ -1,0 +1,118 @@
+docker :  Image 8k-impact-engine-ui Building 
+At C:\Academic\Year 3 HKUST\Semester 5\COMP4651 Cloud Computing\Project\run_final_checks.ps1:31 char:29
++ ... rt stack" { docker compose up -d --build postgres kafka kafka-init st ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Image 8k-impact-engine-ui Building :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Image 8k-impact-engine-stream Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.20kB done
+#1 DONE 0.0s
+
+#2 [stream internal] load build definition from Dockerfile
+#2 transferring dockerfile: 816B done
+#2 DONE 0.0s
+
+#3 [stream internal] load metadata for docker.io/library/python:3.13-slim-trixie
+#3 DONE 1.1s
+
+#4 [ui internal] load .dockerignore
+#4 transferring context: 105B done
+#4 DONE 0.0s
+
+#5 [stream internal] load build context
+#5 transferring context: 5.36kB 0.0s done
+#5 DONE 0.0s
+
+#6 [ui 1/7] FROM docker.io/library/python:3.13-slim-trixie@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+#6 resolve docker.io/library/python:3.13-slim-trixie@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 0.0s done
+#6 DONE 0.0s
+
+#7 [stream 4/7] COPY requirements.txt .
+#7 CACHED
+
+#8 [stream 2/7] RUN apt-get update     && apt-get install -y --no-install-recommends openjdk-21-jre-headless curl     && rm -rf /var/lib/apt/lists/*
+#8 CACHED
+
+#9 [stream 5/7] RUN pip install --no-cache-dir -r requirements.txt
+#9 CACHED
+
+#10 [stream 6/7] RUN SPARK_LOCAL_IP=127.0.0.1 python -c "from pyspark.sql import SparkSession as S; S.builder.master('local[1]').config('spark.jars.packages','org.apache.spark:spark-sql-kafka-0-10_2.13:4.3.0').getOrCreate().stop()"
+#10 CACHED
+
+#11 [stream 3/7] WORKDIR /app
+#11 CACHED
+
+#12 [stream 7/7] COPY . .
+#12 CACHED
+
+#13 [ui] exporting to image
+#13 exporting layers done
+#13 exporting manifest sha256:099a3b2c882b7e9c41173904afdeeb246e8cd068325a1fe9c200646d88cb7e65 0.0s done
+#13 exporting config sha256:6c6507fdde31a4b4fca0db4a626a3a389fa9f07b113ea4d06174e3d08734cbcd
+#13 ...
+
+#14 [stream] exporting to image
+#14 exporting layers done
+#14 exporting manifest sha256:1a5a83470d28d794f08569bb5eb7bb31d175fd1dcdd21a7a4e247d8b06c823e2 0.0s done
+#14 exporting config sha256:f49d427b2facd87d459ca2769b263e31b26d57a352c79268561f91899015add3 0.0s done
+#14 exporting attestation manifest sha256:05eb9468d657d12a68a626c3f1bff0b2e330c45635673b2c2973f1673bb62793 0.0s done
+#14 exporting manifest list sha256:dbb56b137730fc481222b156dd87872fe76c69b8b671967adf97305fe452f797 0.0s done
+#14 naming to docker.io/library/8k-impact-engine-stream:latest done
+#14 unpacking to docker.io/library/8k-impact-engine-stream:latest done
+#14 DONE 0.2s
+
+#13 [ui] exporting to image
+#13 exporting config sha256:6c6507fdde31a4b4fca0db4a626a3a389fa9f07b113ea4d06174e3d08734cbcd 0.0s done
+#13 exporting attestation manifest sha256:443b483cc123b6569484498be2fca8bb48475eb7dbaaec38c326665d1cc07410 0.0s done
+#13 exporting manifest list sha256:04c30d8679ec1f033c34084ffc337a52eeca4ff3e8b1494a4a163ce2830820a1 0.0s done
+#13 naming to docker.io/library/8k-impact-engine-ui:latest done
+#13 unpacking to docker.io/library/8k-impact-engine-ui:latest done
+#13 DONE 0.2s
+
+#15 [stream] resolving provenance for metadata file
+#15 DONE 0.0s
+
+#16 [ui] resolving provenance for metadata file
+#16 DONE 0.0s
+ Image 8k-impact-engine-stream Built 
+ Image 8k-impact-engine-ui Built 
+ Network 8k-impact-engine_default Creating 
+ Network 8k-impact-engine_default Creating 
+ Volume 8k-impact-engine_kafka_data Creating 
+ Volume 8k-impact-engine_kafka_data Creating 
+ Volume 8k-impact-engine_postgres_data Creating 
+ Volume 8k-impact-engine_postgres_data Creating 
+ Volume 8k-impact-engine_postgres_data Created 
+ Volume 8k-impact-engine_postgres_data Created 
+ Volume 8k-impact-engine_kafka_data Created 
+ Volume 8k-impact-engine_kafka_data Created 
+ Network 8k-impact-engine_default Created 
+ Network 8k-impact-engine_default Created 
+ Container 8k-impact-engine-postgres-1 Creating 
+ Container 8k-impact-engine-kafka-1 Creating 
+ Container 8k-impact-engine-postgres-1 Created 
+ Container 8k-impact-engine-ui-1 Creating 
+ Container 8k-impact-engine-kafka-1 Created 
+ Container 8k-impact-engine-kafka-init-1 Creating 
+ Container 8k-impact-engine-ui-1 Created 
+ Container 8k-impact-engine-kafka-init-1 Created 
+ Container 8k-impact-engine-stream-1 Creating 
+ Container 8k-impact-engine-stream-1 Created 
+ Container 8k-impact-engine-postgres-1 Starting 
+ Container 8k-impact-engine-kafka-1 Starting 
+ Container 8k-impact-engine-postgres-1 Started 
+ Container 8k-impact-engine-postgres-1 Waiting 
+ Container 8k-impact-engine-kafka-1 Started 
+ Container 8k-impact-engine-kafka-1 Waiting 
+ Container 8k-impact-engine-postgres-1 Healthy 
+ Container 8k-impact-engine-ui-1 Starting 
+ Container 8k-impact-engine-ui-1 Started 
+ Container 8k-impact-engine-kafka-1 Healthy 
+ Container 8k-impact-engine-kafka-init-1 Starting 
+ Container 8k-impact-engine-kafka-init-1 Started 
+ Container 8k-impact-engine-kafka-init-1 Waiting 
+ Container 8k-impact-engine-kafka-init-1 Exited 
+ Container 8k-impact-engine-stream-1 Starting 
+ Container 8k-impact-engine-stream-1 Started 

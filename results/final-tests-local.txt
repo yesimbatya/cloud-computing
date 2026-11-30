@@ -1,0 +1,5 @@
+Local test run, 2026-11-29T05:30Z, Machine A (2-core Linux), PostgreSQL 16 on localhost, code after the 29 Nov review fixes
+    return pser.astype(pandas_type, copy=False)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+101 passed, 47 warnings in 177.80s (0:02:57)

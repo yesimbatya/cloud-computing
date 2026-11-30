@@ -1,0 +1,79 @@
+docker :  Container 8k-impact-engine-stream-1 Stopping 
+At C:\Academic\Year 3 HKUST\Semester 5\COMP4651 Cloud Computing\Project\run_laptop_checks.ps1:63 char:5
++     docker compose stop stream
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container 8k-i...eam-1 Stopping :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container 8k-impact-engine-stream-1 Stopped 
+docker :  Container 8k-impact-engine-postgres-1 Running 
+At C:\Academic\Year 3 HKUST\Semester 5\COMP4651 Cloud Computing\Project\run_laptop_checks.ps1:64 char:5
++     docker compose run --rm tools python -m bench.stream_matrix --sou ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container 8k-i...gres-1 Running :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container 8k-impact-engine-postgres-1 Waiting 
+ Container 8k-impact-engine-postgres-1 Healthy 
+ Container 8k-impact-engine-tools-run-89fbf6f4aadc Creating 
+ Container 8k-impact-engine-tools-run-89fbf6f4aadc Created 
+/app/bench/stream_matrix.py:71: DeprecationWarning: key_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+/app/bench/stream_matrix.py:71: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+{"source": "kafka", "repeat": 0, "rate_per_s": 10, "trigger_s": 1, "sent": 300, "received": 300, "unique_received": 300, "build_p50_ms": 1304.4475, "build_p95_ms": 2434.323, "visible_p50_ms": 1380.1175, "visible_p95_ms": 2479.8, "visible_max_ms": 3495.485, "throughput_per_s": 9.617326516671351}
+/app/bench/stream_matrix.py:71: DeprecationWarning: key_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+/app/bench/stream_matrix.py:71: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+{"source": "kafka", "repeat": 0, "rate_per_s": 100, "trigger_s": 1, "sent": 3000, "received": 3000, "unique_received": 3000, "build_p50_ms": 804.6925, "build_p95_ms": 2027.37765, "visible_p50_ms": 887.952, "visible_p95_ms": 2117.1465999999987, "visible_max_ms": 2986.9309999999996, "throughput_per_s": 95.65423451541692}
+/app/bench/stream_matrix.py:71: DeprecationWarning: key_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+/app/bench/stream_matrix.py:71: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+{"source": "kafka", "repeat": 0, "rate_per_s": 1000, "trigger_s": 1, "sent": 10000, "received": 10000, "unique_received": 10000, "build_p50_ms": 989.152, "build_p95_ms": 2924.7770999999993, "visible_p50_ms": 1207.4205000000002, "visible_p95_ms": 3249.0053999999996, "visible_max_ms": 3614.016, "throughput_per_s": 869.548701712557}
+/app/bench/stream_matrix.py:71: DeprecationWarning: key_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+/app/bench/stream_matrix.py:71: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+{"source": "kafka", "repeat": 0, "rate_per_s": 100, "trigger_s": 10, "sent": 3000, "received": 3000, "unique_received": 3000, "build_p50_ms": 5599.563, "build_p95_ms": 10098.3558, "visible_p50_ms": 5695.517, "visible_p95_ms": 10193.16225, "visible_max_ms": 11212.944, "throughput_per_s": 86.39550899805111}
+/app/bench/stream_matrix.py:71: DeprecationWarning: key_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+/app/bench/stream_matrix.py:71: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+{"source": "kafka", "repeat": 1, "rate_per_s": 10, "trigger_s": 1, "sent": 300, "received": 300, "unique_received": 300, "build_p50_ms": 1248.8665, "build_p95_ms": 2761.174350000001, "visible_p50_ms": 1356.2559999999999, "visible_p95_ms": 2900.5316500000004, "visible_max_ms": 3924.08, "throughput_per_s": 9.55568600153465}
+/app/bench/stream_matrix.py:71: DeprecationWarning: key_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+/app/bench/stream_matrix.py:71: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+{"source": "kafka", "repeat": 1, "rate_per_s": 100, "trigger_s": 1, "sent": 3000, "received": 3000, "unique_received": 3000, "build_p50_ms": 805.908, "build_p95_ms": 2010.6256499999995, "visible_p50_ms": 897.3795, "visible_p95_ms": 2070.617599999999, "visible_max_ms": 3010.0609999999997, "throughput_per_s": 94.46754495848742}
+/app/bench/stream_matrix.py:71: DeprecationWarning: key_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+/app/bench/stream_matrix.py:71: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+{"source": "kafka", "repeat": 1, "rate_per_s": 1000, "trigger_s": 1, "sent": 10000, "received": 10000, "unique_received": 10000, "build_p50_ms": 841.1705000000001, "build_p95_ms": 2811.2258499999994, "visible_p50_ms": 972.124, "visible_p95_ms": 2965.27055, "visible_max_ms": 3326.4939999999997, "throughput_per_s": 831.4774674497887}
+/app/bench/stream_matrix.py:71: DeprecationWarning: key_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+/app/bench/stream_matrix.py:71: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+{"source": "kafka", "repeat": 1, "rate_per_s": 100, "trigger_s": 10, "sent": 3000, "received": 3000, "unique_received": 3000, "build_p50_ms": 5157.7395, "build_p95_ms": 10140.28125, "visible_p50_ms": 5255.181500000001, "visible_p95_ms": 10264.9408, "visible_max_ms": 11351.241999999998, "throughput_per_s": 76.93369875249587}
+/app/bench/stream_matrix.py:71: DeprecationWarning: key_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+/app/bench/stream_matrix.py:71: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+{"source": "kafka", "repeat": 2, "rate_per_s": 10, "trigger_s": 1, "sent": 300, "received": 300, "unique_received": 300, "build_p50_ms": 1285.6774999999998, "build_p95_ms": 2755.9364000000005, "visible_p50_ms": 1352.4965, "visible_p95_ms": 2794.9275500000012, "visible_max_ms": 3890.099, "throughput_per_s": 9.559871985807725}
+/app/bench/stream_matrix.py:71: DeprecationWarning: key_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+/app/bench/stream_matrix.py:71: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+{"source": "kafka", "repeat": 2, "rate_per_s": 100, "trigger_s": 1, "sent": 3000, "received": 3000, "unique_received": 3000, "build_p50_ms": 807.9830000000001, "build_p95_ms": 1956.048699999999, "visible_p50_ms": 896.297, "visible_p95_ms": 2022.9319499999995, "visible_max_ms": 2887.684, "throughput_per_s": 94.60896200958368}
+/app/bench/stream_matrix.py:71: DeprecationWarning: key_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+/app/bench/stream_matrix.py:71: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+{"source": "kafka", "repeat": 2, "rate_per_s": 1000, "trigger_s": 1, "sent": 10000, "received": 10000, "unique_received": 10000, "build_p50_ms": 962.4639999999999, "build_p95_ms": 2886.0868, "visible_p50_ms": 1145.162, "visible_p95_ms": 3102.4069499999996, "visible_max_ms": 3365.224, "throughput_per_s": 870.2034793323451}
+/app/bench/stream_matrix.py:71: DeprecationWarning: key_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+/app/bench/stream_matrix.py:71: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+{"source": "kafka", "repeat": 2, "rate_per_s": 100, "trigger_s": 10, "sent": 3000, "received": 3000, "unique_received": 3000, "build_p50_ms": 5146.8145, "build_p95_ms": 10107.465049999999, "visible_p50_ms": 5272.5485, "visible_p95_ms": 10240.1708, "visible_max_ms": 11355.342999999999, "throughput_per_s": 80.24270477459663}

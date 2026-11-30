@@ -1,0 +1,13 @@
+Laptop run started 2026-11-29T12:36:51
+environment : exit 0, 2 s
+stop old stack : exit 0, 0 s
+docker build no cache : exit 0, 265 s
+start stack : exit 1, 35 s
+tests in docker : exit 0, 242 s
+batch real : exit 0, 45 s
+dashboard health : exit 0, 10 s
+live path through kafka : exit 0, 29 s
+kafka benchmark : exit 0, 451 s
+kafka restart test : exit 0, 53 s
+reload results for the dashboard : exit 0, 3 s
+Laptop run finished 2026-11-29T12:55:48

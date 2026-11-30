@@ -1,0 +1,12 @@
+[theme]
+# Stripe-inspired: indigo accent, deep navy text, cool off-white canvas
+base = "light"
+primaryColor = "#533afd"
+backgroundColor = "#f6f9fc"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#0d253d"
+font = "sans serif"
+[server]
+headless = true
+[browser]
+gatherUsageStats = false

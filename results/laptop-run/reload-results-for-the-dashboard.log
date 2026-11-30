@@ -1,0 +1,34 @@
+TRUNCATE TABLE
+docker :  Container 
+8k-impact-engine-postgres-1 Running 
+At C:\Academic\Year 3 HKUST\Semester 
+5\COMP4651 Cloud 
+Computing\Project\run_laptop_checks.ps1:73 
+char:5
++     docker compose up -d stream
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: 
+    ( Container 8k-i...gres-1 Running :Str  
+  ing) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommand 
+   Error
+ 
+ Container 8k-impact-engine-kafka-1 Running 
+ Container 8k-impact-engine-postgres-1 
+Waiting 
+ Container 8k-impact-engine-kafka-1 Waiting 
+ Container 8k-impact-engine-postgres-1 
+Healthy 
+ Container 8k-impact-engine-kafka-1 Healthy 
+ Container 8k-impact-engine-kafka-init-1 
+Starting 
+ Container 8k-impact-engine-kafka-init-1 
+Started 
+ Container 8k-impact-engine-kafka-init-1 
+Waiting 
+ Container 8k-impact-engine-kafka-init-1 
+Exited 
+ Container 8k-impact-engine-stream-1 
+Starting 
+ Container 8k-impact-engine-stream-1 
+Started 

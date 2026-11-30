@@ -1,0 +1,718 @@
+docker :  Image 8k-impact-engine-tools Building 
+At C:\Academic\Year 3 HKUST\Semester 5\COMP4651 Cloud Computing\Project\run_final_checks.ps1:29 char:37
++ ... no cache" { docker compose --profile tools build --no-cache tools })  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Image 8k-impact-engine-tools Building :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+#1 [internal] load local bake definitions
+#1 reading from stdin 673B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 816B 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.13-slim-trixie
+#3 DONE 2.7s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 105B 0.0s done
+#4 DONE 0.0s
+
+#5 [1/7] FROM docker.io/library/python:3.13-slim-trixie@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+#5 resolve docker.io/library/python:3.13-slim-trixie@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 0.0s done
+#5 CACHED
+
+#6 [internal] load build context
+#6 transferring context: 5.82MB 0.7s done
+#6 DONE 0.7s
+
+#7 [2/7] RUN apt-get update     && apt-get install -y --no-install-recommends openjdk-21-jre-headless curl     && rm -rf /var/lib/apt/lists/*
+#7 1.103 Hit:1 http://deb.debian.org/debian trixie InRelease
+#7 1.259 Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+#7 1.607 Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+#7 1.820 Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9679 kB]
+#7 3.896 Get:5 http://deb.debian.org/debian trixie-updates/main amd64 Packages [1108 B]
+#7 4.070 Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [311 kB]
+#7 4.636 Fetched 10.1 MB in 4s (2359 kB/s)
+#7 4.636 Reading package lists...
+#7 5.318 Reading package lists...
+#7 5.752 Building dependency tree...
+#7 5.861 Reading state information...
+#7 6.031 The following additional packages will be installed:
+#7 6.031   ca-certificates-java java-common libbrotli1 libcom-err2 libcurl4t64
+#7 6.031   libgnutls30t64 libgssapi-krb5-2 libidn2-0 libjpeg62-turbo libk5crypto3
+#7 6.031   libkeyutils1 libkrb5-3 libkrb5support0 liblcms2-2 libldap2 libnghttp2-14
+#7 6.032   libnghttp3-9 libnspr4 libnss3 libp11-kit0 libpcsclite1 libpsl5t64 librtmp1
+#7 6.033   libsasl2-2 libsasl2-modules-db libssh2-1t64 libtasn1-6 libunistring5
+#7 6.035 Suggested packages:
+#7 6.035   default-jre gnutls-bin krb5-doc krb5-user liblcms2-utils pcscd libnss-mdns
+#7 6.035   fonts-dejavu-extra fonts-ipafont-gothic fonts-ipafont-mincho
+#7 6.035   fonts-wqy-microhei | fonts-wqy-zenhei fonts-indic
+#7 6.035 Recommended packages:
+#7 6.035   bash-completion krb5-locales libldap-common publicsuffix libsasl2-modules
+#7 6.035   libcups2t64 libfontconfig1 libfreetype6 libharfbuzz0b libasound2t64
+#7 6.153 The following NEW packages will be installed:
+#7 6.153   ca-certificates-java curl java-common libbrotli1 libcom-err2 libcurl4t64
+#7 6.153   libgnutls30t64 libgssapi-krb5-2 libidn2-0 libjpeg62-turbo libk5crypto3
+#7 6.153   libkeyutils1 libkrb5-3 libkrb5support0 liblcms2-2 libldap2 libnghttp2-14
+#7 6.154   libnghttp3-9 libnspr4 libnss3 libp11-kit0 libpcsclite1 libpsl5t64 librtmp1
+#7 6.154   libsasl2-2 libsasl2-modules-db libssh2-1t64 libtasn1-6 libunistring5
+#7 6.154   openjdk-21-jre-headless
+#7 6.569 0 upgraded, 30 newly installed, 0 to remove and 3 not upgraded.
+#7 6.569 Need to get 48.8 MB of archives.
+#7 6.569 After this operation, 225 MB of additional disk space will be used.
+#7 6.569 Get:1 http://deb.debian.org/debian trixie/main amd64 ca-certificates-java all 20240118 [11.6 kB]
+#7 6.774 Get:2 http://deb.debian.org/debian trixie/main amd64 libbrotli1 amd64 1.1.0-2+deb13u1 [304 kB]
+#7 7.337 Get:3 http://deb.debian.org/debian-security trixie-security/main amd64 libkrb5support0 amd64 1.21.3-5+deb13u2 [34.0 kB]
+#7 7.374 Get:4 http://deb.debian.org/debian trixie/main amd64 libcom-err2 amd64 1.47.2-3+b12 [25.0 kB]
+#7 7.379 Get:5 http://deb.debian.org/debian-security trixie-security/main amd64 libk5crypto3 amd64 1.21.3-5+deb13u2 [82.0 kB]
+#7 7.394 Get:6 http://deb.debian.org/debian trixie/main amd64 libkeyutils1 amd64 1.6.3-6 [9456 B]
+#7 7.395 Get:7 http://deb.debian.org/debian-security trixie-security/main amd64 libkrb5-3 amd64 1.21.3-5+deb13u2 [328 kB]
+#7 7.567 Get:8 http://deb.debian.org/debian-security trixie-security/main amd64 libgssapi-krb5-2 amd64 1.21.3-5+deb13u2 [139 kB]
+#7 7.591 Get:9 http://deb.debian.org/debian trixie/main amd64 libunistring5 amd64 1.3-2 [477 kB]
+#7 7.714 Get:10 http://deb.debian.org/debian trixie/main amd64 libidn2-0 amd64 2.3.8-2 [109 kB]
+#7 7.733 Get:11 http://deb.debian.org/debian trixie/main amd64 libsasl2-modules-db amd64 2.1.28+dfsg1-9 [19.8 kB]
+#7 7.735 Get:12 http://deb.debian.org/debian trixie/main amd64 libsasl2-2 amd64 2.1.28+dfsg1-9 [57.5 kB]
+#7 7.739 Get:13 http://deb.debian.org/debian trixie/main amd64 libldap2 amd64 2.6.10+dfsg-1 [194 kB]
+#7 7.762 Get:14 http://deb.debian.org/debian trixie/main amd64 libnghttp2-14 amd64 1.64.0-1.1+deb13u2 [75.4 kB]
+#7 7.774 Get:15 http://deb.debian.org/debian trixie/main amd64 libnghttp3-9 amd64 1.8.0-1 [67.7 kB]
+#7 7.778 Get:16 http://deb.debian.org/debian trixie/main amd64 libpsl5t64 amd64 0.21.2-1.1+b1 [57.2 kB]
+#7 7.781 Get:17 http://deb.debian.org/debian trixie/main amd64 libp11-kit0 amd64 0.25.5-3 [425 kB]
+#7 7.859 Get:18 http://deb.debian.org/debian trixie/main amd64 libtasn1-6 amd64 4.20.0-2+deb13u1 [50.1 kB]
+#7 7.885 Get:19 http://deb.debian.org/debian trixie/main amd64 libgnutls30t64 amd64 3.8.9-3+deb13u4 [1469 kB]
+#7 7.997 Get:20 http://deb.debian.org/debian trixie/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b5 [58.8 kB]
+#7 8.003 Get:21 http://deb.debian.org/debian trixie/main amd64 libssh2-1t64 amd64 1.11.1-1+deb13u2 [245 kB]
+#7 8.017 Get:22 http://deb.debian.org/debian trixie/main amd64 libcurl4t64 amd64 8.14.1-2+deb13u7 [392 kB]
+#7 8.044 Get:23 http://deb.debian.org/debian trixie/main amd64 curl amd64 8.14.1-2+deb13u7 [270 kB]
+#7 8.063 Get:24 http://deb.debian.org/debian trixie/main amd64 java-common all 0.76 [6776 B]
+#7 8.247 Get:25 http://deb.debian.org/debian trixie/main amd64 libjpeg62-turbo amd64 1:2.1.5-4 [168 kB]
+#7 8.263 Get:26 http://deb.debian.org/debian trixie/main amd64 liblcms2-2 amd64 2.16-2+deb13u2 [160 kB]
+#7 8.270 Get:27 http://deb.debian.org/debian trixie/main amd64 libnspr4 amd64 2:4.36-1 [110 kB]
+#7 8.282 Get:28 http://deb.debian.org/debian trixie/main amd64 libnss3 amd64 2:3.110-1+deb13u5 [1393 kB]
+#7 8.653 Get:29 http://deb.debian.org/debian trixie/main amd64 libpcsclite1 amd64 2.3.3-1 [55.2 kB]
+#7 8.812 Get:30 http://deb.debian.org/debian-security trixie-security/main amd64 openjdk-21-jre-headless amd64 21.0.13.1+2-1~deb13u1 [42.0 MB]
+#7 13.67 debconf: unable to initialize frontend: Dialog
+#7 13.67 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 13.67 debconf: falling back to frontend: Readline
+#7 13.67 debconf: unable to initialize frontend: Readline
+#7 13.67 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 30.)
+#7 13.67 debconf: falling back to frontend: Teletype
+#7 13.68 debconf: unable to initialize frontend: Teletype
+#7 13.68 debconf: (This frontend requires a controlling tty.)
+#7 13.68 debconf: falling back to frontend: Noninteractive
+#7 14.21 Fetched 48.8 MB in 7s (6665 kB/s)
+#7 14.25 Selecting previously unselected package ca-certificates-java.
+#7 14.25 (Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 5657 files and directories currently installed.)
+#7 14.27 Preparing to unpack .../00-ca-certificates-java_20240118_all.deb ...
+#7 14.27 Unpacking ca-certificates-java (20240118) ...
+#7 14.31 Selecting previously unselected package libbrotli1:amd64.
+#7 14.31 Preparing to unpack .../01-libbrotli1_1.1.0-2+deb13u1_amd64.deb ...
+#7 14.32 Unpacking libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+#7 14.35 Selecting previously unselected package libkrb5support0:amd64.
+#7 14.35 Preparing to unpack .../02-libkrb5support0_1.21.3-5+deb13u2_amd64.deb ...
+#7 14.36 Unpacking libkrb5support0:amd64 (1.21.3-5+deb13u2) ...
+#7 14.38 Selecting previously unselected package libcom-err2:amd64.
+#7 14.38 Preparing to unpack .../03-libcom-err2_1.47.2-3+b12_amd64.deb ...
+#7 14.38 Unpacking libcom-err2:amd64 (1.47.2-3+b12) ...
+#7 14.40 Selecting previously unselected package libk5crypto3:amd64.
+#7 14.40 Preparing to unpack .../04-libk5crypto3_1.21.3-5+deb13u2_amd64.deb ...
+#7 14.41 Unpacking libk5crypto3:amd64 (1.21.3-5+deb13u2) ...
+#7 14.44 Selecting previously unselected package libkeyutils1:amd64.
+#7 14.44 Preparing to unpack .../05-libkeyutils1_1.6.3-6_amd64.deb ...
+#7 14.44 Unpacking libkeyutils1:amd64 (1.6.3-6) ...
+#7 14.46 Selecting previously unselected package libkrb5-3:amd64.
+#7 14.46 Preparing to unpack .../06-libkrb5-3_1.21.3-5+deb13u2_amd64.deb ...
+#7 14.46 Unpacking libkrb5-3:amd64 (1.21.3-5+deb13u2) ...
+#7 14.51 Selecting previously unselected package libgssapi-krb5-2:amd64.
+#7 14.51 Preparing to unpack .../07-libgssapi-krb5-2_1.21.3-5+deb13u2_amd64.deb ...
+#7 14.52 Unpacking libgssapi-krb5-2:amd64 (1.21.3-5+deb13u2) ...
+#7 14.59 Selecting previously unselected package libunistring5:amd64.
+#7 14.59 Preparing to unpack .../08-libunistring5_1.3-2_amd64.deb ...
+#7 14.60 Unpacking libunistring5:amd64 (1.3-2) ...
+#7 14.66 Selecting previously unselected package libidn2-0:amd64.
+#7 14.66 Preparing to unpack .../09-libidn2-0_2.3.8-2_amd64.deb ...
+#7 14.67 Unpacking libidn2-0:amd64 (2.3.8-2) ...
+#7 14.70 Selecting previously unselected package libsasl2-modules-db:amd64.
+#7 14.71 Preparing to unpack .../10-libsasl2-modules-db_2.1.28+dfsg1-9_amd64.deb ...
+#7 14.71 Unpacking libsasl2-modules-db:amd64 (2.1.28+dfsg1-9) ...
+#7 14.75 Selecting previously unselected package libsasl2-2:amd64.
+#7 14.75 Preparing to unpack .../11-libsasl2-2_2.1.28+dfsg1-9_amd64.deb ...
+#7 14.75 Unpacking libsasl2-2:amd64 (2.1.28+dfsg1-9) ...
+#7 14.80 Selecting previously unselected package libldap2:amd64.
+#7 14.80 Preparing to unpack .../12-libldap2_2.6.10+dfsg-1_amd64.deb ...
+#7 14.81 Unpacking libldap2:amd64 (2.6.10+dfsg-1) ...
+#7 14.85 Selecting previously unselected package libnghttp2-14:amd64.
+#7 14.85 Preparing to unpack .../13-libnghttp2-14_1.64.0-1.1+deb13u2_amd64.deb ...
+#7 14.86 Unpacking libnghttp2-14:amd64 (1.64.0-1.1+deb13u2) ...
+#7 14.88 Selecting previously unselected package libnghttp3-9:amd64.
+#7 14.88 Preparing to unpack .../14-libnghttp3-9_1.8.0-1_amd64.deb ...
+#7 14.88 Unpacking libnghttp3-9:amd64 (1.8.0-1) ...
+#7 14.91 Selecting previously unselected package libpsl5t64:amd64.
+#7 14.91 Preparing to unpack .../15-libpsl5t64_0.21.2-1.1+b1_amd64.deb ...
+#7 14.91 Unpacking libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+#7 14.93 Selecting previously unselected package libp11-kit0:amd64.
+#7 14.93 Preparing to unpack .../16-libp11-kit0_0.25.5-3_amd64.deb ...
+#7 14.94 Unpacking libp11-kit0:amd64 (0.25.5-3) ...
+#7 15.00 Selecting previously unselected package libtasn1-6:amd64.
+#7 15.00 Preparing to unpack .../17-libtasn1-6_4.20.0-2+deb13u1_amd64.deb ...
+#7 15.01 Unpacking libtasn1-6:amd64 (4.20.0-2+deb13u1) ...
+#7 15.06 Selecting previously unselected package libgnutls30t64:amd64.
+#7 15.06 Preparing to unpack .../18-libgnutls30t64_3.8.9-3+deb13u4_amd64.deb ...
+#7 15.07 Unpacking libgnutls30t64:amd64 (3.8.9-3+deb13u4) ...
+#7 15.18 Selecting previously unselected package librtmp1:amd64.
+#7 15.18 Preparing to unpack .../19-librtmp1_2.4+20151223.gitfa8646d.1-2+b5_amd64.deb ...
+#7 15.19 Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+#7 15.22 Selecting previously unselected package libssh2-1t64:amd64.
+#7 15.22 Preparing to unpack .../20-libssh2-1t64_1.11.1-1+deb13u2_amd64.deb ...
+#7 15.23 Unpacking libssh2-1t64:amd64 (1.11.1-1+deb13u2) ...
+#7 15.27 Selecting previously unselected package libcurl4t64:amd64.
+#7 15.28 Preparing to unpack .../21-libcurl4t64_8.14.1-2+deb13u7_amd64.deb ...
+#7 15.28 Unpacking libcurl4t64:amd64 (8.14.1-2+deb13u7) ...
+#7 15.32 Selecting previously unselected package curl.
+#7 15.32 Preparing to unpack .../22-curl_8.14.1-2+deb13u7_amd64.deb ...
+#7 15.32 Unpacking curl (8.14.1-2+deb13u7) ...
+#7 15.35 Selecting previously unselected package java-common.
+#7 15.35 Preparing to unpack .../23-java-common_0.76_all.deb ...
+#7 15.35 Unpacking java-common (0.76) ...
+#7 15.40 Selecting previously unselected package libjpeg62-turbo:amd64.
+#7 15.40 Preparing to unpack .../24-libjpeg62-turbo_1%3a2.1.5-4_amd64.deb ...
+#7 15.40 Unpacking libjpeg62-turbo:amd64 (1:2.1.5-4) ...
+#7 15.46 Selecting previously unselected package liblcms2-2:amd64.
+#7 15.46 Preparing to unpack .../25-liblcms2-2_2.16-2+deb13u2_amd64.deb ...
+#7 15.46 Unpacking liblcms2-2:amd64 (2.16-2+deb13u2) ...
+#7 15.51 Selecting previously unselected package libnspr4:amd64.
+#7 15.51 Preparing to unpack .../26-libnspr4_2%3a4.36-1_amd64.deb ...
+#7 15.52 Unpacking libnspr4:amd64 (2:4.36-1) ...
+#7 15.56 Selecting previously unselected package libnss3:amd64.
+#7 15.56 Preparing to unpack .../27-libnss3_2%3a3.110-1+deb13u5_amd64.deb ...
+#7 15.57 Unpacking libnss3:amd64 (2:3.110-1+deb13u5) ...
+#7 15.65 Selecting previously unselected package libpcsclite1:amd64.
+#7 15.65 Preparing to unpack .../28-libpcsclite1_2.3.3-1_amd64.deb ...
+#7 15.65 Unpacking libpcsclite1:amd64 (2.3.3-1) ...
+#7 15.68 Selecting previously unselected package openjdk-21-jre-headless:amd64.
+#7 15.68 Preparing to unpack .../29-openjdk-21-jre-headless_21.0.13.1+2-1~deb13u1_amd64.deb ...
+#7 15.69 Unpacking openjdk-21-jre-headless:amd64 (21.0.13.1+2-1~deb13u1) ...
+#7 16.91 Setting up liblcms2-2:amd64 (2.16-2+deb13u2) ...
+#7 16.92 Setting up libkeyutils1:amd64 (1.6.3-6) ...
+#7 16.93 Setting up java-common (0.76) ...
+#7 16.96 Setting up libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+#7 16.97 Setting up libnghttp2-14:amd64 (1.64.0-1.1+deb13u2) ...
+#7 16.98 Setting up libcom-err2:amd64 (1.47.2-3+b12) ...
+#7 16.99 Setting up libkrb5support0:amd64 (1.21.3-5+deb13u2) ...
+#7 17.01 Setting up libsasl2-modules-db:amd64 (2.1.28+dfsg1-9) ...
+#7 17.02 Setting up libjpeg62-turbo:amd64 (1:2.1.5-4) ...
+#7 17.03 Setting up libnspr4:amd64 (2:4.36-1) ...
+#7 17.05 Setting up libp11-kit0:amd64 (0.25.5-3) ...
+#7 17.05 Setting up libunistring5:amd64 (1.3-2) ...
+#7 17.06 Setting up libpcsclite1:amd64 (2.3.3-1) ...
+#7 17.07 Setting up libk5crypto3:amd64 (1.21.3-5+deb13u2) ...
+#7 17.08 Setting up libsasl2-2:amd64 (2.1.28+dfsg1-9) ...
+#7 17.09 Setting up libnghttp3-9:amd64 (1.8.0-1) ...
+#7 17.09 Setting up libtasn1-6:amd64 (4.20.0-2+deb13u1) ...
+#7 17.10 Setting up libkrb5-3:amd64 (1.21.3-5+deb13u2) ...
+#7 17.11 Setting up libssh2-1t64:amd64 (1.11.1-1+deb13u2) ...
+#7 17.11 Setting up ca-certificates-java (20240118) ...
+#7 17.13 No JRE found. Skipping Java certificates setup.
+#7 17.13 Setting up libldap2:amd64 (2.6.10+dfsg-1) ...
+#7 17.14 Setting up libidn2-0:amd64 (2.3.8-2) ...
+#7 17.14 Setting up libnss3:amd64 (2:3.110-1+deb13u5) ...
+#7 17.15 Setting up libgssapi-krb5-2:amd64 (1.21.3-5+deb13u2) ...
+#7 17.16 Setting up libgnutls30t64:amd64 (3.8.9-3+deb13u4) ...
+#7 17.17 Setting up openjdk-21-jre-headless:amd64 (21.0.13.1+2-1~deb13u1) ...
+#7 17.27 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/java to provide /usr/bin/java (java) in auto mode
+#7 17.28 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jpackage to provide /usr/bin/jpackage (jpackage) in auto mode
+#7 17.28 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/keytool to provide /usr/bin/keytool (keytool) in auto mode
+#7 17.29 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/rmiregistry to provide /usr/bin/rmiregistry (rmiregistry) in auto mode
+#7 17.29 update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/lib/jexec to provide /usr/bin/jexec (jexec) in auto mode
+#7 17.33 Setting up libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+#7 17.34 Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+#7 17.35 Setting up libcurl4t64:amd64 (8.14.1-2+deb13u7) ...
+#7 17.36 Setting up curl (8.14.1-2+deb13u7) ...
+#7 17.37 Processing triggers for libc-bin (2.41-12+deb13u5) ...
+#7 17.38 Processing triggers for ca-certificates-java (20240118) ...
+#7 17.66 Adding debian:ACCVRAIZ1.pem
+#7 17.66 Adding debian:AC_RAIZ_FNMT-RCM.pem
+#7 17.67 Adding debian:AC_RAIZ_FNMT-RCM_SERVIDORES_SEGUROS.pem
+#7 17.67 Adding debian:ANF_Secure_Server_Root_CA.pem
+#7 17.67 Adding debian:Actalis_Authentication_Root_CA.pem
+#7 17.67 Adding debian:AffirmTrust_Commercial.pem
+#7 17.67 Adding debian:AffirmTrust_Networking.pem
+#7 17.67 Adding debian:AffirmTrust_Premium.pem
+#7 17.68 Adding debian:AffirmTrust_Premium_ECC.pem
+#7 17.68 Adding debian:Amazon_Root_CA_1.pem
+#7 17.68 Adding debian:Amazon_Root_CA_2.pem
+#7 17.68 Adding debian:Amazon_Root_CA_3.pem
+#7 17.68 Adding debian:Amazon_Root_CA_4.pem
+#7 17.68 Adding debian:Atos_TrustedRoot_2011.pem
+#7 17.68 Adding debian:Atos_TrustedRoot_Root_CA_ECC_TLS_2021.pem
+#7 17.68 Adding debian:Atos_TrustedRoot_Root_CA_RSA_TLS_2021.pem
+#7 17.68 Adding debian:Autoridad_de_Certificacion_Firmaprofesional_CIF_A62634068.pem
+#7 17.68 Adding debian:BJCA_Global_Root_CA1.pem
+#7 17.68 Adding debian:BJCA_Global_Root_CA2.pem
+#7 17.69 Adding debian:Baltimore_CyberTrust_Root.pem
+#7 17.69 Adding debian:Buypass_Class_2_Root_CA.pem
+#7 17.69 Adding debian:Buypass_Class_3_Root_CA.pem
+#7 17.69 Adding debian:CA_Disig_Root_R2.pem
+#7 17.69 Adding debian:CFCA_EV_ROOT.pem
+#7 17.69 Adding debian:COMODO_Certification_Authority.pem
+#7 17.69 Adding debian:COMODO_ECC_Certification_Authority.pem
+#7 17.69 Adding debian:COMODO_RSA_Certification_Authority.pem
+#7 17.69 Adding debian:Certainly_Root_E1.pem
+#7 17.70 Adding debian:Certainly_Root_R1.pem
+#7 17.70 Adding debian:Certigna.pem
+#7 17.70 Adding debian:Certigna_Root_CA.pem
+#7 17.70 Adding debian:Certum_EC-384_CA.pem
+#7 17.70 Adding debian:Certum_Trusted_Network_CA.pem
+#7 17.70 Adding debian:Certum_Trusted_Network_CA_2.pem
+#7 17.70 Adding debian:Certum_Trusted_Root_CA.pem
+#7 17.70 Adding debian:CommScope_Public_Trust_ECC_Root-01.pem
+#7 17.70 Adding debian:CommScope_Public_Trust_ECC_Root-02.pem
+#7 17.71 Adding debian:CommScope_Public_Trust_RSA_Root-01.pem
+#7 17.71 Adding debian:CommScope_Public_Trust_RSA_Root-02.pem
+#7 17.71 Adding debian:D-TRUST_BR_Root_CA_1_2020.pem
+#7 17.71 Adding debian:D-TRUST_BR_Root_CA_2_2023.pem
+#7 17.71 Adding debian:D-TRUST_EV_Root_CA_1_2020.pem
+#7 17.71 Adding debian:D-TRUST_EV_Root_CA_2_2023.pem
+#7 17.72 Adding debian:D-TRUST_Root_Class_3_CA_2_2009.pem
+#7 17.72 Adding debian:D-TRUST_Root_Class_3_CA_2_EV_2009.pem
+#7 17.72 Adding debian:DigiCert_Assured_ID_Root_CA.pem
+#7 17.72 Adding debian:DigiCert_Assured_ID_Root_G2.pem
+#7 17.72 Adding debian:DigiCert_Assured_ID_Root_G3.pem
+#7 17.72 Adding debian:DigiCert_Global_Root_CA.pem
+#7 17.72 Adding debian:DigiCert_Global_Root_G2.pem
+#7 17.72 Adding debian:DigiCert_Global_Root_G3.pem
+#7 17.73 Adding debian:DigiCert_High_Assurance_EV_Root_CA.pem
+#7 17.73 Adding debian:DigiCert_TLS_ECC_P384_Root_G5.pem
+#7 17.73 Adding debian:DigiCert_TLS_RSA4096_Root_G5.pem
+#7 17.73 Adding debian:DigiCert_Trusted_Root_G4.pem
+#7 17.73 Adding debian:Entrust.net_Premium_2048_Secure_Server_CA.pem
+#7 17.74 Adding debian:Entrust_Root_Certification_Authority.pem
+#7 17.74 Adding debian:Entrust_Root_Certification_Authority_-_EC1.pem
+#7 17.74 Adding debian:Entrust_Root_Certification_Authority_-_G2.pem
+#7 17.74 Adding debian:FIRMAPROFESIONAL_CA_ROOT-A_WEB.pem
+#7 17.74 Adding debian:GDCA_TrustAUTH_R5_ROOT.pem
+#7 17.75 Adding debian:GLOBALTRUST_2020.pem
+#7 17.75 Adding debian:GTS_Root_R1.pem
+#7 17.75 Adding debian:GTS_Root_R2.pem
+#7 17.75 Adding debian:GTS_Root_R3.pem
+#7 17.75 Adding debian:GTS_Root_R4.pem
+#7 17.75 Adding debian:GlobalSign_ECC_Root_CA_-_R4.pem
+#7 17.75 Adding debian:GlobalSign_ECC_Root_CA_-_R5.pem
+#7 17.75 Adding debian:GlobalSign_Root_CA.pem
+#7 17.76 Adding debian:GlobalSign_Root_CA_-_R3.pem
+#7 17.76 Adding debian:GlobalSign_Root_CA_-_R6.pem
+#7 17.76 Adding debian:GlobalSign_Root_E46.pem
+#7 17.76 Adding debian:GlobalSign_Root_R46.pem
+#7 17.77 Adding debian:Go_Daddy_Class_2_CA.pem
+#7 17.77 Adding debian:Go_Daddy_Root_Certificate_Authority_-_G2.pem
+#7 17.77 Adding debian:HARICA_TLS_ECC_Root_CA_2021.pem
+#7 17.77 Adding debian:HARICA_TLS_RSA_Root_CA_2021.pem
+#7 17.77 Adding debian:Hellenic_Academic_and_Research_Institutions_ECC_RootCA_2015.pem
+#7 17.77 Adding debian:Hellenic_Academic_and_Research_Institutions_RootCA_2015.pem
+#7 17.77 Adding debian:HiPKI_Root_CA_-_G1.pem
+#7 17.78 Adding debian:Hongkong_Post_Root_CA_3.pem
+#7 17.78 Adding debian:ISRG_Root_X1.pem
+#7 17.78 Adding debian:ISRG_Root_X2.pem
+#7 17.78 Adding debian:IdenTrust_Commercial_Root_CA_1.pem
+#7 17.79 Adding debian:IdenTrust_Public_Sector_Root_CA_1.pem
+#7 17.79 Adding debian:Izenpe.com.pem
+#7 17.79 Adding debian:Microsec_e-Szigno_Root_CA_2009.pem
+#7 17.79 Adding debian:Microsoft_ECC_Root_Certificate_Authority_2017.pem
+#7 17.79 Adding debian:Microsoft_RSA_Root_Certificate_Authority_2017.pem
+#7 17.79 Adding debian:NAVER_Global_Root_Certification_Authority.pem
+#7 17.80 Adding debian:NetLock_Arany_=Class_Gold=_F┼ætan├║s├¡tv├íny.pem
+#7 17.80 Adding debian:OISTE_WISeKey_Global_Root_GB_CA.pem
+#7 17.80 Adding debian:OISTE_WISeKey_Global_Root_GC_CA.pem
+#7 17.80 Adding debian:QuoVadis_Root_CA_1_G3.pem
+#7 17.81 Adding debian:QuoVadis_Root_CA_2.pem
+#7 17.81 Adding debian:QuoVadis_Root_CA_2_G3.pem
+#7 17.81 Adding debian:QuoVadis_Root_CA_3.pem
+#7 17.81 Adding debian:QuoVadis_Root_CA_3_G3.pem
+#7 17.81 Adding debian:SSL.com_EV_Root_Certification_Authority_ECC.pem
+#7 17.81 Adding debian:SSL.com_EV_Root_Certification_Authority_RSA_R2.pem
+#7 17.81 Adding debian:SSL.com_Root_Certification_Authority_ECC.pem
+#7 17.81 Adding debian:SSL.com_Root_Certification_Authority_RSA.pem
+#7 17.82 Adding debian:SSL.com_TLS_ECC_Root_CA_2022.pem
+#7 17.82 Adding debian:SSL.com_TLS_RSA_Root_CA_2022.pem
+#7 17.82 Adding debian:SZAFIR_ROOT_CA2.pem
+#7 17.82 Adding debian:Sectigo_Public_Server_Authentication_Root_E46.pem
+#7 17.82 Adding debian:Sectigo_Public_Server_Authentication_Root_R46.pem
+#7 17.83 Adding debian:SecureSign_Root_CA12.pem
+#7 17.83 Adding debian:SecureSign_Root_CA14.pem
+#7 17.83 Adding debian:SecureSign_Root_CA15.pem
+#7 17.83 Adding debian:SecureTrust_CA.pem
+#7 17.83 Adding debian:Secure_Global_CA.pem
+#7 17.83 Adding debian:Security_Communication_ECC_RootCA1.pem
+#7 17.83 Adding debian:Security_Communication_RootCA2.pem
+#7 17.84 Adding debian:Starfield_Class_2_CA.pem
+#7 17.84 Adding debian:Starfield_Root_Certificate_Authority_-_G2.pem
+#7 17.84 Adding debian:Starfield_Services_Root_Certificate_Authority_-_G2.pem
+#7 17.84 Adding debian:SwissSign_Gold_CA_-_G2.pem
+#7 17.84 Adding debian:T-TeleSec_GlobalRoot_Class_2.pem
+#7 17.84 Adding debian:T-TeleSec_GlobalRoot_Class_3.pem
+#7 17.85 Adding debian:TUBITAK_Kamu_SM_SSL_Kok_Sertifikasi_-_Surum_1.pem
+#7 17.85 Adding debian:TWCA_CYBER_Root_CA.pem
+#7 17.85 Adding debian:TWCA_Global_Root_CA.pem
+#7 17.85 Adding debian:TWCA_Root_Certification_Authority.pem
+#7 17.85 Adding debian:Telekom_Security_TLS_ECC_Root_2020.pem
+#7 17.85 Adding debian:Telekom_Security_TLS_RSA_Root_2023.pem
+#7 17.86 Adding debian:TeliaSonera_Root_CA_v1.pem
+#7 17.86 Adding debian:Telia_Root_CA_v2.pem
+#7 17.87 Adding debian:TrustAsia_Global_Root_CA_G3.pem
+#7 17.87 Adding debian:TrustAsia_Global_Root_CA_G4.pem
+#7 17.87 Adding debian:Trustwave_Global_Certification_Authority.pem
+#7 17.87 Adding debian:Trustwave_Global_ECC_P256_Certification_Authority.pem
+#7 17.87 Adding debian:Trustwave_Global_ECC_P384_Certification_Authority.pem
+#7 17.87 Adding debian:TunTrust_Root_CA.pem
+#7 17.87 Adding debian:UCA_Extended_Validation_Root.pem
+#7 17.88 Adding debian:UCA_Global_G2_Root.pem
+#7 17.88 Adding debian:USERTrust_ECC_Certification_Authority.pem
+#7 17.88 Adding debian:USERTrust_RSA_Certification_Authority.pem
+#7 17.89 Adding debian:XRamp_Global_CA_Root.pem
+#7 17.89 Adding debian:certSIGN_ROOT_CA.pem
+#7 17.89 Adding debian:certSIGN_Root_CA_G2.pem
+#7 17.89 Adding debian:e-Szigno_Root_CA_2017.pem
+#7 17.89 Adding debian:ePKI_Root_Certification_Authority.pem
+#7 17.89 Adding debian:emSign_ECC_Root_CA_-_C3.pem
+#7 17.90 Adding debian:emSign_Root_CA_-_C1.pem
+#7 17.90 Adding debian:emSign_Root_CA_-_G1.pem
+#7 17.90 Adding debian:vTrus_ECC_Root_CA.pem
+#7 17.90 Adding debian:vTrus_Root_CA.pem
+#7 17.92 done.
+#7 DONE 18.0s
+
+#8 [3/7] WORKDIR /app
+#8 DONE 0.0s
+
+#9 [4/7] COPY requirements.txt .
+#9 DONE 0.1s
+
+#10 [5/7] RUN pip install --no-cache-dir -r requirements.txt
+#10 3.460 Collecting pandas==3.0.5 (from -r requirements.txt (line 2))
+#10 4.344   Downloading pandas-3.0.5-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (79 kB)
+#10 5.240 Collecting numpy==2.5.3 (from -r requirements.txt (line 3))
+#10 5.537   Downloading numpy-2.5.3-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+#10 5.863 Collecting pyarrow==26.0.1 (from -r requirements.txt (line 4))
+#10 6.099   Downloading pyarrow-26.0.1-cp313-cp313-manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+#10 6.361 Collecting pyspark==4.3.0 (from -r requirements.txt (line 5))
+#10 6.536   Downloading pyspark-4.3.0.tar.gz (455.9 MB)
+#10 61.75      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 455.9/455.9 MB 8.6 MB/s  0:00:55
+#10 66.55   Installing build dependencies: started
+#10 70.00   Installing build dependencies: finished with status 'done'
+#10 70.00   Getting requirements to build wheel: started
+#10 70.37   Getting requirements to build wheel: finished with status 'done'
+#10 70.38   Preparing metadata (pyproject.toml): started
+#10 70.56   Preparing metadata (pyproject.toml): finished with status 'done'
+#10 70.75 Collecting psycopg==3.3.9 (from psycopg[binary]==3.3.9->-r requirements.txt (line 6))
+#10 70.93   Downloading psycopg-3.3.9-py3-none-any.whl.metadata (4.4 kB)
+#10 71.11 Collecting kafka-python==3.0.13 (from -r requirements.txt (line 7))
+#10 71.29   Downloading kafka_python-3.0.13-py3-none-any.whl.metadata (11 kB)
+#10 71.51 Collecting streamlit==1.67.0 (from -r requirements.txt (line 8))
+#10 71.68   Downloading streamlit-1.67.0-py3-none-any.whl.metadata (10 kB)
+#10 71.87 Collecting altair==6.3.0 (from -r requirements.txt (line 9))
+#10 72.05   Downloading altair-6.3.0-py3-none-any.whl.metadata (11 kB)
+#10 72.24 Collecting pytest==9.1.1 (from -r requirements.txt (line 10))
+#10 72.42   Downloading pytest-9.1.1-py3-none-any.whl.metadata (7.6 kB)
+#10 72.61 Collecting yfinance==1.8.0 (from -r requirements.txt (line 13))
+#10 72.85   Downloading yfinance-1.8.0-py3-none-any.whl.metadata (6.8 kB)
+#10 73.09 Collecting psutil==7.2.2 (from -r requirements.txt (line 14))
+#10 73.27   Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+#10 73.59 Collecting matplotlib==3.10.8 (from -r requirements.txt (line 17))
+#10 73.85   Downloading matplotlib-3.10.8-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (52 kB)
+#10 74.04 Collecting python-dateutil>=2.8.2 (from pandas==3.0.5->-r requirements.txt (line 2))
+#10 74.22   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+#10 74.50 Collecting py4j<0.10.9.10,>=0.10.9.7 (from pyspark==4.3.0->-r requirements.txt (line 5))
+#10 74.67   Downloading py4j-0.10.9.9-py2.py3-none-any.whl.metadata (1.3 kB)
+#10 74.86 Collecting click<9,>=7.0 (from streamlit==1.67.0->-r requirements.txt (line 8))
+#10 75.03   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#10 75.22 Collecting packaging>=20 (from streamlit==1.67.0->-r requirements.txt (line 8))
+#10 75.40   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#10 75.75 Collecting pillow<14,>=9.2.0 (from streamlit==1.67.0->-r requirements.txt (line 8))
+#10 75.93   Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+#10 76.11 Collecting pydeck<1,>=0.8.0b4 (from streamlit==1.67.0->-r requirements.txt (line 8))
+#10 76.29   Downloading pydeck-0.9.3-py2.py3-none-any.whl.metadata (4.2 kB)
+#10 76.60 Collecting protobuf<8,>=5.26.1 (from streamlit==1.67.0->-r requirements.txt (line 8))
+#10 76.78   Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl.metadata (595 bytes)
+#10 76.97 Collecting requests<3,>=2.27 (from streamlit==1.67.0->-r requirements.txt (line 8))
+#10 77.15   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+#10 77.33 Collecting typing-extensions<5,>=4.10.0 (from streamlit==1.67.0->-r requirements.txt (line 8))
+#10 77.51   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#10 77.70 Collecting starlette<2,>=0.46.0 (from streamlit==1.67.0->-r requirements.txt (line 8))
+#10 77.88   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+#10 78.08 Collecting uvicorn<1,>=0.30.0 (from streamlit==1.67.0->-r requirements.txt (line 8))
+#10 78.26   Downloading uvicorn-0.55.0-py3-none-any.whl.metadata (6.8 kB)
+#10 78.45 Collecting anyio<5,>=4.0.0 (from streamlit==1.67.0->-r requirements.txt (line 8))
+#10 78.62   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#10 78.82 Collecting python-multipart<1,>=0.0.10 (from streamlit==1.67.0->-r requirements.txt (line 8))
+#10 79.00   Downloading python_multipart-0.0.34-py3-none-any.whl.metadata (6.3 kB)
+#10 79.32 Collecting websockets<18,>=12.0.0 (from streamlit==1.67.0->-r requirements.txt (line 8))
+#10 79.52   Downloading websockets-17.4-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.3 kB)
+#10 79.72 Collecting itsdangerous<3,>=2.1.2 (from streamlit==1.67.0->-r requirements.txt (line 8))
+#10 79.89   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+#10 80.22 Collecting watchdog<8,>=2.1.5 (from streamlit==1.67.0->-r requirements.txt (line 8))
+#10 80.46   Downloading watchdog-7.1.1-py3-none-manylinux_2_17_x86_64.whl.metadata (69 kB)
+#10 80.66 Collecting jinja2 (from altair==6.3.0->-r requirements.txt (line 9))
+#10 80.85   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#10 81.05 Collecting jsonschema>=3.0 (from altair==6.3.0->-r requirements.txt (line 9))
+#10 81.22   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+#10 81.43 Collecting narwhals>=2.4.0 (from altair==6.3.0->-r requirements.txt (line 9))
+#10 81.61   Downloading narwhals-2.29.0-py3-none-any.whl.metadata (15 kB)
+#10 81.82 Collecting iniconfig>=1.0.1 (from pytest==9.1.1->-r requirements.txt (line 10))
+#10 81.99   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+#10 82.17 Collecting pluggy<2,>=1.5 (from pytest==9.1.1->-r requirements.txt (line 10))
+#10 82.35   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+#10 82.54 Collecting pygments>=2.7.2 (from pytest==9.1.1->-r requirements.txt (line 10))
+#10 82.72   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+#10 82.90 Collecting beautifulsoup4>=4.11.1 (from yfinance==1.8.0->-r requirements.txt (line 13))
+#10 83.08   Downloading beautifulsoup4-4.15.0-py3-none-any.whl.metadata (3.8 kB)
+#10 83.32 Collecting curl_cffi>=0.17 (from yfinance==1.8.0->-r requirements.txt (line 13))
+#10 83.50   Downloading curl_cffi-0.17.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (18 kB)
+#10 83.92 Collecting lxml>=4.9.0 (from yfinance==1.8.0->-r requirements.txt (line 13))
+#10 84.10   Downloading lxml-6.2.0-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (5.6 kB)
+#10 84.30 Collecting peewee>=3.16.2 (from yfinance==1.8.0->-r requirements.txt (line 13))
+#10 84.48   Downloading peewee-4.5.3-py3-none-any.whl.metadata (10 kB)
+#10 84.67 Collecting platformdirs>=2.0.0 (from yfinance==1.8.0->-r requirements.txt (line 13))
+#10 84.85   Downloading platformdirs-4.14.9-py3-none-any.whl.metadata (5.7 kB)
+#10 85.08 Collecting pytz>=2022.5 (from yfinance==1.8.0->-r requirements.txt (line 13))
+#10 85.26   Downloading pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+#10 85.56 Collecting contourpy>=1.0.1 (from matplotlib==3.10.8->-r requirements.txt (line 17))
+#10 85.74   Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+#10 85.92 Collecting cycler>=0.10 (from matplotlib==3.10.8->-r requirements.txt (line 17))
+#10 86.09   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+#10 86.42 Collecting fonttools>=4.22.0 (from matplotlib==3.10.8->-r requirements.txt (line 17))
+#10 86.60   Downloading fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+#10 86.87 Collecting kiwisolver>=1.3.1 (from matplotlib==3.10.8->-r requirements.txt (line 17))
+#10 87.04   Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+#10 87.24 Collecting pyparsing>=3 (from matplotlib==3.10.8->-r requirements.txt (line 17))
+#10 87.41   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+#10 87.75 Collecting psycopg-binary==3.3.9 (from psycopg[binary]==3.3.9->-r requirements.txt (line 6))
+#10 87.93   Downloading psycopg_binary-3.3.9-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.7 kB)
+#10 88.11 Collecting idna>=2.8 (from anyio<5,>=4.0.0->streamlit==1.67.0->-r requirements.txt (line 8))
+#10 88.29   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#10 88.59 Collecting charset_normalizer<4,>=2 (from requests<3,>=2.27->streamlit==1.67.0->-r requirements.txt (line 8))
+#10 88.77   Downloading charset_normalizer-3.5.3-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+#10 88.97 Collecting urllib3<3,>=1.26 (from requests<3,>=2.27->streamlit==1.67.0->-r requirements.txt (line 8))
+#10 89.14   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#10 89.33 Collecting certifi>=2023.5.7 (from requests<3,>=2.27->streamlit==1.67.0->-r requirements.txt (line 8))
+#10 89.50   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#10 89.69 Collecting h11>=0.8 (from uvicorn<1,>=0.30.0->streamlit==1.67.0->-r requirements.txt (line 8))
+#10 89.87   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#10 90.10 Collecting soupsieve>=1.6.1 (from beautifulsoup4>=4.11.1->yfinance==1.8.0->-r requirements.txt (line 13))
+#10 90.28   Downloading soupsieve-4.1.3-py3-none-any.whl.metadata (4.4 kB)
+#10 90.56 Collecting cffi>=2.1.1 (from curl_cffi>=0.17->yfinance==1.8.0->-r requirements.txt (line 13))
+#10 90.76   Downloading cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+#10 91.00 Collecting pycparser (from cffi>=2.1.1->curl_cffi>=0.17->yfinance==1.8.0->-r requirements.txt (line 13))
+#10 91.19   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+#10 91.45 Collecting MarkupSafe>=2.0 (from jinja2->altair==6.3.0->-r requirements.txt (line 9))
+#10 91.63   Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#10 91.81 Collecting attrs>=22.2.0 (from jsonschema>=3.0->altair==6.3.0->-r requirements.txt (line 9))
+#10 91.99   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+#10 92.17 Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=3.0->altair==6.3.0->-r requirements.txt (line 9))
+#10 92.34   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+#10 92.53 Collecting referencing>=0.28.4 (from jsonschema>=3.0->altair==6.3.0->-r requirements.txt (line 9))
+#10 92.71   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+#10 93.15 Collecting rpds-py>=0.25.0 (from jsonschema>=3.0->altair==6.3.0->-r requirements.txt (line 9))
+#10 93.33   Downloading rpds_py-2026.9.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+#10 93.52 Collecting tzdata (from python-dateutil>=2.8.2->pandas==3.0.5->-r requirements.txt (line 2))
+#10 93.69   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+#10 93.87 Downloading pandas-3.0.5-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (10.9 MB)
+#10 95.06    ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 10.9/10.9 MB 9.3 MB/s  0:00:01
+#10 95.23 Downloading numpy-2.5.3-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.7 MB)
+#10 96.69    ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 16.7/16.7 MB 11.5 MB/s  0:00:01
+#10 96.95 Downloading pyarrow-26.0.1-cp313-cp313-manylinux_2_28_x86_64.whl (55.0 MB)
+#10 102.3    ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 55.0/55.0 MB 10.2 MB/s  0:00:05
+#10 102.5 Downloading psycopg-3.3.9-py3-none-any.whl (219 kB)
+#10 102.8 Downloading kafka_python-3.0.13-py3-none-any.whl (614 kB)
+#10 102.9    ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 614.3/614.3 kB 11.5 MB/s  0:00:00
+#10 103.0 Downloading streamlit-1.67.0-py3-none-any.whl (11.2 MB)
+#10 104.5    ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 11.2/11.2 MB 7.3 MB/s  0:00:01
+#10 104.7 Downloading altair-6.3.0-py3-none-any.whl (797 kB)
+#10 104.9    ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 797.2/797.2 kB 7.7 MB/s  0:00:00
+#10 105.0 Downloading pytest-9.1.1-py3-none-any.whl (386 kB)
+#10 105.2 Downloading yfinance-1.8.0-py3-none-any.whl (158 kB)
+#10 105.4 Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+#10 105.6 Downloading matplotlib-3.10.8-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (8.7 MB)
+#10 106.4    ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 8.7/8.7 MB 11.1 MB/s  0:00:00
+#10 106.6 Downloading psycopg_binary-3.3.9-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (3.9 MB)
+#10 106.9    ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 3.9/3.9 MB 11.4 MB/s  0:00:00
+#10 107.1 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#10 107.3 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#10 107.5 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+#10 107.7 Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+#10 108.3    ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 7.1/7.1 MB 10.8 MB/s  0:00:00
+#10 108.5 Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+#10 108.7 Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl (343 kB)
+#10 108.9 Downloading py4j-0.10.9.9-py2.py3-none-any.whl (203 kB)
+#10 109.1 Downloading pydeck-0.9.3-py2.py3-none-any.whl (11.4 MB)
+#10 110.1    ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 11.4/11.4 MB 10.9 MB/s  0:00:01
+#10 110.3 Downloading python_multipart-0.0.34-py3-none-any.whl (32 kB)
+#10 110.5 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+#10 110.7 Downloading charset_normalizer-3.5.3-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (256 kB)
+#10 110.9 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#10 111.1 Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+#10 111.3 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#10 111.5 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#10 111.7 Downloading uvicorn-0.55.0-py3-none-any.whl (87 kB)
+#10 111.8 Downloading watchdog-7.1.1-py3-none-manylinux_2_17_x86_64.whl (116 kB)
+#10 112.0 Downloading websockets-17.4-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 kB)
+#10 112.2 Downloading beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)
+#10 112.4 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#10 112.6 Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (384 kB)
+#10 112.8 Downloading curl_cffi-0.17.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (14.1 MB)
+#10 114.2    ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 14.1/14.1 MB 10.2 MB/s  0:00:01
+#10 114.4 Downloading cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+#10 114.6 Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+#10 114.7 Downloading fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+#10 115.4    ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 6.7/6.7 MB 10.2 MB/s  0:00:00
+#10 115.6 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#10 115.8 Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+#10 115.9 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#10 116.1 Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+#10 116.3 Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+#10 116.5 Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+#10 116.7 Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+#10 116.8    ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 1.5/1.5 MB 10.3 MB/s  0:00:00
+#10 117.0 Downloading lxml-6.2.0-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)
+#10 117.6    ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 5.3/5.3 MB 9.0 MB/s  0:00:00
+#10 117.8 Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (23 kB)
+#10 118.0 Downloading narwhals-2.29.0-py3-none-any.whl (501 kB)
+#10 118.2 Downloading packaging-26.4-py3-none-any.whl (140 kB)
+#10 118.4 Downloading peewee-4.5.3-py3-none-any.whl (194 kB)
+#10 118.6 Downloading platformdirs-4.14.9-py3-none-any.whl (94 kB)
+#10 118.8 Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+#10 118.9    ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 1.3/1.3 MB 10.1 MB/s  0:00:00
+#10 119.1 Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+#10 119.4 Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+#10 119.6 Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+#10 119.8 Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+#10 120.0 Downloading rpds_py-2026.9.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (370 kB)
+#10 120.2 Downloading soupsieve-4.1.3-py3-none-any.whl (59 kB)
+#10 120.4 Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+#10 120.6 Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+#10 120.9 Building wheels for collected packages: pyspark
+#10 120.9   Building wheel for pyspark (pyproject.toml): started
+#10 134.2   Building wheel for pyspark (pyproject.toml): finished with status 'done'
+#10 134.5   Created wheel for pyspark: filename=pyspark-4.3.0-py2.py3-none-any.whl size=456587423 sha256=26ceac197e93bb6ec8124cf181660583886861fc21376140418cad02c1eb2406
+#10 134.5   Stored in directory: /tmp/pip-ephem-wheel-cache-d1jvjy_9/wheels/7f/4f/4d/1da12ee3fcd3848886924c18ae45041bf907b428f04d6af2d3
+#10 134.5 Successfully built pyspark
+#10 134.6 Installing collected packages: pytz, py4j, websockets, watchdog, urllib3, tzdata, typing-extensions, soupsieve, rpds-py, python-multipart, pyspark, pyparsing, pygments, pycparser, pyarrow, psycopg-binary, psycopg, psutil, protobuf, pluggy, platformdirs, pillow, peewee, packaging, numpy, narwhals, MarkupSafe, lxml, kiwisolver, kafka-python, itsdangerous, iniconfig, idna, h11, fonttools, cycler, click, charset_normalizer, certifi, attrs, uvicorn, requests, referencing, python-dateutil, pytest, jinja2, contourpy, cffi, beautifulsoup4, anyio, starlette, pydeck, pandas, matplotlib, jsonschema-specifications, curl_cffi, yfinance, jsonschema, altair, streamlit
+#10 151.6 
+#10 151.6 Successfully installed MarkupSafe-3.0.4 altair-6.3.0 anyio-4.16.0 attrs-26.1.0 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 click-8.5.1 contourpy-1.4.0 curl_cffi-0.17.0 cycler-0.12.1 fonttools-4.69.1 h11-0.16.0 idna-3.20 iniconfig-2.3.1 itsdangerous-2.2.0 jinja2-3.1.6 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 kafka-python-3.0.13 kiwisolver-1.5.1 lxml-6.2.0 matplotlib-3.10.8 narwhals-2.29.0 numpy-2.5.3 packaging-26.4 pandas-3.0.5 peewee-4.5.3 pillow-13.0.0 platformdirs-4.14.9 pluggy-1.7.0 protobuf-7.36.2 psutil-7.2.2 psycopg-3.3.9 psycopg-binary-3.3.9 py4j-0.10.9.9 pyarrow-26.0.1 pycparser-3.12 pydeck-0.9.3 pygments-2.21.0 pyparsing-3.3.3 pyspark-4.3.0 pytest-9.1.1 python-dateutil-4.0.0 python-multipart-0.0.34 pytz-2026.6 referencing-0.37.0 requests-2.34.2 rpds-py-2026.9.1 soupsieve-4.1.3 starlette-1.10.0 streamlit-1.67.0 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 uvicorn-0.55.0 watchdog-7.1.1 websockets-17.4 yfinance-1.8.0
+#10 151.6 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#10 151.6 
+#10 151.6 [notice] A new release of pip is available: 26.2.2 -> 26.3
+#10 151.6 [notice] To update, run: pip install --upgrade pip
+#10 DONE 152.1s
+
+#11 [6/7] RUN SPARK_LOCAL_IP=127.0.0.1 python -c "from pyspark.sql import SparkSession as S; S.builder.master('local[1]').config('spark.jars.packages','org.apache.spark:spark-sql-kafka-0-10_2.13:4.3.0').getOrCreate().stop()"
+#11 0.670 WARNING: Using incubator modules: jdk.incubator.vector
+#11 1.856 :: loading settings :: url = jar:file:/usr/local/lib/python3.13/site-packages/pyspark/jars/ivy-2.5.3.jar!/org/apache/ivy/core/settings/ivysettings.xml
+#11 1.914 Ivy Default Cache set to: /root/.ivy2.5.2/cache
+#11 1.914 The jars for the packages stored in: /root/.ivy2.5.2/jars
+#11 1.918 org.apache.spark#spark-sql-kafka-0-10_2.13 added as a dependency
+#11 1.919 :: resolving dependencies :: org.apache.spark#spark-submit-parent-e6920c0b-5627-4ef4-9bd0-70d3dc3e8adb;1.0
+#11 1.919 	confs: [default]
+#11 11.13 	found org.apache.spark#spark-sql-kafka-0-10_2.13;4.3.0 in central
+#11 11.73 	found org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.3.0 in central
+#11 12.12 	found org.apache.kafka#kafka-clients;3.9.2 in central
+#11 12.52 	found at.yawk.lz4#lz4-java;1.11.0 in central
+#11 12.98 	found org.xerial.snappy#snappy-java;1.1.10.8 in central
+#11 15.47 	found org.slf4j#slf4j-api;2.0.17 in central
+#11 18.33 	found org.apache.hadoop#hadoop-client-runtime;3.5.0 in central
+#11 18.76 	found org.apache.hadoop#hadoop-client-api;3.5.0 in central
+#11 19.15 	found com.google.code.findbugs#jsr305;3.0.0 in central
+#11 19.53 	found org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 in central
+#11 22.96 	found org.apache.commons#commons-pool2;2.13.1 in central
+#11 23.15 downloading https://repo1.maven.org/maven2/org/apache/spark/spark-sql-kafka-0-10_2.13/4.3.0/spark-sql-kafka-0-10_2.13-4.3.0.jar ...
+#11 23.90 	[SUCCESSFUL ] org.apache.spark#spark-sql-kafka-0-10_2.13;4.3.0!spark-sql-kafka-0-10_2.13.jar (937ms)
+#11 24.15 downloading https://repo1.maven.org/maven2/org/apache/spark/spark-token-provider-kafka-0-10_2.13/4.3.0/spark-token-provider-kafka-0-10_2.13-4.3.0.jar ...
+#11 24.43 	[SUCCESSFUL ] org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.3.0!spark-token-provider-kafka-0-10_2.13.jar (531ms)
+#11 24.62 downloading https://repo1.maven.org/maven2/org/scala-lang/modules/scala-parallel-collections_2.13/1.2.0/scala-parallel-collections_2.13-1.2.0.jar ...
+#11 25.30 	[SUCCESSFUL ] org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0!scala-parallel-collections_2.13.jar (870ms)
+#11 25.49 downloading https://repo1.maven.org/maven2/org/apache/kafka/kafka-clients/3.9.2/kafka-clients-3.9.2.jar ...
+#11 26.70 	[SUCCESSFUL ] org.apache.kafka#kafka-clients;3.9.2!kafka-clients.jar (1396ms)
+#11 26.90 downloading https://repo1.maven.org/maven2/com/google/code/findbugs/jsr305/3.0.0/jsr305-3.0.0.jar ...
+#11 27.09 	[SUCCESSFUL ] com.google.code.findbugs#jsr305;3.0.0!jsr305.jar (391ms)
+#11 27.28 downloading https://repo1.maven.org/maven2/org/apache/commons/commons-pool2/2.13.1/commons-pool2-2.13.1.jar ...
+#11 27.49 	[SUCCESSFUL ] org.apache.commons#commons-pool2;2.13.1!commons-pool2.jar (393ms)
+#11 27.67 downloading https://repo1.maven.org/maven2/org/apache/hadoop/hadoop-client-runtime/3.5.0/hadoop-client-runtime-3.5.0.jar ...
+#11 31.75 	[SUCCESSFUL ] org.apache.hadoop#hadoop-client-runtime;3.5.0!hadoop-client-runtime.jar (4264ms)
+#11 31.94 downloading https://repo1.maven.org/maven2/at/yawk/lz4/lz4-java/1.11.0/lz4-java-1.11.0.jar ...
+#11 32.63 	[SUCCESSFUL ] at.yawk.lz4#lz4-java;1.11.0!lz4-java.jar (879ms)
+#11 32.83 downloading https://repo1.maven.org/maven2/org/xerial/snappy/snappy-java/1.1.10.8/snappy-java-1.1.10.8.jar ...
+#11 33.65 	[SUCCESSFUL ] org.xerial.snappy#snappy-java;1.1.10.8!snappy-java.jar(bundle) (1024ms)
+#11 33.84 downloading https://repo1.maven.org/maven2/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar ...
+#11 34.03 	[SUCCESSFUL ] org.slf4j#slf4j-api;2.0.17!slf4j-api.jar (374ms)
+#11 34.21 downloading https://repo1.maven.org/maven2/org/apache/hadoop/hadoop-client-api/3.5.0/hadoop-client-api-3.5.0.jar ...
+#11 37.19 	[SUCCESSFUL ] org.apache.hadoop#hadoop-client-api;3.5.0!hadoop-client-api.jar (3156ms)
+#11 37.19 :: resolution report :: resolve 21043ms :: artifacts dl 14223ms
+#11 37.19 	:: modules in use:
+#11 37.19 	at.yawk.lz4#lz4-java;1.11.0 from central in [default]
+#11 37.19 	com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+#11 37.19 	org.apache.commons#commons-pool2;2.13.1 from central in [default]
+#11 37.19 	org.apache.hadoop#hadoop-client-api;3.5.0 from central in [default]
+#11 37.19 	org.apache.hadoop#hadoop-client-runtime;3.5.0 from central in [default]
+#11 37.19 	org.apache.kafka#kafka-clients;3.9.2 from central in [default]
+#11 37.19 	org.apache.spark#spark-sql-kafka-0-10_2.13;4.3.0 from central in [default]
+#11 37.19 	org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.3.0 from central in [default]
+#11 37.19 	org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 from central in [default]
+#11 37.19 	org.slf4j#slf4j-api;2.0.17 from central in [default]
+#11 37.19 	org.xerial.snappy#snappy-java;1.1.10.8 from central in [default]
+#11 37.19 	---------------------------------------------------------------------
+#11 37.19 	|                  |            modules            ||   artifacts   |
+#11 37.19 	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+#11 37.19 	---------------------------------------------------------------------
+#11 37.19 	|      default     |   11  |   11  |   11  |   0   ||   11  |   11  |
+#11 37.19 	---------------------------------------------------------------------
+#11 37.19 :: retrieving :: org.apache.spark#spark-submit-parent-e6920c0b-5627-4ef4-9bd0-70d3dc3e8adb
+#11 37.20 	confs: [default]
+#11 37.25 	11 artifacts copied, 0 already retrieved (62892kB/51ms)
+#11 37.41 26/11/29 05:47:06 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+#11 37.61 Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+#11 37.61 Setting default log level to "WARN".
+#11 37.61 To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+#11 38.03 /usr/local/lib/python3.13/site-packages/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+#11 38.03   require_minimum_pandas_version()
+#11 DONE 41.9s
+
+#12 [7/7] COPY . .
+#12 DONE 0.1s
+
+#13 exporting to image
+#13 exporting layers
+#13 exporting layers 31.9s done
+#13 exporting manifest sha256:fc581473bd45e6010e08f93f7bf3720e1cb32d6a5491af6b94fce253fae1b808 0.0s done
+#13 exporting config sha256:ecc564cd019c52e80658a26f4531d329612f443fa8e97739bf5f9d361aafdea1 done
+#13 exporting attestation manifest sha256:1b31408aa7fc02ff24e693188227b3895f0ab1ac7bf23214e88750b1e65bc5ff 0.0s done
+#13 exporting manifest list sha256:f6d64286b00c8119ab9cb69bc4928d61b1ac59151031927299f675be90e5b8d6 0.0s done
+#13 naming to docker.io/library/8k-impact-engine-tools:latest done
+#13 unpacking to docker.io/library/8k-impact-engine-tools:latest
+#13 unpacking to docker.io/library/8k-impact-engine-tools:latest 9.4s done
+#13 DONE 41.4s
+
+#14 resolving provenance for metadata file
+#14 DONE 0.0s
+ Image 8k-impact-engine-tools Built 

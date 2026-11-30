@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="charts.css"><style>html,body{margin:0;background:#fff}body{padding:2px}#root{display:flow-root}</style></head>
+<body class="ie"><div id="root"></div>
+<script src="charts.js"></script>
+<script>
+/* Streamlit component bridge: one iframe renders one widget (price, react, stories, map). */
+const send=(type,rest={})=>window.parent.postMessage({isStreamlitMessage:true,type,...rest},"*");
+let nonce=0,fp=null,handle=null;
+const height=()=>send("streamlit:setFrameHeight",{height:Math.ceil(document.getElementById("root").getBoundingClientRect().height)+6});
+const go=target=>send("streamlit:setComponentValue",{value:{go:target,nonce:++nonce},dataType:"json"});
+new ResizeObserver(height).observe(document.getElementById("root"));
+window.addEventListener("message",e=>{
+  if(e.source!==window.parent||e.data.type!=="streamlit:render")return;
+  const a=e.data.args,key=JSON.stringify([a.kind,a.co&&a.co.tk,a.opt,a.code,a.view&&a.view.asOf,a.sig]);
+  if(key===fp){height();return}
+  fp=key;if(handle&&handle.stop)handle.stop();
+  const el=document.getElementById("root"),V=a.view,o=Object.assign({go,onDraw:height,now:a.now?Date.parse(a.now):Date.now()},a.opt||{});
+  if(a.kind==="price")IE.priceChart(el,V,a.co,o);
+  else if(a.kind==="react")IE.reactChart(el,V,a.code,a.mine,a.name||"",o);
+  else if(a.kind==="dots"){let w=o.window||5;const r=()=>{el.innerHTML=`<div class="top"><div><h2>Every past case</h2><p class="sub">Each dot is one real past filing's move ${IE.u.WL[w]}, after removing the market's move (${Math.min(300,V.events[a.code].n)} spread over the years, out of ${V.events[a.code].n.toLocaleString()}). The shaded band holds the middle half.</p></div><div class="seg" data-w>${[1,5,20].map(x=>`<button data-x="${x}" aria-pressed="${w===x}">${IE.u.WS[x]}</button>`).join("")}</div></div>`+IE.dotStrip(V,a.code,w);el.querySelector("[data-w]").onclick=e=>{if(e.target.dataset.x){w=+e.target.dataset.x;r();height()}}};r()}
+  else if(a.kind==="map")IE.companyMap(el,V,a.co,o);
+  else if(a.kind==="stories")handle=IE.briefing(el,V,Object.assign(o,{done:()=>go("done")}));
+  height();
+});
+send("streamlit:componentReady",{apiVersion:1});
+</script></body></html>

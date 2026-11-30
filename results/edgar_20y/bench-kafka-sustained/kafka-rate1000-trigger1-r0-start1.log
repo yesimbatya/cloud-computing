@@ -1,0 +1,429 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+:: loading settings :: url = jar:file:/usr/local/lib/python3.13/site-packages/pyspark/jars/ivy-2.5.3.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2.5.2/cache
+The jars for the packages stored in: /root/.ivy2.5.2/jars
+org.apache.spark#spark-sql-kafka-0-10_2.13 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-f83f2592-4873-46db-abc2-60f3abb35464;1.0
+	confs: [default]
+	found org.apache.spark#spark-sql-kafka-0-10_2.13;4.3.0 in central
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.3.0 in central
+	found org.apache.kafka#kafka-clients;3.9.2 in central
+	found at.yawk.lz4#lz4-java;1.11.0 in central
+	found org.xerial.snappy#snappy-java;1.1.10.8 in central
+	found org.slf4j#slf4j-api;2.0.17 in central
+	found org.apache.hadoop#hadoop-client-runtime;3.5.0 in central
+	found org.apache.hadoop#hadoop-client-api;3.5.0 in central
+	found com.google.code.findbugs#jsr305;3.0.0 in central
+	found org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 in central
+	found org.apache.commons#commons-pool2;2.13.1 in central
+:: resolution report :: resolve 566ms :: artifacts dl 22ms
+	:: modules in use:
+	at.yawk.lz4#lz4-java;1.11.0 from central in [default]
+	com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+	org.apache.commons#commons-pool2;2.13.1 from central in [default]
+	org.apache.hadoop#hadoop-client-api;3.5.0 from central in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.5.0 from central in [default]
+	org.apache.kafka#kafka-clients;3.9.2 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.13;4.3.0 from central in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.13;4.3.0 from central in [default]
+	org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 from central in [default]
+	org.slf4j#slf4j-api;2.0.17 from central in [default]
+	org.xerial.snappy#snappy-java;1.1.10.8 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   11  |   0   |   0   |   0   ||   11  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-f83f2592-4873-46db-abc2-60f3abb35464
+	confs: [default]
+	0 artifacts copied, 11 already retrieved (0kB/9ms)
+26/11/29 06:05:01 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/usr/local/lib/python3.13/site-packages/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:py4j.java_gateway:Callback Server Starting
+INFO:py4j.java_gateway:Socket listening on ('127.0.0.1', 40503)
+26/11/29 06:05:07 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+INFO:py4j.clientserver:Python Server ready to receive messages
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+[Stage 0:>                                                          (0 + 2) / 4]                                                                                INFO:root:batch=0 records=625
+INFO:py4j.clientserver:Python Server ready to receive messages
+INFO:py4j.clientserver:Received command c on object id p1
+26/11/29 06:05:11 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 3223 milliseconds
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=1 records=2640
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=2 records=735
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=3 records=900
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=4 records=1004
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=5 records=999
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=6 records=998
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=7 records=1001
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=8 records=998
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=9 records=1000
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=10 records=999
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=11 records=1003
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=12 records=989
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=13 records=1011
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=14 records=986
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=15 records=1012
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=16 records=992
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=17 records=1009
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=18 records=997
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=19 records=973
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=20 records=1029
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=21 records=1001
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=22 records=997
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=23 records=1002
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=24 records=994
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=25 records=990
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=26 records=970
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=27 records=1038
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=28 records=1004
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=29 records=1004
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=30 records=1001
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=31 records=984
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=32 records=1016
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=33 records=998
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=34 records=993
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=35 records=987
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=36 records=1021
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=37 records=979
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=38 records=1017
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=39 records=982
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=40 records=1005
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=41 records=1016
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=42 records=981
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=43 records=1009
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=44 records=1012
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=45 records=982
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=46 records=1017
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=47 records=985
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=48 records=1014
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=49 records=999
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=50 records=969
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=51 records=1033
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=52 records=988
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=53 records=1012
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=54 records=1001
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=55 records=990
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=56 records=1007
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=57 records=981
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=58 records=1021
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=59 records=1003
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=60 records=993
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=61 records=1006
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=62 records=972
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=63 records=995
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=64 records=1030
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=65 records=1001
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=66 records=1001
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=67 records=980
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=68 records=979
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=69 records=1018
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=70 records=1021
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=71 records=1002
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=72 records=999
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+INFO:root:batch=73 records=967
+INFO:py4j.clientserver:Received command c on object id p1
+INFO:py4j.clientserver:Received command c on object id p0
+/usr/local/lib/python3.13/site-packages/pyspark/sql/pandas/conversion.py:324: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+[Stage 74:===========================================>              (3 + 1) / 4]                                                                                INFO:root:batch=74 records=133
+INFO:py4j.clientserver:Received command c on object id p1
+26/11/29 06:06:25 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1171 milliseconds

@@ -1,0 +1,8 @@
+docker : time="2026-11-29T12:36:54+08:00" level=warning msg="Warning: No resource found to remove for project 
+\"adil-v2\"."
+At C:\Academic\Year 3 HKUST\Semester 5\COMP4651 Cloud Computing\Project\run_laptop_checks.ps1:34 char:5
++     docker compose -p adil-v2 down
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (time="2026-11-2...t \"adil-v2\".":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

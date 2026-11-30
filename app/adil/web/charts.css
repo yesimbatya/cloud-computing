@@ -1,0 +1,80 @@
+/* Shared tokens and chart styles. Used by the Streamlit components and the offline HTML. */
+@font-face{font-family:"Geist";font-weight:400;font-display:swap;src:url(fonts/geist-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Geist";font-weight:500;font-display:swap;src:url(fonts/geist-sans-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Geist";font-weight:600;font-display:swap;src:url(fonts/geist-sans-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Geist";font-weight:700;font-display:swap;src:url(fonts/geist-sans-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Geist Mono";font-weight:400;font-display:swap;src:url(fonts/geist-mono-latin-400-normal.woff2) format("woff2")}
+:root{/* Stripe-inspired palette: indigo accent, deep navy ink, cool off-white. Green = up, red = down, always. */
+ --bg:#f6f9fc;--side:#ffffff;--surface:#ffffff;--surface2:#f0f4f9;--line:#e3e8ee;--ink:#0d253d;--body:#273951;--mute:#64748d;
+ --accent:#533afd;--accent-2:#665efd;--accent-ink:#fff;--accent-soft:#ecebff;--up:#0e9f6e;--up-soft:#dcf5ea;--down:#df1b41;--down-soft:#fde7ec;--amber:#9b6829;--amber-soft:#f8eedd;
+ --typ:#1c1e54;--ghost:#cfd7e3;--peer:#7a8aa6;--band:rgba(83,58,253,.06);--pulse:rgba(83,58,253,.45);--glow-1:rgba(83,58,253,.12);--glow-2:rgba(249,107,238,.07);--r:12px;--r-in:6px;
+ --ease-out:cubic-bezier(.16,1,.3,1);--ease-io:cubic-bezier(.65,0,.35,1)}
+.ie{font:15px/1.5 "Geist",system-ui,"Segoe UI",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.ie *{box-sizing:border-box}.ie .num{font-variant-numeric:tabular-nums}
+.ie h2{font-size:19px;font-weight:600;letter-spacing:-.015em;margin:0;text-wrap:balance}
+.ie .sub{color:var(--mute);margin:4px 0 0;font-size:14.5px}
+.ie .up{color:var(--up)}.ie .down{color:var(--down)}.ie .mute{color:var(--mute)}
+.ie button{font:inherit;color:inherit;cursor:pointer}
+.ie button:active{transform:scale(.97)}
+.ie .seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--surface2)}
+.ie .seg button{border:0;background:transparent;border-radius:999px;padding:5px 12px;font-size:13px;color:var(--mute);transition:background .15s,color .15s,transform .12s}
+.ie .seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.ie .top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.ie svg text{font-family:inherit;font-size:12px;fill:var(--mute);paint-order:stroke;stroke:var(--surface);stroke-width:4px;stroke-linejoin:round}
+.ie svg .s{fill:var(--ink);font-weight:600}
+/* price chart */
+.ie .pv{font-size:34px;font-weight:600;letter-spacing:-.035em;line-height:1}
+.ie .pd{font-size:14.5px;margin-top:6px}.ie .pd .mute{margin-left:4px}
+.ie .pwrap{position:relative;margin-top:12px}
+.ie .pwrap svg{display:block;width:100%;height:auto;touch-action:none;transition:opacity .18s var(--ease-out)}
+.ie .pwrap svg.fade{opacity:0;transition-duration:.12s}
+.ie .mk{cursor:pointer}.ie .mk circle.o{transition:r .12s var(--ease-out)}.ie .mk:hover circle.o{r:8}
+.ie .tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 11px;font-size:12.5px;line-height:1.45;box-shadow:0 12px 30px -14px rgba(0,0,0,.35);white-space:nowrap;z-index:3;
+ transform:translate(-50%,-100%) scale(.95);transform-origin:50% 100%;opacity:0;transition:opacity .16s var(--ease-out),transform .16s var(--ease-out)}
+.ie .tip.on{opacity:1;transform:translate(-50%,-100%) scale(1)}
+.ie .tip b{font-size:13px}
+.ie .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--mute);margin-top:10px}
+.ie .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.ie .legend i.ln{width:18px;height:0;border-radius:0;border-top:3px solid;vertical-align:3px}
+/* reaction chart draw-in */
+.ie .draw path.ln{stroke-dasharray:1;stroke-dashoffset:1;animation:drawln .9s var(--ease-out) forwards}
+.ie .draw path.ln.g{animation-duration:.7s}.ie .draw path.ln.b{animation-delay:.35s}.ie .draw path.ln.t{animation-delay:.55s}.ie .draw path.ln.m{animation-delay:.85s}
+.ie .draw .late{opacity:0;animation:fadein .3s var(--ease-out) 1.1s forwards}
+@keyframes drawln{to{stroke-dashoffset:0}}@keyframes fadein{to{opacity:1}}
+.ie .mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.ie .mini div{background:var(--surface2);border-radius:var(--r-in);padding:10px 12px}
+.ie .mini b{display:block;font-size:19px;letter-spacing:-.02em}.ie .mini span{font-size:12.5px;color:var(--mute)}
+/* knowledge map */
+.ie .graphwrap{position:relative;height:420px;overflow:hidden;border-radius:var(--r-in)}
+.ie .graphwrap svg{width:100%;height:100%;cursor:grab;touch-action:none}
+.ie .gnode text{font-size:11.5px;fill:var(--body);pointer-events:none}
+.ie .gnode{transition:opacity .2s}.ie .glink{transition:opacity .2s}
+.ie .glegend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--mute);padding:10px 2px 0}
+.ie .glegend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.ie .ginfo{position:absolute;right:10px;top:10px;width:250px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:11px 13px;font-size:13px;box-shadow:0 12px 30px -16px rgba(0,0,0,.4)}
+.ie .ginfo a,.ie a{color:var(--accent);text-decoration:none;cursor:pointer}.ie a:hover{text-decoration:underline}
+/* stories */
+.ie .story{width:100%;max-width:430px;height:640px;margin:0 auto;border-radius:24px;background:var(--surface);position:relative;overflow:hidden;display:flex;flex-direction:column;padding:28px 26px 20px;border:1px solid var(--line)}
+.ie .bars{position:absolute;top:12px;left:14px;right:14px;display:flex;gap:4px}
+.ie .bars span{flex:1;height:3px;border-radius:2px;background:var(--line);overflow:hidden}.ie .bars span i{display:block;height:100%;width:0;background:var(--ink)}
+.ie .bars span.done i{width:100%}.ie .bars span.run i{animation:fill var(--dur) linear forwards}
+@keyframes fill{to{width:100%}}
+.ie .story .x{position:absolute;top:22px;right:14px;border:0;background:transparent;font-size:20px;color:var(--mute);z-index:4}
+.ie .story .kick{font-size:13px;color:var(--mute);margin-top:18px;display:flex;align-items:center;gap:8px}
+.ie .story .tk{font-size:46px;font-weight:700;letter-spacing:-.04em;line-height:1;margin-top:12px}
+.ie .story .ev{font-size:22px;font-weight:600;letter-spacing:-.02em;margin-top:6px;line-height:1.2}
+.ie .story .huge{font-size:60px;font-weight:700;letter-spacing:-.05em;line-height:1;margin-top:22px}
+.ie .story .why{font-size:15px;color:var(--body);margin-top:10px}
+.ie .story .tap{position:absolute;inset:40px 0 0;display:grid;grid-template-columns:1fr 2fr}
+.ie .story .tap button{border:0;background:transparent}.ie .story .tap button:active{transform:none}
+.ie .story .foot{margin-top:auto;font-size:12px;color:var(--mute);position:relative;z-index:2}
+.ie .story .body{position:relative;z-index:2;pointer-events:none;animation:cardin .35s var(--ease-out)}
+@keyframes cardin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.ie .qlist .q{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.ie .pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;padding:2px 9px;border-radius:999px;background:var(--surface2);color:var(--body);border:1px solid var(--line);white-space:nowrap}
+.ie .pill.acc{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+.ie .btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 16px;font-size:14px;transition:transform .12s,background .15s}
+.ie .btn.pri{background:var(--accent);color:var(--accent-ink);border-color:transparent}
+.live{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);animation:pulse 1.8s infinite;flex:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 var(--pulse)}70%{box-shadow:0 0 0 7px transparent}100%{box-shadow:0 0 0 0 transparent}}
+@media(prefers-reduced-motion:reduce){.ie *,.live{animation:none!important;transition:none!important}.ie .draw path.ln{stroke-dashoffset:0}.ie .draw .late{opacity:1}}

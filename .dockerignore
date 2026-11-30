@@ -1,0 +1,8 @@
+__pycache__
+.pytest_cache
+.git
+results
+data
+*.zip
+
+node_modules/

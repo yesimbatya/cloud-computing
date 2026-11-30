@@ -1,0 +1,201 @@
+{
+  "result": {
+    "source": "kafka",
+    "rate_per_s": 100,
+    "sent": 15000,
+    "kills": 10,
+    "alerts_when_killed": 630,
+    "alerts_after_restart": 15000,
+    "unique_alerts": 15000,
+    "lost": 0,
+    "duplicates": 0,
+    "records_logged_total": 15000,
+    "records_replayed": 0,
+    "kills_with_replay": 0
+  },
+  "kills": [
+    {
+      "kill": 1,
+      "alerts_stored": 630,
+      "records_logged": 630,
+      "written_not_logged": 0
+    },
+    {
+      "kill": 2,
+      "alerts_stored": 2230,
+      "records_logged": 2230,
+      "written_not_logged": 0
+    },
+    {
+      "kill": 3,
+      "alerts_stored": 3630,
+      "records_logged": 3630,
+      "written_not_logged": 0
+    },
+    {
+      "kill": 4,
+      "alerts_stored": 4930,
+      "records_logged": 4930,
+      "written_not_logged": 0
+    },
+    {
+      "kill": 5,
+      "alerts_stored": 6430,
+      "records_logged": 6430,
+      "written_not_logged": 0
+    },
+    {
+      "kill": 6,
+      "alerts_stored": 7830,
+      "records_logged": 7830,
+      "written_not_logged": 0
+    },
+    {
+      "kill": 7,
+      "alerts_stored": 9430,
+      "records_logged": 9430,
+      "written_not_logged": 0
+    },
+    {
+      "kill": 8,
+      "alerts_stored": 10730,
+      "records_logged": 10730,
+      "written_not_logged": 0
+    },
+    {
+      "kill": 9,
+      "alerts_stored": 12130,
+      "records_logged": 12130,
+      "written_not_logged": 0
+    },
+    {
+      "kill": 10,
+      "alerts_stored": 13630,
+      "records_logged": 13630,
+      "written_not_logged": 0
+    }
+  ],
+  "events": [
+    {
+      "t": "2026-11-29T06:46:54.705325+00:00",
+      "event": "stream started"
+    },
+    {
+      "t": "2026-11-29T06:46:54.706506+00:00",
+      "event": "replay started",
+      "messages": 15000,
+      "rate_per_s": 100
+    },
+    {
+      "t": "2026-11-29T06:47:01.945626+00:00",
+      "event": "stream killed (SIGKILL)",
+      "alerts_stored": 630,
+      "records_logged": 630
+    },
+    {
+      "t": "2026-11-29T06:47:11.060992+00:00",
+      "event": "stream restarted on the same checkpoint"
+    },
+    {
+      "t": "2026-11-29T06:47:17.874526+00:00",
+      "event": "stream killed (SIGKILL)",
+      "alerts_stored": 2230,
+      "records_logged": 2230
+    },
+    {
+      "t": "2026-11-29T06:47:26.893282+00:00",
+      "event": "stream restarted on the same checkpoint"
+    },
+    {
+      "t": "2026-11-29T06:47:32.026313+00:00",
+      "event": "stream killed (SIGKILL)",
+      "alerts_stored": 3630,
+      "records_logged": 3630
+    },
+    {
+      "t": "2026-11-29T06:47:40.840962+00:00",
+      "event": "stream restarted on the same checkpoint"
+    },
+    {
+      "t": "2026-11-29T06:47:45.171989+00:00",
+      "event": "stream killed (SIGKILL)",
+      "alerts_stored": 4930,
+      "records_logged": 4930
+    },
+    {
+      "t": "2026-11-29T06:47:53.988206+00:00",
+      "event": "stream restarted on the same checkpoint"
+    },
+    {
+      "t": "2026-11-29T06:47:59.584362+00:00",
+      "event": "stream killed (SIGKILL)",
+      "alerts_stored": 6430,
+      "records_logged": 6430
+    },
+    {
+      "t": "2026-11-29T06:48:08.399057+00:00",
+      "event": "stream restarted on the same checkpoint"
+    },
+    {
+      "t": "2026-11-29T06:48:13.470737+00:00",
+      "event": "stream killed (SIGKILL)",
+      "alerts_stored": 7830,
+      "records_logged": 7830
+    },
+    {
+      "t": "2026-11-29T06:48:22.490354+00:00",
+      "event": "stream restarted on the same checkpoint"
+    },
+    {
+      "t": "2026-11-29T06:48:29.464977+00:00",
+      "event": "stream killed (SIGKILL)",
+      "alerts_stored": 9430,
+      "records_logged": 9430
+    },
+    {
+      "t": "2026-11-29T06:48:38.178731+00:00",
+      "event": "stream restarted on the same checkpoint"
+    },
+    {
+      "t": "2026-11-29T06:48:42.753172+00:00",
+      "event": "stream killed (SIGKILL)",
+      "alerts_stored": 10730,
+      "records_logged": 10730
+    },
+    {
+      "t": "2026-11-29T06:48:51.568497+00:00",
+      "event": "stream restarted on the same checkpoint"
+    },
+    {
+      "t": "2026-11-29T06:48:57.022908+00:00",
+      "event": "stream killed (SIGKILL)",
+      "alerts_stored": 12130,
+      "records_logged": 12130
+    },
+    {
+      "t": "2026-11-29T06:49:05.639213+00:00",
+      "event": "stream restarted on the same checkpoint"
+    },
+    {
+      "t": "2026-11-29T06:49:11.626648+00:00",
+      "event": "stream killed (SIGKILL)",
+      "alerts_stored": 13630,
+      "records_logged": 13630
+    },
+    {
+      "t": "2026-11-29T06:49:20.042836+00:00",
+      "event": "stream restarted on the same checkpoint"
+    },
+    {
+      "t": "2026-11-29T06:49:24.703255+00:00",
+      "event": "replay finished",
+      "sent": 15000
+    },
+    {
+      "t": "2026-11-29T06:49:36.474485+00:00",
+      "event": "final count",
+      "alerts": 15000,
+      "unique": 15000
+    }
+  ]
+}

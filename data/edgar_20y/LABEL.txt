@@ -1,0 +1,1 @@
+Real data: SEC EDGAR 8-K filings 2005-01-01 to 2026-11-15, 300 companies; Yahoo prices to 2026-11-13

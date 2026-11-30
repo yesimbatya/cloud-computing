@@ -1,0 +1,39 @@
+docker : time="2026-11-29T13:43:29+08:00" level=warning msg="Warning: No resource found to remove for project \"adil-v2\"."
+At C:\Academic\Year 3 HKUST\Semester 5\COMP4651 Cloud Computing\Project\run_final_checks.ps1:25 char:5
++     docker compose -p adil-v2 down
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (time="2026-11-2...t \"adil-v2\".":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+docker :  Container 8k-impact-engine-stream-1 Stopping 
+At C:\Academic\Year 3 HKUST\Semester 5\COMP4651 Cloud Computing\Project\run_final_checks.ps1:26 char:5
++     docker compose down -v
++     ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container 8k-i...eam-1 Stopping :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container 8k-impact-engine-ui-1 Stopping 
+ Container 8k-impact-engine-ui-1 Stopped 
+ Container 8k-impact-engine-ui-1 Removing 
+ Container 8k-impact-engine-ui-1 Removed 
+ Container 8k-impact-engine-stream-1 Stopped 
+ Container 8k-impact-engine-stream-1 Removing 
+ Container 8k-impact-engine-stream-1 Removed 
+ Container 8k-impact-engine-kafka-init-1 Stopping 
+ Container 8k-impact-engine-postgres-1 Stopping 
+ Container 8k-impact-engine-kafka-init-1 Stopped 
+ Container 8k-impact-engine-kafka-init-1 Removing 
+ Container 8k-impact-engine-kafka-init-1 Removed 
+ Container 8k-impact-engine-kafka-1 Stopping 
+ Container 8k-impact-engine-postgres-1 Stopped 
+ Container 8k-impact-engine-postgres-1 Removing 
+ Container 8k-impact-engine-postgres-1 Removed 
+ Container 8k-impact-engine-kafka-1 Stopped 
+ Container 8k-impact-engine-kafka-1 Removing 
+ Container 8k-impact-engine-kafka-1 Removed 
+ Volume 8k-impact-engine_postgres_data Removing 
+ Volume 8k-impact-engine_kafka_data Removing 
+ Network 8k-impact-engine_default Removing 
+ Volume 8k-impact-engine_postgres_data Removed 
+ Volume 8k-impact-engine_kafka_data Removed 
+ Network 8k-impact-engine_default Removed 

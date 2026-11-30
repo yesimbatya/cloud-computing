@@ -1,0 +1,23 @@
+docker :  Container 8k-impact-engine-postgres-1 Running 
+At C:\Academic\Year 3 HKUST\Semester 5\COMP4651 Cloud Computing\Project\run_extra_checks.ps1:36 char:5
++     docker compose run --rm tools python -m bench.stream_matrix --sou ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container 8k-i...gres-1 Running :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container 8k-impact-engine-postgres-1 Waiting 
+ Container 8k-impact-engine-postgres-1 Healthy 
+ Container 8k-impact-engine-tools-run-165cdcabedfd Creating 
+ Container 8k-impact-engine-tools-run-165cdcabedfd Created 
+{'t': '2026-11-29T06:06:38.346032+00:00', 'event': 'stream started'}
+/app/bench/stream_matrix.py:75: DeprecationWarning: key_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+/app/bench/stream_matrix.py:75: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+{'t': '2026-11-29T06:07:00.422079+00:00', 'event': 'round 1 sent', 'sent': 1000, 'alerts': 1000, 'unique': 1000, 'records_processed': 1000}
+/app/bench/stream_matrix.py:75: DeprecationWarning: key_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+/app/bench/stream_matrix.py:75: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  return KafkaSink(self.args.bootstrap, self.topic)
+{'t': '2026-11-29T06:07:20.446662+00:00', 'event': 'round 2 sent', 'sent': 1000, 'alerts': 1000, 'unique': 1000, 'records_processed': 2000}
+{"source": "kafka", "rate_per_s": 100, "messages_per_round": 1000, "sent_total": 2000, "records_processed_by_stream": 2000, "alerts_after_round_1": 1000, "alerts_after_round_2": 1000, "unique_alerts": 1000, "repeats_absorbed": 1000, "duplicates_stored": 0, "lost": 0}

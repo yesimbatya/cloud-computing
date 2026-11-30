@@ -1,0 +1,10 @@
+{
+  "independent_check": {
+    "checked": 500,
+    "seed": 1,
+    "max_abs_difference": 0.0,
+    "over_1e-9": 0
+  },
+  "single_item_filings": 47496,
+  "filings": 60792
+}

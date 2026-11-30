@@ -1,0 +1,2734 @@
+{
+ "AAPL": {
+  "name": "Apple Inc.",
+  "industry": "Electronic Computers",
+  "sector": "Technology",
+  "sic": "3571",
+  "cik": "0000320193",
+  "portfolio": true,
+  "verified": true
+ },
+ "MSFT": {
+  "name": "MICROSOFT CORP",
+  "industry": "Services-Prepackaged Software",
+  "sector": "Technology",
+  "sic": "7372",
+  "cik": "0000789019",
+  "portfolio": true,
+  "verified": true
+ },
+ "NVDA": {
+  "name": "NVIDIA CORP",
+  "industry": "Semiconductors & Related Devices",
+  "sector": "Technology",
+  "sic": "3674",
+  "cik": "0001045810",
+  "portfolio": true,
+  "verified": true
+ },
+ "GOOGL": {
+  "name": "Alphabet Inc.",
+  "industry": "Services-Computer Programming, Data Processing, Etc.",
+  "sector": "Communication",
+  "sic": "7370",
+  "cik": "0001652044",
+  "portfolio": true,
+  "verified": true
+ },
+ "META": {
+  "name": "Meta Platforms, Inc.",
+  "industry": "Services-Computer Programming, Data Processing, Etc.",
+  "sector": "Communication",
+  "sic": "7370",
+  "cik": "0001326801",
+  "portfolio": true,
+  "verified": true
+ },
+ "NFLX": {
+  "name": "NETFLIX INC",
+  "industry": "Services-Video Tape Rental",
+  "sector": "Communication",
+  "sic": "7841",
+  "cik": "0001065280",
+  "portfolio": true,
+  "verified": true
+ },
+ "DIS": {
+  "name": "Walt Disney Co",
+  "industry": "Services-Miscellaneous Amusement & Recreation",
+  "sector": "Communication",
+  "sic": "7990",
+  "cik": "0001744489",
+  "portfolio": true,
+  "verified": true
+ },
+ "AMZN": {
+  "name": "AMAZON COM INC",
+  "industry": "Retail-Catalog & Mail-Order Houses",
+  "sector": "Consumer",
+  "sic": "5961",
+  "cik": "0001018724",
+  "portfolio": true,
+  "verified": true
+ },
+ "TSLA": {
+  "name": "Tesla, Inc.",
+  "industry": "Motor Vehicles & Passenger Car Bodies",
+  "sector": "Consumer",
+  "sic": "3711",
+  "cik": "0001318605",
+  "portfolio": true,
+  "verified": true
+ },
+ "NKE": {
+  "name": "NIKE, Inc.",
+  "industry": "Rubber & Plastics Footwear",
+  "sector": "Consumer",
+  "sic": "3021",
+  "cik": "0000320187",
+  "portfolio": true,
+  "verified": true
+ },
+ "MCD": {
+  "name": "MCDONALDS CORP",
+  "industry": "Retail-Eating  Places",
+  "sector": "Consumer",
+  "sic": "5812",
+  "cik": "0000063908",
+  "portfolio": true,
+  "verified": true
+ },
+ "SBUX": {
+  "name": "STARBUCKS CORP",
+  "industry": "Retail-Eating & Drinking Places",
+  "sector": "Consumer",
+  "sic": "5810",
+  "cik": "0000829224",
+  "portfolio": true,
+  "verified": true
+ },
+ "WMT": {
+  "name": "Walmart Inc.",
+  "industry": "Retail-Variety Stores",
+  "sector": "Consumer staples",
+  "sic": "5331",
+  "cik": "0000104169",
+  "portfolio": true,
+  "verified": true
+ },
+ "KO": {
+  "name": "COCA COLA CO",
+  "industry": "Beverages",
+  "sector": "Consumer staples",
+  "sic": "2080",
+  "cik": "0000021344",
+  "portfolio": true,
+  "verified": true
+ },
+ "PG": {
+  "name": "PROCTER & GAMBLE Co",
+  "industry": "Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+  "sector": "Consumer staples",
+  "sic": "2840",
+  "cik": "0000080424",
+  "portfolio": true,
+  "verified": true
+ },
+ "KHC": {
+  "name": "Kraft Heinz Co",
+  "industry": "Canned, Frozen & Preservd Fruit, Veg & Food Specialties",
+  "sector": "Consumer staples",
+  "sic": "2030",
+  "cik": "0001637459",
+  "portfolio": true,
+  "verified": true
+ },
+ "JNJ": {
+  "name": "JOHNSON & JOHNSON",
+  "industry": "Pharmaceutical Preparations",
+  "sector": "Health care",
+  "sic": "2834",
+  "cik": "0000200406",
+  "portfolio": true,
+  "verified": true
+ },
+ "PFE": {
+  "name": "PFIZER INC",
+  "industry": "Pharmaceutical Preparations",
+  "sector": "Health care",
+  "sic": "2834",
+  "cik": "0000078003",
+  "portfolio": true,
+  "verified": true
+ },
+ "UNH": {
+  "name": "UNITEDHEALTH GROUP INC",
+  "industry": "Hospital & Medical Service Plans",
+  "sector": "Health care",
+  "sic": "6324",
+  "cik": "0000731766",
+  "portfolio": true,
+  "verified": true
+ },
+ "JPM": {
+  "name": "JPMORGAN CHASE & CO",
+  "industry": "National Commercial Banks",
+  "sector": "Financials",
+  "sic": "6021",
+  "cik": "0000019617",
+  "portfolio": true,
+  "verified": true
+ },
+ "GS": {
+  "name": "GOLDMAN SACHS GROUP INC",
+  "industry": "Security Brokers, Dealers & Flotation Companies",
+  "sector": "Financials",
+  "sic": "6211",
+  "cik": "0000886982",
+  "portfolio": true,
+  "verified": true
+ },
+ "V": {
+  "name": "VISA INC.",
+  "industry": "Services-Business Services, Nec",
+  "sector": "Financials",
+  "sic": "7389",
+  "cik": "0001403161",
+  "portfolio": true,
+  "verified": true
+ },
+ "XOM": {
+  "name": "ExxonMobil Holdings Corp",
+  "industry": "Petroleum Refining",
+  "sector": "Energy",
+  "sic": "2911",
+  "cik": "0002115436",
+  "portfolio": true,
+  "verified": true
+ },
+ "CVX": {
+  "name": "CHEVRON CORP",
+  "industry": "Petroleum Refining",
+  "sector": "Energy",
+  "sic": "2911",
+  "cik": "0000093410",
+  "portfolio": true,
+  "verified": true
+ },
+ "BA": {
+  "name": "BOEING CO",
+  "industry": "Aircraft",
+  "sector": "Industrials",
+  "sic": "3721",
+  "cik": "0000012927",
+  "portfolio": true,
+  "verified": true
+ },
+ "CAT": {
+  "name": "CATERPILLAR INC",
+  "industry": "Construction Machinery & Equip",
+  "sector": "Industrials",
+  "sic": "3531",
+  "cik": "0000018230",
+  "portfolio": true,
+  "verified": true
+ },
+ "DAL": {
+  "name": "DELTA AIR LINES, INC.",
+  "industry": "Air Transportation, Scheduled",
+  "sector": "Industrials",
+  "sic": "4512",
+  "cik": "0000027904",
+  "portfolio": true,
+  "verified": true
+ },
+ "NEE": {
+  "name": "NEXTERA ENERGY INC",
+  "industry": "Electric Services",
+  "sector": "Utilities",
+  "sic": "4911",
+  "cik": "0000753308",
+  "portfolio": true,
+  "verified": true
+ },
+ "AMT": {
+  "name": "AMERICAN TOWER CORP /MA/",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Real estate",
+  "sic": "6798",
+  "cik": "0001053507",
+  "portfolio": true,
+  "verified": true
+ },
+ "LIN": {
+  "name": "LINDE PLC",
+  "industry": "Industrial Inorganic Chemicals",
+  "sector": "Materials",
+  "sic": "2810",
+  "cik": "0001707925",
+  "portfolio": true,
+  "verified": true
+ },
+ "AVGO": {
+  "name": "Broadcom Inc.",
+  "industry": "Semiconductors & Related Devices",
+  "sector": "Technology",
+  "sic": "3674",
+  "cik": "0001730168",
+  "portfolio": false,
+  "verified": true
+ },
+ "LLY": {
+  "name": "ELI LILLY & Co",
+  "industry": "Pharmaceutical Preparations",
+  "sector": "Health care",
+  "sic": "2834",
+  "cik": "0000059478",
+  "portfolio": false,
+  "verified": true
+ },
+ "BRK-B": {
+  "name": "BERKSHIRE HATHAWAY INC",
+  "industry": "Fire, Marine & Casualty Insurance",
+  "sector": "Financials",
+  "sic": "6331",
+  "cik": "0001067983",
+  "portfolio": false,
+  "verified": true
+ },
+ "SKHY": {
+  "name": "SK hynix Inc.",
+  "industry": "Semiconductors & Related Devices",
+  "sector": "Technology",
+  "sic": "3674",
+  "cik": "0002120882",
+  "portfolio": false,
+  "verified": true
+ },
+ "AMD": {
+  "name": "ADVANCED MICRO DEVICES INC",
+  "industry": "Semiconductors & Related Devices",
+  "sector": "Technology",
+  "sic": "3674",
+  "cik": "0000002488",
+  "portfolio": false,
+  "verified": true
+ },
+ "MU": {
+  "name": "MICRON TECHNOLOGY INC",
+  "industry": "Semiconductors & Related Devices",
+  "sector": "Technology",
+  "sic": "3674",
+  "cik": "0000723125",
+  "portfolio": false,
+  "verified": true
+ },
+ "ASML": {
+  "name": "ASML HOLDING NV",
+  "industry": "Special Industry Machinery, Nec",
+  "sector": "Industrials",
+  "sic": "3559",
+  "cik": "0000937966",
+  "portfolio": false,
+  "verified": true
+ },
+ "MA": {
+  "name": "Mastercard Inc",
+  "industry": "Services-Business Services, Nec",
+  "sector": "Industrials",
+  "sic": "7389",
+  "cik": "0001141391",
+  "portfolio": false,
+  "verified": true
+ },
+ "ABBV": {
+  "name": "AbbVie Inc.",
+  "industry": "Pharmaceutical Preparations",
+  "sector": "Health care",
+  "sic": "2834",
+  "cik": "0001551152",
+  "portfolio": false,
+  "verified": true
+ },
+ "COST": {
+  "name": "COSTCO WHOLESALE CORP /NEW",
+  "industry": "Retail-Variety Stores",
+  "sector": "Consumer",
+  "sic": "5331",
+  "cik": "0000909832",
+  "portfolio": false,
+  "verified": true
+ },
+ "PLTR": {
+  "name": "Palantir Technologies Inc.",
+  "industry": "Services-Prepackaged Software",
+  "sector": "Technology",
+  "sic": "7372",
+  "cik": "0001321655",
+  "portfolio": false,
+  "verified": true
+ },
+ "CSCO": {
+  "name": "CISCO SYSTEMS, INC.",
+  "industry": "Computer Communications Equipment",
+  "sector": "Technology",
+  "sic": "3576",
+  "cik": "0000858877",
+  "portfolio": false,
+  "verified": true
+ },
+ "ORCL": {
+  "name": "ORACLE CORP",
+  "industry": "Services-Prepackaged Software",
+  "sector": "Technology",
+  "sic": "7372",
+  "cik": "0001341439",
+  "portfolio": false,
+  "verified": true
+ },
+ "MRK": {
+  "name": "Merck & Co., Inc.",
+  "industry": "Pharmaceutical Preparations",
+  "sector": "Health care",
+  "sic": "2834",
+  "cik": "0000310158",
+  "portfolio": false,
+  "verified": true
+ },
+ "BAC": {
+  "name": "BANK OF AMERICA CORP /DE/",
+  "industry": "National Commercial Banks",
+  "sector": "Financials",
+  "sic": "6021",
+  "cik": "0000070858",
+  "portfolio": false,
+  "verified": true
+ },
+ "HD": {
+  "name": "HOME DEPOT, INC.",
+  "industry": "Retail-Lumber & Other Building Materials Dealers",
+  "sector": "Consumer",
+  "sic": "5211",
+  "cik": "0000354950",
+  "portfolio": false,
+  "verified": true
+ },
+ "GE": {
+  "name": "GENERAL ELECTRIC CO",
+  "industry": "Electronic & Other Electrical Equipment (No Computer Equip)",
+  "sector": "Industrials",
+  "sic": "3600",
+  "cik": "0000040545",
+  "portfolio": false,
+  "verified": true
+ },
+ "INTC": {
+  "name": "INTEL CORP",
+  "industry": "Semiconductors & Related Devices",
+  "sector": "Technology",
+  "sic": "3674",
+  "cik": "0000050863",
+  "portfolio": false,
+  "verified": true
+ },
+ "PM": {
+  "name": "Philip Morris International Inc.",
+  "industry": "Cigarettes",
+  "sector": "Consumer staples",
+  "sic": "2111",
+  "cik": "0001413329",
+  "portfolio": false,
+  "verified": true
+ },
+ "HSBC": {
+  "name": "HSBC HOLDINGS PLC",
+  "industry": "Savings Institution, Federally Chartered",
+  "sector": "Financials",
+  "sic": "6035",
+  "cik": "0001089113",
+  "portfolio": false,
+  "verified": true
+ },
+ "AMAT": {
+  "name": "APPLIED MATERIALS INC /DE",
+  "industry": "Semiconductors & Related Devices",
+  "sector": "Technology",
+  "sic": "3674",
+  "cik": "0000006951",
+  "portfolio": false,
+  "verified": true
+ },
+ "NVS": {
+  "name": "NOVARTIS AG",
+  "industry": "Pharmaceutical Preparations",
+  "sector": "Health care",
+  "sic": "2834",
+  "cik": "0001114448",
+  "portfolio": false,
+  "verified": true
+ },
+ "MS": {
+  "name": "MORGAN STANLEY",
+  "industry": "Security Brokers, Dealers & Flotation Companies",
+  "sector": "Financials",
+  "sic": "6211",
+  "cik": "0000895421",
+  "portfolio": false,
+  "verified": true
+ },
+ "LRCX": {
+  "name": "LAM RESEARCH CORP",
+  "industry": "Special Industry Machinery, Nec",
+  "sector": "Industrials",
+  "sic": "3559",
+  "cik": "0000707549",
+  "portfolio": false,
+  "verified": true
+ },
+ "AZN": {
+  "name": "ASTRAZENECA PLC",
+  "industry": "Pharmaceutical Preparations",
+  "sector": "Health care",
+  "sic": "2834",
+  "cik": "0000901832",
+  "portfolio": false,
+  "verified": true
+ },
+ "TXN": {
+  "name": "TEXAS INSTRUMENTS INC",
+  "industry": "Semiconductors & Related Devices",
+  "sector": "Technology",
+  "sic": "3674",
+  "cik": "0000097476",
+  "portfolio": false,
+  "verified": true
+ },
+ "RY": {
+  "name": "ROYAL BANK OF CANADA",
+  "industry": "Commercial Banks, Nec",
+  "sector": "Financials",
+  "sic": "6029",
+  "cik": "0001000275",
+  "portfolio": false,
+  "verified": true
+ },
+ "SHEL": {
+  "name": "Shell plc",
+  "industry": "Crude Petroleum & Natural Gas",
+  "sector": "Energy",
+  "sic": "1311",
+  "cik": "0001306965",
+  "portfolio": false,
+  "verified": true
+ },
+ "SAP": {
+  "name": "SAP SE",
+  "industry": "Services-Prepackaged Software",
+  "sector": "Technology",
+  "sic": "7372",
+  "cik": "0001000184",
+  "portfolio": false,
+  "verified": true
+ },
+ "RTX": {
+  "name": "RTX Corp",
+  "industry": "Aircraft Engines & Engine Parts",
+  "sector": "Industrials",
+  "sic": "3724",
+  "cik": "0000101829",
+  "portfolio": false,
+  "verified": true
+ },
+ "PANW": {
+  "name": "Palo Alto Networks Inc",
+  "industry": "Computer Peripheral Equipment, Nec",
+  "sector": "Technology",
+  "sic": "3577",
+  "cik": "0001327567",
+  "portfolio": false,
+  "verified": true
+ },
+ "ANET": {
+  "name": "Arista Networks, Inc.",
+  "industry": "Computer Communications Equipment",
+  "sector": "Technology",
+  "sic": "3576",
+  "cik": "0001596532",
+  "portfolio": false,
+  "verified": true
+ },
+ "TMO": {
+  "name": "THERMO FISHER SCIENTIFIC INC.",
+  "industry": "Measuring & Controlling Devices, Nec",
+  "sector": "Industrials",
+  "sic": "3829",
+  "cik": "0000097745",
+  "portfolio": false,
+  "verified": true
+ },
+ "WFC": {
+  "name": "WELLS FARGO & COMPANY/MN",
+  "industry": "National Commercial Banks",
+  "sector": "Financials",
+  "sic": "6021",
+  "cik": "0000072971",
+  "portfolio": false,
+  "verified": true
+ },
+ "AMGN": {
+  "name": "AMGEN INC",
+  "industry": "Biological Products, (No Diagnostic Substances)",
+  "sector": "Health care",
+  "sic": "2836",
+  "cik": "0000318154",
+  "portfolio": false,
+  "verified": true
+ },
+ "TM": {
+  "name": "TOYOTA MOTOR CORP/",
+  "industry": "Motor Vehicles & Passenger Car Bodies",
+  "sector": "Consumer",
+  "sic": "3711",
+  "cik": "0001094517",
+  "portfolio": false,
+  "verified": true
+ },
+ "MUFG": {
+  "name": "MITSUBISHI UFJ FINANCIAL GROUP INC",
+  "industry": "Commercial Banks, Nec",
+  "sector": "Financials",
+  "sic": "6029",
+  "cik": "0000067088",
+  "portfolio": false,
+  "verified": true
+ },
+ "DELL": {
+  "name": "Dell Technologies Inc.",
+  "industry": "Electronic Computers",
+  "sector": "Technology",
+  "sic": "3571",
+  "cik": "0001571996",
+  "portfolio": false,
+  "verified": true
+ },
+ "BABA": {
+  "name": "Alibaba Group Holding Ltd",
+  "industry": "Services-Business Services, Nec",
+  "sector": "Industrials",
+  "sic": "7389",
+  "cik": "0001577552",
+  "portfolio": false,
+  "verified": true
+ },
+ "CRWD": {
+  "name": "CrowdStrike Holdings, Inc.",
+  "industry": "Services-Prepackaged Software",
+  "sector": "Technology",
+  "sic": "7372",
+  "cik": "0001535527",
+  "portfolio": false,
+  "verified": true
+ },
+ "IBM": {
+  "name": "INTERNATIONAL BUSINESS MACHINES CORP",
+  "industry": "Computer & Office Equipment",
+  "sector": "Technology",
+  "sic": "3570",
+  "cik": "0000051143",
+  "portfolio": false,
+  "verified": true
+ },
+ "CYATY": {
+  "name": "Contemporary Amperex Technology Co., Limited/ADR",
+  "industry": "",
+  "sector": "Other",
+  "sic": "",
+  "cik": "0002070829",
+  "portfolio": false,
+  "verified": true
+ },
+ "GEV": {
+  "name": "GE Vernova Inc.",
+  "industry": "Electronic & Other Electrical Equipment (No Computer Equip)",
+  "sector": "Industrials",
+  "sic": "3600",
+  "cik": "0001996810",
+  "portfolio": false,
+  "verified": true
+ },
+ "ARM": {
+  "name": "ARM HOLDINGS PLC /UK",
+  "industry": "Semiconductors & Related Devices",
+  "sector": "Technology",
+  "sic": "3674",
+  "cik": "0001973239",
+  "portfolio": false,
+  "verified": true
+ },
+ "AXP": {
+  "name": "AMERICAN EXPRESS CO",
+  "industry": "Finance Services",
+  "sector": "Financials",
+  "sic": "6199",
+  "cik": "0000004962",
+  "portfolio": false,
+  "verified": true
+ },
+ "GILD": {
+  "name": "GILEAD SCIENCES, INC.",
+  "industry": "Biological Products, (No Diagnostic Substances)",
+  "sector": "Health care",
+  "sic": "2836",
+  "cik": "0000882095",
+  "portfolio": false,
+  "verified": true
+ },
+ "KLAC": {
+  "name": "KLA CORP",
+  "industry": "Optical Instruments & Lenses",
+  "sector": "Industrials",
+  "sic": "3827",
+  "cik": "0000319201",
+  "portfolio": false,
+  "verified": true
+ },
+ "C": {
+  "name": "CITIGROUP INC",
+  "industry": "National Commercial Banks",
+  "sector": "Financials",
+  "sic": "6021",
+  "cik": "0000831001",
+  "portfolio": false,
+  "verified": true
+ },
+ "BHP": {
+  "name": "BHP Group Ltd",
+  "industry": "Metal Mining",
+  "sector": "Materials",
+  "sic": "1000",
+  "cik": "0000811809",
+  "portfolio": false,
+  "verified": true
+ },
+ "TD": {
+  "name": "TORONTO DOMINION BANK",
+  "industry": "Commercial Banks, Nec",
+  "sector": "Financials",
+  "sic": "6029",
+  "cik": "0000947263",
+  "portfolio": false,
+  "verified": true
+ },
+ "APH": {
+  "name": "AMPHENOL CORP /DE/",
+  "industry": "Electronic Connectors",
+  "sector": "Technology",
+  "sic": "3678",
+  "cik": "0000820313",
+  "portfolio": false,
+  "verified": true
+ },
+ "ADI": {
+  "name": "ANALOG DEVICES INC",
+  "industry": "Semiconductors & Related Devices",
+  "sector": "Technology",
+  "sic": "3674",
+  "cik": "0000006281",
+  "portfolio": false,
+  "verified": true
+ },
+ "TTE": {
+  "name": "TotalEnergies SE",
+  "industry": "Crude Petroleum & Natural Gas",
+  "sector": "Energy",
+  "sic": "1311",
+  "cik": "0000879764",
+  "portfolio": false,
+  "verified": true
+ },
+ "PEP": {
+  "name": "PEPSICO INC",
+  "industry": "Beverages",
+  "sector": "Consumer staples",
+  "sic": "2080",
+  "cik": "0000077476",
+  "portfolio": false,
+  "verified": true
+ },
+ "VZ": {
+  "name": "VERIZON COMMUNICATIONS INC",
+  "industry": "Telephone Communications (No Radiotelephone)",
+  "sector": "Communication",
+  "sic": "4813",
+  "cik": "0000732712",
+  "portfolio": false,
+  "verified": true
+ },
+ "QCOM": {
+  "name": "QUALCOMM INC/DE",
+  "industry": "Radio & Tv Broadcasting & Communications Equipment",
+  "sector": "Technology",
+  "sic": "3663",
+  "cik": "0000804328",
+  "portfolio": false,
+  "verified": true
+ },
+ "BLK": {
+  "name": "BlackRock, Inc.",
+  "industry": "Security Brokers, Dealers & Flotation Companies",
+  "sector": "Financials",
+  "sic": "6211",
+  "cik": "0002012383",
+  "portfolio": false,
+  "verified": true
+ },
+ "SHOP": {
+  "name": "SHOPIFY INC.",
+  "industry": "Services-Prepackaged Software",
+  "sector": "Technology",
+  "sic": "7372",
+  "cik": "0001594805",
+  "portfolio": false,
+  "verified": true
+ },
+ "ABT": {
+  "name": "ABBOTT LABORATORIES",
+  "industry": "Pharmaceutical Preparations",
+  "sector": "Health care",
+  "sic": "2834",
+  "cik": "0000001800",
+  "portfolio": false,
+  "verified": true
+ },
+ "DE": {
+  "name": "DEERE & CO",
+  "industry": "Farm Machinery & Equipment",
+  "sector": "Industrials",
+  "sic": "3523",
+  "cik": "0000315189",
+  "portfolio": false,
+  "verified": true
+ },
+ "TMUS": {
+  "name": "T-Mobile US, Inc.",
+  "industry": "Radiotelephone Communications",
+  "sector": "Communication",
+  "sic": "4812",
+  "cik": "0001283699",
+  "portfolio": false,
+  "verified": true
+ },
+ "WELL": {
+  "name": "WELLTOWER INC.",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Real estate",
+  "sic": "6798",
+  "cik": "0000766704",
+  "portfolio": false,
+  "verified": true
+ },
+ "UNP": {
+  "name": "UNION PACIFIC CORP",
+  "industry": "Railroads, Line-Haul Operating",
+  "sector": "Industrials",
+  "sic": "4011",
+  "cik": "0000100885",
+  "portfolio": false,
+  "verified": true
+ },
+ "CRM": {
+  "name": "Salesforce, Inc.",
+  "industry": "Services-Prepackaged Software",
+  "sector": "Technology",
+  "sic": "7372",
+  "cik": "0001108524",
+  "portfolio": false,
+  "verified": true
+ },
+ "NVO": {
+  "name": "NOVO NORDISK A S",
+  "industry": "Pharmaceutical Preparations",
+  "sector": "Health care",
+  "sic": "2834",
+  "cik": "0000353278",
+  "portfolio": false,
+  "verified": true
+ },
+ "SAN": {
+  "name": "Banco Santander, S.A.",
+  "industry": "Commercial Banks, Nec",
+  "sector": "Financials",
+  "sic": "6029",
+  "cik": "0000891478",
+  "portfolio": false,
+  "verified": true
+ },
+ "RTNTF": {
+  "name": "RIO TINTO LTD",
+  "industry": "Metal Mining",
+  "sector": "Materials",
+  "sic": "1000",
+  "cik": "0000887028",
+  "portfolio": false,
+  "verified": true
+ },
+ "COP": {
+  "name": "CONOCOPHILLIPS",
+  "industry": "Petroleum Refining",
+  "sector": "Energy",
+  "sic": "2911",
+  "cik": "0001163165",
+  "portfolio": false,
+  "verified": true
+ },
+ "BUD": {
+  "name": "Anheuser-Busch InBev SA/NV",
+  "industry": "Malt Beverages",
+  "sector": "Consumer staples",
+  "sic": "2082",
+  "cik": "0001668717",
+  "portfolio": false,
+  "verified": true
+ },
+ "DHR": {
+  "name": "DANAHER CORP /DE/",
+  "industry": "Industrial Instruments For Measurement, Display, And Control",
+  "sector": "Industrials",
+  "sic": "3823",
+  "cik": "0000313616",
+  "portfolio": false,
+  "verified": true
+ },
+ "SCHW": {
+  "name": "SCHWAB CHARLES CORP",
+  "industry": "Security Brokers, Dealers & Flotation Companies",
+  "sector": "Financials",
+  "sic": "6211",
+  "cik": "0000316709",
+  "portfolio": false,
+  "verified": true
+ },
+ "SONY": {
+  "name": "Sony Group Corp",
+  "industry": "Household Audio & Video Equipment",
+  "sector": "Industrials",
+  "sic": "3651",
+  "cik": "0000313838",
+  "portfolio": false,
+  "verified": true
+ },
+ "SMFG": {
+  "name": "SUMITOMO MITSUI FINANCIAL GROUP, INC.",
+  "industry": "Commercial Banks, Nec",
+  "sector": "Financials",
+  "sic": "6029",
+  "cik": "0001022837",
+  "portfolio": false,
+  "verified": true
+ },
+ "ISRG": {
+  "name": "INTUITIVE SURGICAL INC",
+  "industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
+  "sector": "Health care",
+  "sic": "3842",
+  "cik": "0001035267",
+  "portfolio": false,
+  "verified": true
+ },
+ "TJX": {
+  "name": "TJX COMPANIES INC /DE/",
+  "industry": "Retail-Family Clothing Stores",
+  "sector": "Consumer",
+  "sic": "5651",
+  "cik": "0000109198",
+  "portfolio": false,
+  "verified": true
+ },
+ "T": {
+  "name": "AT&T INC.",
+  "industry": "Telephone Communications (No Radiotelephone)",
+  "sector": "Communication",
+  "sic": "4813",
+  "cik": "0000732717",
+  "portfolio": false,
+  "verified": true
+ },
+ "MRVL": {
+  "name": "Marvell Technology, Inc.",
+  "industry": "Semiconductors & Related Devices",
+  "sector": "Technology",
+  "sic": "3674",
+  "cik": "0001835632",
+  "portfolio": false,
+  "verified": true
+ },
+ "ACN": {
+  "name": "Accenture plc",
+  "industry": "Services-Business Services, Nec",
+  "sector": "Industrials",
+  "sic": "7389",
+  "cik": "0001467373",
+  "portfolio": false,
+  "verified": true
+ },
+ "BX": {
+  "name": "Blackstone Inc.",
+  "industry": "Investment Advice",
+  "sector": "Financials",
+  "sic": "6282",
+  "cik": "0001393818",
+  "portfolio": false,
+  "verified": true
+ },
+ "UBS": {
+  "name": "UBS Group AG",
+  "industry": "National Commercial Banks",
+  "sector": "Financials",
+  "sic": "6021",
+  "cik": "0001610520",
+  "portfolio": false,
+  "verified": true
+ },
+ "SCCO": {
+  "name": "SOUTHERN COPPER CORP/",
+  "industry": "Metal Mining",
+  "sector": "Materials",
+  "sic": "1000",
+  "cik": "0001001838",
+  "portfolio": false,
+  "verified": true
+ },
+ "CB": {
+  "name": "Chubb Ltd",
+  "industry": "Fire, Marine & Casualty Insurance",
+  "sector": "Financials",
+  "sic": "6331",
+  "cik": "0000896159",
+  "portfolio": false,
+  "verified": true
+ },
+ "UL": {
+  "name": "UNILEVER PLC",
+  "industry": "Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+  "sector": "Materials",
+  "sic": "2840",
+  "cik": "0000217410",
+  "portfolio": false,
+  "verified": true
+ },
+ "BBVA": {
+  "name": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
+  "industry": "Commercial Banks, Nec",
+  "sector": "Financials",
+  "sic": "6029",
+  "cik": "0000842180",
+  "portfolio": false,
+  "verified": true
+ },
+ "DTEGY": {
+  "name": "DEUTSCHE TELEKOM AG",
+  "industry": "Radiotelephone Communications",
+  "sector": "Communication",
+  "sic": "4812",
+  "cik": "0000946770",
+  "portfolio": false,
+  "verified": true
+ },
+ "UBER": {
+  "name": "Uber Technologies, Inc",
+  "industry": "Services-Business Services, Nec",
+  "sector": "Industrials",
+  "sic": "7389",
+  "cik": "0001543151",
+  "portfolio": false,
+  "verified": true
+ },
+ "LMT": {
+  "name": "LOCKHEED MARTIN CORP",
+  "industry": "Guided Missiles & Space Vehicles & Parts",
+  "sector": "Industrials",
+  "sic": "3760",
+  "cik": "0000936468",
+  "portfolio": false,
+  "verified": true
+ },
+ "IBKR": {
+  "name": "Interactive Brokers Group, Inc.",
+  "industry": "Security Brokers, Dealers & Flotation Companies",
+  "sector": "Financials",
+  "sic": "6211",
+  "cik": "0001381197",
+  "portfolio": false,
+  "verified": true
+ },
+ "ETN": {
+  "name": "Eaton Corp plc",
+  "industry": "Misc Industrial & Commercial Machinery & Equipment",
+  "sector": "Industrials",
+  "sic": "3590",
+  "cik": "0001551182",
+  "portfolio": false,
+  "verified": true
+ },
+ "HTHIY": {
+  "name": "HITACHI LTD",
+  "industry": "Heavy Construction Other Than Bldg Const - Contractors",
+  "sector": "Industrials",
+  "sic": "1600",
+  "cik": "0000047710",
+  "portfolio": false,
+  "verified": true
+ },
+ "VRTX": {
+  "name": "VERTEX PHARMACEUTICALS INC / MA",
+  "industry": "Pharmaceutical Preparations",
+  "sector": "Health care",
+  "sic": "2834",
+  "cik": "0000875320",
+  "portfolio": false,
+  "verified": true
+ },
+ "ATEYY": {
+  "name": "ADVANTEST CORP",
+  "industry": "Semiconductors & Related Devices",
+  "sector": "Technology",
+  "sic": "3674",
+  "cik": "0001158838",
+  "portfolio": false,
+  "verified": true
+ },
+ "PGR": {
+  "name": "PROGRESSIVE CORP/OH/",
+  "industry": "Fire, Marine & Casualty Insurance",
+  "sector": "Financials",
+  "sic": "6331",
+  "cik": "0000080661",
+  "portfolio": false,
+  "verified": true
+ },
+ "SPGI": {
+  "name": "S&P Global Inc.",
+  "industry": "Services-Consumer Credit Reporting, Collection Agencies",
+  "sector": "Industrials",
+  "sic": "7320",
+  "cik": "0000064040",
+  "portfolio": false,
+  "verified": true
+ },
+ "RIO": {
+  "name": "RIO TINTO PLC",
+  "industry": "Metal Mining",
+  "sector": "Materials",
+  "sic": "1000",
+  "cik": "0000863064",
+  "portfolio": false,
+  "verified": true
+ },
+ "HDB": {
+  "name": "HDFC BANK LTD",
+  "industry": "Commercial Banks, Nec",
+  "sector": "Financials",
+  "sic": "6029",
+  "cik": "0001144967",
+  "portfolio": false,
+  "verified": true
+ },
+ "SNDK": {
+  "name": "Sandisk Corp",
+  "industry": "Computer Storage Devices",
+  "sector": "Technology",
+  "sic": "3572",
+  "cik": "0002023554",
+  "portfolio": false,
+  "verified": true
+ },
+ "APP": {
+  "name": "AppLovin Corp",
+  "industry": "Services-Computer Programming, Data Processing, Etc.",
+  "sector": "Technology",
+  "sic": "7370",
+  "cik": "0001751008",
+  "portfolio": false,
+  "verified": true
+ },
+ "BTI": {
+  "name": "British American Tobacco p.l.c.",
+  "industry": "Cigarettes",
+  "sector": "Consumer staples",
+  "sic": "2111",
+  "cik": "0001303523",
+  "portfolio": false,
+  "verified": true
+ },
+ "MO": {
+  "name": "ALTRIA GROUP, INC.",
+  "industry": "Cigarettes",
+  "sector": "Consumer staples",
+  "sic": "2111",
+  "cik": "0000764180",
+  "portfolio": false,
+  "verified": true
+ },
+ "MDT": {
+  "name": "Medtronic plc",
+  "industry": "Electromedical & Electrotherapeutic Apparatus",
+  "sector": "Health care",
+  "sic": "3845",
+  "cik": "0001613103",
+  "portfolio": false,
+  "verified": true
+ },
+ "BMY": {
+  "name": "BRISTOL MYERS SQUIBB CO",
+  "industry": "Pharmaceutical Preparations",
+  "sector": "Health care",
+  "sic": "2834",
+  "cik": "0000014272",
+  "portfolio": false,
+  "verified": true
+ },
+ "LOW": {
+  "name": "LOWES COMPANIES INC",
+  "industry": "Retail-Lumber & Other Building Materials Dealers",
+  "sector": "Consumer",
+  "sic": "5211",
+  "cik": "0000060667",
+  "portfolio": false,
+  "verified": true
+ },
+ "PLD": {
+  "name": "Prologis, Inc.",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Real estate",
+  "sic": "6798",
+  "cik": "0001045609",
+  "portfolio": false,
+  "verified": true
+ },
+ "STX": {
+  "name": "Seagate Technology Holdings plc",
+  "industry": "Computer Storage Devices",
+  "sector": "Technology",
+  "sic": "3572",
+  "cik": "0001137789",
+  "portfolio": false,
+  "verified": true
+ },
+ "MCK": {
+  "name": "MCKESSON CORP",
+  "industry": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
+  "sector": "Consumer",
+  "sic": "5122",
+  "cik": "0000927653",
+  "portfolio": false,
+  "verified": true
+ },
+ "SPOT": {
+  "name": "Spotify Technology S.A.",
+  "industry": "Radio Broadcasting Stations",
+  "sector": "Communication",
+  "sic": "4832",
+  "cik": "0001639920",
+  "portfolio": false,
+  "verified": true
+ },
+ "IBN": {
+  "name": "ICICI BANK LTD",
+  "industry": "Commercial Banks, Nec",
+  "sector": "Financials",
+  "sic": "6029",
+  "cik": "0001103838",
+  "portfolio": false,
+  "verified": true
+ },
+ "SMERY": {
+  "name": "Siemens Energy AG/ADR",
+  "industry": "",
+  "sector": "Other",
+  "sic": "",
+  "cik": "0001830056",
+  "portfolio": false,
+  "verified": true
+ },
+ "MFG": {
+  "name": "MIZUHO FINANCIAL GROUP INC",
+  "industry": "National Commercial Banks",
+  "sector": "Financials",
+  "sic": "6021",
+  "cik": "0001335730",
+  "portfolio": false,
+  "verified": true
+ },
+ "ADP": {
+  "name": "AUTOMATIC DATA PROCESSING INC",
+  "industry": "Services-Computer Processing & Data Preparation",
+  "sector": "Technology",
+  "sic": "7374",
+  "cik": "0000008670",
+  "portfolio": false,
+  "verified": true
+ },
+ "PH": {
+  "name": "Parker-Hannifin Corp",
+  "industry": "Miscellaneous Fabricated Metal Products",
+  "sector": "Industrials",
+  "sic": "3490",
+  "cik": "0000076334",
+  "portfolio": false,
+  "verified": true
+ },
+ "BMO": {
+  "name": "BANK OF MONTREAL /CAN/",
+  "industry": "Commercial Banks, Nec",
+  "sector": "Financials",
+  "sic": "6029",
+  "cik": "0000927971",
+  "portfolio": false,
+  "verified": true
+ },
+ "BKNG": {
+  "name": "Booking Holdings Inc.",
+  "industry": "Transportation Services",
+  "sector": "Industrials",
+  "sic": "4700",
+  "cik": "0001075531",
+  "portfolio": false,
+  "verified": true
+ },
+ "SYK": {
+  "name": "STRYKER CORP",
+  "industry": "Surgical & Medical Instruments & Apparatus",
+  "sector": "Health care",
+  "sic": "3841",
+  "cik": "0000310764",
+  "portfolio": false,
+  "verified": true
+ },
+ "BP": {
+  "name": "BP PLC",
+  "industry": "Petroleum Refining",
+  "sector": "Energy",
+  "sic": "2911",
+  "cik": "0000313807",
+  "portfolio": false,
+  "verified": true
+ },
+ "NEM": {
+  "name": "NEWMONT Corp /DE/",
+  "industry": "Gold And Silver Ores",
+  "sector": "Materials",
+  "sic": "1040",
+  "cik": "0001164727",
+  "portfolio": false,
+  "verified": true
+ },
+ "PBR": {
+  "name": "PETROBRAS - PETROLEO BRASILEIRO SA",
+  "industry": "Crude Petroleum & Natural Gas",
+  "sector": "Energy",
+  "sic": "1311",
+  "cik": "0001119639",
+  "portfolio": false,
+  "verified": true
+ },
+ "COF": {
+  "name": "CAPITAL ONE FINANCIAL CORP",
+  "industry": "National Commercial Banks",
+  "sector": "Financials",
+  "sic": "6021",
+  "cik": "0000927628",
+  "portfolio": false,
+  "verified": true
+ },
+ "SNY": {
+  "name": "Sanofi",
+  "industry": "Pharmaceutical Preparations",
+  "sector": "Health care",
+  "sic": "2834",
+  "cik": "0001121404",
+  "portfolio": false,
+  "verified": true
+ },
+ "WDC": {
+  "name": "WESTERN DIGITAL CORP",
+  "industry": "Computer Storage Devices",
+  "sector": "Technology",
+  "sic": "3572",
+  "cik": "0000106040",
+  "portfolio": false,
+  "verified": true
+ },
+ "CVS": {
+  "name": "CVS HEALTH Corp",
+  "industry": "Retail-Drug Stores And Proprietary Stores",
+  "sector": "Consumer",
+  "sic": "5912",
+  "cik": "0000064803",
+  "portfolio": false,
+  "verified": true
+ },
+ "NET": {
+  "name": "Cloudflare, Inc.",
+  "industry": "Services-Prepackaged Software",
+  "sector": "Technology",
+  "sic": "7372",
+  "cik": "0001477333",
+  "portfolio": false,
+  "verified": true
+ },
+ "MPC": {
+  "name": "Marathon Petroleum Corp",
+  "industry": "Petroleum Refining",
+  "sector": "Energy",
+  "sic": "2911",
+  "cik": "0001510295",
+  "portfolio": false,
+  "verified": true
+ },
+ "CME": {
+  "name": "CME GROUP INC.",
+  "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
+  "sector": "Financials",
+  "sic": "6200",
+  "cik": "0001156375",
+  "portfolio": false,
+  "verified": true
+ },
+ "BNS": {
+  "name": "BANK OF NOVA SCOTIA",
+  "industry": "State Commercial Banks",
+  "sector": "Financials",
+  "sic": "6022",
+  "cik": "0000009631",
+  "portfolio": false,
+  "verified": true
+ },
+ "PDD": {
+  "name": "PDD Holdings Inc.",
+  "industry": "Services-Business Services, Nec",
+  "sector": "Industrials",
+  "sic": "7389",
+  "cik": "0001737806",
+  "portfolio": false,
+  "verified": true
+ },
+ "MAR": {
+  "name": "MARRIOTT INTERNATIONAL INC /MD/",
+  "industry": "Hotels & Motels",
+  "sector": "Industrials",
+  "sic": "7011",
+  "cik": "0001048286",
+  "portfolio": false,
+  "verified": true
+ },
+ "SO": {
+  "name": "SOUTHERN CO",
+  "industry": "Electric Services",
+  "sector": "Utilities",
+  "sic": "4911",
+  "cik": "0000092122",
+  "portfolio": false,
+  "verified": true
+ },
+ "ABNB": {
+  "name": "Airbnb, Inc.",
+  "industry": "Services-To Dwellings & Other Buildings",
+  "sector": "Industrials",
+  "sic": "7340",
+  "cik": "0001559720",
+  "portfolio": false,
+  "verified": true
+ },
+ "ENB": {
+  "name": "ENBRIDGE INC",
+  "industry": "Pipe Lines (No Natural Gas)",
+  "sector": "Industrials",
+  "sic": "4610",
+  "cik": "0000895728",
+  "portfolio": false,
+  "verified": true
+ },
+ "EQIX": {
+  "name": "EQUINIX INC",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Real estate",
+  "sic": "6798",
+  "cik": "0001101239",
+  "portfolio": false,
+  "verified": true
+ },
+ "CVNA": {
+  "name": "CARVANA CO.",
+  "industry": "Retail-Auto Dealers & Gasoline Stations",
+  "sector": "Consumer",
+  "sic": "5500",
+  "cik": "0001690820",
+  "portfolio": false,
+  "verified": true
+ },
+ "CM": {
+  "name": "CANADIAN IMPERIAL BANK OF COMMERCE /CAN/",
+  "industry": "Commercial Banks, Nec",
+  "sector": "Financials",
+  "sic": "6029",
+  "cik": "0001045520",
+  "portfolio": false,
+  "verified": true
+ },
+ "TKOMY": {
+  "name": "TOKIO MARINE HOLDINGS, INC.",
+  "industry": "Fire, Marine & Casualty Insurance",
+  "sector": "Financials",
+  "sic": "6331",
+  "cik": "0001169486",
+  "portfolio": false,
+  "verified": true
+ },
+ "VLO": {
+  "name": "VALERO ENERGY CORP/TX",
+  "industry": "Petroleum Refining",
+  "sector": "Energy",
+  "sic": "2911",
+  "cik": "0001035002",
+  "portfolio": false,
+  "verified": true
+ },
+ "HCA": {
+  "name": "HCA Healthcare, Inc.",
+  "industry": "Services-General Medical & Surgical Hospitals, Nec",
+  "sector": "Health care",
+  "sic": "8062",
+  "cik": "0000860730",
+  "portfolio": false,
+  "verified": true
+ },
+ "SNOW": {
+  "name": "Snowflake Inc.",
+  "industry": "Services-Prepackaged Software",
+  "sector": "Technology",
+  "sic": "7372",
+  "cik": "0001640147",
+  "portfolio": false,
+  "verified": true
+ },
+ "NOW": {
+  "name": "ServiceNow, Inc.",
+  "industry": "Services-Prepackaged Software",
+  "sector": "Technology",
+  "sic": "7372",
+  "cik": "0001373715",
+  "portfolio": false,
+  "verified": true
+ },
+ "PSX": {
+  "name": "Phillips 66",
+  "industry": "Petroleum Refining",
+  "sector": "Energy",
+  "sic": "2911",
+  "cik": "0001534701",
+  "portfolio": false,
+  "verified": true
+ },
+ "BNY": {
+  "name": "Bank of New York Mellon Corp",
+  "industry": "State Commercial Banks",
+  "sector": "Financials",
+  "sic": "6022",
+  "cik": "0001390777",
+  "portfolio": false,
+  "verified": true
+ },
+ "GLW": {
+  "name": "CORNING INC /NY",
+  "industry": "Drawing & Insulating Of  Nonferrous Wire",
+  "sector": "Industrials",
+  "sic": "3357",
+  "cik": "0000024741",
+  "portfolio": false,
+  "verified": true
+ },
+ "EQNR": {
+  "name": "EQUINOR ASA",
+  "industry": "Petroleum Refining",
+  "sector": "Energy",
+  "sic": "2911",
+  "cik": "0001140625",
+  "portfolio": false,
+  "verified": true
+ },
+ "GSK": {
+  "name": "GSK plc",
+  "industry": "Pharmaceutical Preparations",
+  "sector": "Health care",
+  "sic": "2834",
+  "cik": "0001131399",
+  "portfolio": false,
+  "verified": true
+ },
+ "DUK": {
+  "name": "Duke Energy CORP",
+  "industry": "Electric & Other Services Combined",
+  "sector": "Utilities",
+  "sic": "4931",
+  "cik": "0001326160",
+  "portfolio": false,
+  "verified": true
+ },
+ "CNQ": {
+  "name": "CANADIAN NATURAL RESOURCES Ltd",
+  "industry": "Crude Petroleum & Natural Gas",
+  "sector": "Energy",
+  "sic": "1311",
+  "cik": "0001017413",
+  "portfolio": false,
+  "verified": true
+ },
+ "ICE": {
+  "name": "Intercontinental Exchange, Inc.",
+  "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
+  "sector": "Financials",
+  "sic": "6200",
+  "cik": "0001571949",
+  "portfolio": false,
+  "verified": true
+ },
+ "CEG": {
+  "name": "Constellation Energy Corp",
+  "industry": "Electric Services",
+  "sector": "Utilities",
+  "sic": "4911",
+  "cik": "0001868275",
+  "portfolio": false,
+  "verified": true
+ },
+ "REGN": {
+  "name": "REGENERON PHARMACEUTICALS, INC.",
+  "industry": "Pharmaceutical Preparations",
+  "sector": "Health care",
+  "sic": "2834",
+  "cik": "0000872589",
+  "portfolio": false,
+  "verified": true
+ },
+ "GD": {
+  "name": "GENERAL DYNAMICS CORP",
+  "industry": "Ship & Boat Building & Repairing",
+  "sector": "Industrials",
+  "sic": "3730",
+  "cik": "0000040533",
+  "portfolio": false,
+  "verified": true
+ },
+ "MRSH": {
+  "name": "MARSH & MCLENNAN COMPANIES, INC.",
+  "industry": "Insurance Agents, Brokers & Service",
+  "sector": "Financials",
+  "sic": "6411",
+  "cik": "0000062709",
+  "portfolio": false,
+  "verified": true
+ },
+ "MGCLY": {
+  "name": "Midea Group Co., Ltd./ADR",
+  "industry": "",
+  "sector": "Other",
+  "sic": "",
+  "cik": "0002039784",
+  "portfolio": false,
+  "verified": true
+ },
+ "CSX": {
+  "name": "CSX CORP",
+  "industry": "Railroads, Line-Haul Operating",
+  "sector": "Industrials",
+  "sic": "4011",
+  "cik": "0000277948",
+  "portfolio": false,
+  "verified": true
+ },
+ "WM": {
+  "name": "WASTE MANAGEMENT INC",
+  "industry": "Refuse Systems",
+  "sector": "Utilities",
+  "sic": "4953",
+  "cik": "0000823768",
+  "portfolio": false,
+  "verified": true
+ },
+ "MMM": {
+  "name": "3M CO",
+  "industry": "Surgical & Medical Instruments & Apparatus",
+  "sector": "Health care",
+  "sic": "3841",
+  "cik": "0000066740",
+  "portfolio": false,
+  "verified": true
+ },
+ "FTNT": {
+  "name": "Fortinet, Inc.",
+  "industry": "Computer Peripheral Equipment, Nec",
+  "sector": "Technology",
+  "sic": "3577",
+  "cik": "0001262039",
+  "portfolio": false,
+  "verified": true
+ },
+ "UPS": {
+  "name": "UNITED PARCEL SERVICE INC",
+  "industry": "Trucking & Courier Services (No Air)",
+  "sector": "Industrials",
+  "sic": "4210",
+  "cik": "0001090727",
+  "portfolio": false,
+  "verified": true
+ },
+ "MRNA": {
+  "name": "Moderna, Inc.",
+  "industry": "Biological Products, (No Diagnostic Substances)",
+  "sector": "Health care",
+  "sic": "2836",
+  "cik": "0001682852",
+  "portfolio": false,
+  "verified": true
+ },
+ "USB": {
+  "name": "US BANCORP \\DE\\",
+  "industry": "National Commercial Banks",
+  "sector": "Financials",
+  "sic": "6021",
+  "cik": "0000036104",
+  "portfolio": false,
+  "verified": true
+ },
+ "ING": {
+  "name": "ING GROEP NV",
+  "industry": "Commercial Banks, Nec",
+  "sector": "Financials",
+  "sic": "6029",
+  "cik": "0001039765",
+  "portfolio": false,
+  "verified": true
+ },
+ "ADBE": {
+  "name": "ADOBE INC.",
+  "industry": "Services-Prepackaged Software",
+  "sector": "Technology",
+  "sic": "7372",
+  "cik": "0000796343",
+  "portfolio": false,
+  "verified": true
+ },
+ "BN": {
+  "name": "BROOKFIELD Corp /ON/",
+  "industry": "Opeators Of  Nonresidential Buildings",
+  "sector": "Real estate",
+  "sic": "6512",
+  "cik": "0001001085",
+  "portfolio": false,
+  "verified": true
+ },
+ "TT": {
+  "name": "Trane Technologies plc",
+  "industry": "Auto Controls For Regulating Residential & Comml Environments",
+  "sector": "Industrials",
+  "sic": "3822",
+  "cik": "0001466258",
+  "portfolio": false,
+  "verified": true
+ },
+ "ELV": {
+  "name": "Elevance Health, Inc.",
+  "industry": "Hospital & Medical Service Plans",
+  "sector": "Financials",
+  "sic": "6324",
+  "cik": "0001156039",
+  "portfolio": false,
+  "verified": true
+ },
+ "EMR": {
+  "name": "EMERSON ELECTRIC CO",
+  "industry": "Electronic & Other Electrical Equipment (No Computer Equip)",
+  "sector": "Industrials",
+  "sic": "3600",
+  "cik": "0000032604",
+  "portfolio": false,
+  "verified": true
+ },
+ "PNC": {
+  "name": "PNC FINANCIAL SERVICES GROUP, INC.",
+  "industry": "National Commercial Banks",
+  "sector": "Financials",
+  "sic": "6021",
+  "cik": "0000713676",
+  "portfolio": false,
+  "verified": true
+ },
+ "PWR": {
+  "name": "QUANTA SERVICES, INC.",
+  "industry": "Electrical Work",
+  "sector": "Industrials",
+  "sic": "1731",
+  "cik": "0001050915",
+  "portfolio": false,
+  "verified": true
+ },
+ "CDNS": {
+  "name": "CADENCE DESIGN SYSTEMS INC",
+  "industry": "Services-Prepackaged Software",
+  "sector": "Technology",
+  "sic": "7372",
+  "cik": "0000813672",
+  "portfolio": false,
+  "verified": true
+ },
+ "WAT": {
+  "name": "WATERS CORP /DE/",
+  "industry": "Laboratory Analytical Instruments",
+  "sector": "Industrials",
+  "sic": "3826",
+  "cik": "0001000697",
+  "portfolio": false,
+  "verified": true
+ },
+ "INTU": {
+  "name": "INTUIT INC.",
+  "industry": "Services-Prepackaged Software",
+  "sector": "Technology",
+  "sic": "7372",
+  "cik": "0000896878",
+  "portfolio": false,
+  "verified": true
+ },
+ "CTAS": {
+  "name": "CINTAS CORP",
+  "industry": "Men'S & Boys' Furnishgs, Work Clothg, & Allied Garments",
+  "sector": "Industrials",
+  "sic": "2320",
+  "cik": "0000723254",
+  "portfolio": false,
+  "verified": true
+ },
+ "AEM": {
+  "name": "AGNICO EAGLE MINES LTD",
+  "industry": "Gold And Silver Ores",
+  "sector": "Materials",
+  "sic": "1040",
+  "cik": "0000002809",
+  "portfolio": false,
+  "verified": true
+ },
+ "KKR": {
+  "name": "KKR & Co. Inc.",
+  "industry": "Investment Advice",
+  "sector": "Financials",
+  "sic": "6282",
+  "cik": "0001404912",
+  "portfolio": false,
+  "verified": true
+ },
+ "MNST": {
+  "name": "Monster Beverage Corp",
+  "industry": "Bottled & Canned Soft Drinks & Carbonated Waters",
+  "sector": "Consumer staples",
+  "sic": "2086",
+  "cik": "0000865752",
+  "portfolio": false,
+  "verified": true
+ },
+ "HWM": {
+  "name": "Howmet Aerospace Inc.",
+  "industry": "Rolling Drawing & Extruding Of  Nonferrous Metals",
+  "sector": "Industrials",
+  "sic": "3350",
+  "cik": "0000004281",
+  "portfolio": false,
+  "verified": true
+ },
+ "SPG": {
+  "name": "SIMON PROPERTY GROUP INC.",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Real estate",
+  "sic": "6798",
+  "cik": "0001063761",
+  "portfolio": false,
+  "verified": true
+ },
+ "SNPS": {
+  "name": "SYNOPSYS INC",
+  "industry": "Services-Prepackaged Software",
+  "sector": "Technology",
+  "sic": "7372",
+  "cik": "0000883241",
+  "portfolio": false,
+  "verified": true
+ },
+ "MSI": {
+  "name": "Motorola Solutions, Inc.",
+  "industry": "Radio & Tv Broadcasting & Communications Equipment",
+  "sector": "Technology",
+  "sic": "3663",
+  "cik": "0000068505",
+  "portfolio": false,
+  "verified": true
+ },
+ "CMCSA": {
+  "name": "COMCAST CORP",
+  "industry": "Cable & Other Pay Television Services",
+  "sector": "Communication",
+  "sic": "4841",
+  "cik": "0001166691",
+  "portfolio": false,
+  "verified": true
+ },
+ "MCO": {
+  "name": "MOODYS CORP /DE/",
+  "industry": "Services-Consumer Credit Reporting, Collection Agencies",
+  "sector": "Industrials",
+  "sic": "7320",
+  "cik": "0001059556",
+  "portfolio": false,
+  "verified": true
+ },
+ "WMB": {
+  "name": "WILLIAMS COMPANIES, INC.",
+  "industry": "Natural Gas Transmission",
+  "sector": "Utilities",
+  "sic": "4922",
+  "cik": "0000107263",
+  "portfolio": false,
+  "verified": true
+ },
+ "FCX": {
+  "name": "FREEPORT-MCMORAN INC",
+  "industry": "Metal Mining",
+  "sector": "Materials",
+  "sic": "1000",
+  "cik": "0000831259",
+  "portfolio": false,
+  "verified": true
+ },
+ "SNHIY": {
+  "name": "Sany Heavy Industries Co., Ltd./ADR",
+  "industry": "",
+  "sector": "Other",
+  "sic": "",
+  "cik": "0002098326",
+  "portfolio": false,
+  "verified": true
+ },
+ "JCI": {
+  "name": "Johnson Controls International plc",
+  "industry": "Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip",
+  "sector": "Industrials",
+  "sic": "3585",
+  "cik": "0000833444",
+  "portfolio": false,
+  "verified": true
+ },
+ "RCL": {
+  "name": "ROYAL CARIBBEAN CRUISES LTD",
+  "industry": "Water Transportation",
+  "sector": "Industrials",
+  "sic": "4400",
+  "cik": "0000884887",
+  "portfolio": false,
+  "verified": true
+ },
+ "ECL": {
+  "name": "ECOLAB INC.",
+  "industry": "Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+  "sector": "Materials",
+  "sic": "2840",
+  "cik": "0000031462",
+  "portfolio": false,
+  "verified": true
+ },
+ "SHW": {
+  "name": "SHERWIN WILLIAMS CO",
+  "industry": "Retail-Building Materials, Hardware, Garden Supply",
+  "sector": "Consumer",
+  "sic": "5200",
+  "cik": "0000089800",
+  "portfolio": false,
+  "verified": true
+ },
+ "MDLZ": {
+  "name": "Mondelez International, Inc.",
+  "industry": "Food And Kindred Products",
+  "sector": "Consumer staples",
+  "sic": "2000",
+  "cik": "0001103982",
+  "portfolio": false,
+  "verified": true
+ },
+ "NGG": {
+  "name": "NATIONAL GRID PLC",
+  "industry": "Natural Gas Transmission",
+  "sector": "Utilities",
+  "sic": "4922",
+  "cik": "0001004315",
+  "portfolio": false,
+  "verified": true
+ },
+ "TRV": {
+  "name": "TRAVELERS COMPANIES, INC.",
+  "industry": "Fire, Marine & Casualty Insurance",
+  "sector": "Financials",
+  "sic": "6331",
+  "cik": "0000086312",
+  "portfolio": false,
+  "verified": true
+ },
+ "HLT": {
+  "name": "Hilton Worldwide Holdings Inc.",
+  "industry": "Hotels & Motels",
+  "sector": "Industrials",
+  "sic": "7011",
+  "cik": "0001585689",
+  "portfolio": false,
+  "verified": true
+ },
+ "BAM": {
+  "name": "Brookfield Asset Management Ltd.",
+  "industry": "Investment Advice",
+  "sector": "Financials",
+  "sic": "6282",
+  "cik": "0001937926",
+  "portfolio": false,
+  "verified": true
+ },
+ "CP": {
+  "name": "CANADIAN PACIFIC KANSAS CITY LTD/CN",
+  "industry": "Railroads, Line-Haul Operating",
+  "sector": "Industrials",
+  "sic": "4011",
+  "cik": "0000016875",
+  "portfolio": false,
+  "verified": true
+ },
+ "ITW": {
+  "name": "ILLINOIS TOOL WORKS INC",
+  "industry": "General Industrial Machinery & Equipment",
+  "sector": "Industrials",
+  "sic": "3560",
+  "cik": "0000049826",
+  "portfolio": false,
+  "verified": true
+ },
+ "EPD": {
+  "name": "ENTERPRISE PRODUCTS PARTNERS L.P.",
+  "industry": "Natural Gas Transmission",
+  "sector": "Utilities",
+  "sic": "4922",
+  "cik": "0001061219",
+  "portfolio": false,
+  "verified": true
+ },
+ "EOG": {
+  "name": "EOG RESOURCES INC",
+  "industry": "Crude Petroleum & Natural Gas",
+  "sector": "Energy",
+  "sic": "1311",
+  "cik": "0000821189",
+  "portfolio": false,
+  "verified": true
+ },
+ "E": {
+  "name": "ENI SPA",
+  "industry": "Crude Petroleum & Natural Gas",
+  "sector": "Energy",
+  "sic": "1311",
+  "cik": "0001002242",
+  "portfolio": false,
+  "verified": true
+ },
+ "ITUB": {
+  "name": "Itau Unibanco Holding S.A.",
+  "industry": "State Commercial Banks",
+  "sector": "Financials",
+  "sic": "6022",
+  "cik": "0001132597",
+  "portfolio": false,
+  "verified": true
+ },
+ "VRT": {
+  "name": "Vertiv Holdings Co",
+  "industry": "Electronic Components, Nec",
+  "sector": "Technology",
+  "sic": "3679",
+  "cik": "0001674101",
+  "portfolio": false,
+  "verified": true
+ },
+ "ASX": {
+  "name": "ASE Technology Holding Co., Ltd.",
+  "industry": "Semiconductors & Related Devices",
+  "sector": "Technology",
+  "sic": "3674",
+  "cik": "0001122411",
+  "portfolio": false,
+  "verified": true
+ },
+ "SU": {
+  "name": "SUNCOR ENERGY INC",
+  "industry": "Petroleum Refining",
+  "sector": "Energy",
+  "sic": "2911",
+  "cik": "0000311337",
+  "portfolio": false,
+  "verified": true
+ },
+ "NTES": {
+  "name": "NetEase, Inc.",
+  "industry": "Services-Prepackaged Software",
+  "sector": "Technology",
+  "sic": "7372",
+  "cik": "0001110646",
+  "portfolio": false,
+  "verified": true
+ },
+ "NOC": {
+  "name": "NORTHROP GRUMMAN CORP /DE/",
+  "industry": "Search, Detection, Navigation, Guidance, Aeronautical Sys",
+  "sector": "Industrials",
+  "sic": "3812",
+  "cik": "0001133421",
+  "portfolio": false,
+  "verified": true
+ },
+ "CI": {
+  "name": "Cigna Group",
+  "industry": "Hospital & Medical Service Plans",
+  "sector": "Financials",
+  "sic": "6324",
+  "cik": "0001739940",
+  "portfolio": false,
+  "verified": true
+ },
+ "CL": {
+  "name": "COLGATE PALMOLIVE CO",
+  "industry": "Perfumes, Cosmetics & Other Toilet Preparations",
+  "sector": "Materials",
+  "sic": "2844",
+  "cik": "0000021665",
+  "portfolio": false,
+  "verified": true
+ },
+ "RSG": {
+  "name": "REPUBLIC SERVICES, INC.",
+  "industry": "Refuse Systems",
+  "sector": "Utilities",
+  "sic": "4953",
+  "cik": "0001060391",
+  "portfolio": false,
+  "verified": true
+ },
+ "CNI": {
+  "name": "CANADIAN NATIONAL RAILWAY CO",
+  "industry": "Railroads, Line-Haul Operating",
+  "sector": "Industrials",
+  "sic": "4011",
+  "cik": "0000016868",
+  "portfolio": false,
+  "verified": true
+ },
+ "AMX": {
+  "name": "AMERICA MOVIL SAB DE CV/",
+  "industry": "Telephone Communications (No Radiotelephone)",
+  "sector": "Communication",
+  "sic": "4813",
+  "cik": "0001129137",
+  "portfolio": false,
+  "verified": true
+ },
+ "ROST": {
+  "name": "ROSS STORES, INC.",
+  "industry": "Retail-Family Clothing Stores",
+  "sector": "Consumer",
+  "sic": "5651",
+  "cik": "0000745732",
+  "portfolio": false,
+  "verified": true
+ },
+ "BCS": {
+  "name": "BARCLAYS PLC",
+  "industry": "Commercial Banks, Nec",
+  "sector": "Financials",
+  "sic": "6029",
+  "cik": "0000312069",
+  "portfolio": false,
+  "verified": true
+ },
+ "SLB": {
+  "name": "SLB LIMITED/NV",
+  "industry": "Oil & Gas Field Services, Nec",
+  "sector": "Energy",
+  "sic": "1389",
+  "cik": "0000087347",
+  "portfolio": false,
+  "verified": true
+ },
+ "DASH": {
+  "name": "DoorDash, Inc.",
+  "industry": "Services-Business Services, Nec",
+  "sector": "Industrials",
+  "sic": "7389",
+  "cik": "0001792789",
+  "portfolio": false,
+  "verified": true
+ },
+ "FDX": {
+  "name": "FEDEX CORP",
+  "industry": "Air Courier Services",
+  "sector": "Industrials",
+  "sic": "4513",
+  "cik": "0001048911",
+  "portfolio": false,
+  "verified": true
+ },
+ "NSC": {
+  "name": "NORFOLK SOUTHERN CORP",
+  "industry": "Railroads, Line-Haul Operating",
+  "sector": "Industrials",
+  "sic": "4011",
+  "cik": "0000702165",
+  "portfolio": false,
+  "verified": true
+ },
+ "MELI": {
+  "name": "MERCADOLIBRE INC",
+  "industry": "Services-Business Services, Nec",
+  "sector": "Industrials",
+  "sic": "7389",
+  "cik": "0001099590",
+  "portfolio": false,
+  "verified": true
+ },
+ "IFNNY": {
+  "name": "INFINEON TECHNOLOGIES AG",
+  "industry": "Semiconductors & Related Devices",
+  "sector": "Technology",
+  "sic": "3674",
+  "cik": "0001107457",
+  "portfolio": false,
+  "verified": true
+ },
+ "HOOD": {
+  "name": "Robinhood Markets, Inc.",
+  "industry": "Security Brokers, Dealers & Flotation Companies",
+  "sector": "Financials",
+  "sic": "6211",
+  "cik": "0001783879",
+  "portfolio": false,
+  "verified": true
+ },
+ "LYG": {
+  "name": "Lloyds Banking Group plc",
+  "industry": "Commercial Banks, Nec",
+  "sector": "Financials",
+  "sic": "6029",
+  "cik": "0001160106",
+  "portfolio": false,
+  "verified": true
+ },
+ "ORLY": {
+  "name": "O REILLY AUTOMOTIVE INC",
+  "industry": "Retail-Auto & Home Supply Stores",
+  "sector": "Consumer",
+  "sic": "5531",
+  "cik": "0000898173",
+  "portfolio": false,
+  "verified": true
+ },
+ "GM": {
+  "name": "General Motors Co",
+  "industry": "Motor Vehicles & Passenger Car Bodies",
+  "sector": "Consumer",
+  "sic": "3711",
+  "cik": "0001467858",
+  "portfolio": false,
+  "verified": true
+ },
+ "TGT": {
+  "name": "TARGET CORP",
+  "industry": "Retail-Variety Stores",
+  "sector": "Consumer",
+  "sic": "5331",
+  "cik": "0000027419",
+  "portfolio": false,
+  "verified": true
+ },
+ "BAESY": {
+  "name": "BAE SYSTEMS PLC /FI/",
+  "industry": "",
+  "sector": "Other",
+  "sic": "",
+  "cik": "0000895564",
+  "portfolio": false,
+  "verified": true
+ },
+ "MFC": {
+  "name": "MANULIFE FINANCIAL CORP",
+  "industry": "Life Insurance",
+  "sector": "Financials",
+  "sic": "6311",
+  "cik": "0001086888",
+  "portfolio": false,
+  "verified": true
+ },
+ "APO": {
+  "name": "Apollo Global Management, Inc.",
+  "industry": "Investment Advice",
+  "sector": "Financials",
+  "sic": "6282",
+  "cik": "0001858681",
+  "portfolio": false,
+  "verified": true
+ },
+ "KMI": {
+  "name": "KINDER MORGAN, INC.",
+  "industry": "Natural Gas Transmission",
+  "sector": "Utilities",
+  "sic": "4922",
+  "cik": "0001506307",
+  "portfolio": false,
+  "verified": true
+ },
+ "AJG": {
+  "name": "Arthur J. Gallagher & Co.",
+  "industry": "Insurance Agents, Brokers & Service",
+  "sector": "Financials",
+  "sic": "6411",
+  "cik": "0000354190",
+  "portfolio": false,
+  "verified": true
+ },
+ "RACE": {
+  "name": "Ferrari N.V.",
+  "industry": "Motor Vehicles & Passenger Car Bodies",
+  "sector": "Consumer",
+  "sic": "3711",
+  "cik": "0001648416",
+  "portfolio": false,
+  "verified": true
+ },
+ "DLR": {
+  "name": "DIGITAL REALTY TRUST, INC.",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Real estate",
+  "sic": "6798",
+  "cik": "0001297996",
+  "portfolio": false,
+  "verified": true
+ },
+ "HON": {
+  "name": "HONEYWELL INTERNATIONAL INC",
+  "industry": "Aircraft Engines & Engine Parts",
+  "sector": "Industrials",
+  "sic": "3724",
+  "cik": "0000773840",
+  "portfolio": false,
+  "verified": true
+ },
+ "AON": {
+  "name": "Aon plc",
+  "industry": "Insurance Agents, Brokers & Service",
+  "sector": "Financials",
+  "sic": "6411",
+  "cik": "0000315293",
+  "portfolio": false,
+  "verified": true
+ },
+ "URI": {
+  "name": "UNITED RENTALS, INC.",
+  "industry": "Services-Equipment Rental & Leasing, Nec",
+  "sector": "Industrials",
+  "sic": "7359",
+  "cik": "0001067701",
+  "portfolio": false,
+  "verified": true
+ },
+ "AEP": {
+  "name": "AMERICAN ELECTRIC POWER CO INC",
+  "industry": "Electric Services",
+  "sector": "Utilities",
+  "sic": "4911",
+  "cik": "0000004904",
+  "portfolio": false,
+  "verified": true
+ },
+ "MPWR": {
+  "name": "MONOLITHIC POWER SYSTEMS, INC.",
+  "industry": "Semiconductors & Related Devices",
+  "sector": "Technology",
+  "sic": "3674",
+  "cik": "0001280452",
+  "portfolio": false,
+  "verified": true
+ },
+ "APD": {
+  "name": "Air Products & Chemicals, Inc.",
+  "industry": "Industrial Inorganic Chemicals",
+  "sector": "Materials",
+  "sic": "2810",
+  "cik": "0000002969",
+  "portfolio": false,
+  "verified": true
+ },
+ "GWW": {
+  "name": "W.W. GRAINGER, INC.",
+  "industry": "Wholesale-Durable Goods",
+  "sector": "Consumer",
+  "sic": "5000",
+  "cik": "0000277135",
+  "portfolio": false,
+  "verified": true
+ },
+ "RELX": {
+  "name": "RELX PLC",
+  "industry": "Services-Business Services, Nec",
+  "sector": "Industrials",
+  "sic": "7389",
+  "cik": "0000929869",
+  "portfolio": false,
+  "verified": true
+ },
+ "DB": {
+  "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT",
+  "industry": "State Commercial Banks",
+  "sector": "Financials",
+  "sic": "6022",
+  "cik": "0001159508",
+  "portfolio": false,
+  "verified": true
+ },
+ "TAK": {
+  "name": "TAKEDA PHARMACEUTICAL CO LTD",
+  "industry": "Pharmaceutical Preparations",
+  "sector": "Health care",
+  "sic": "2834",
+  "cik": "0001395064",
+  "portfolio": false,
+  "verified": true
+ },
+ "ET": {
+  "name": "Energy Transfer LP",
+  "industry": "Natural Gas Transmission",
+  "sector": "Utilities",
+  "sic": "4922",
+  "cik": "0001276187",
+  "portfolio": false,
+  "verified": true
+ },
+ "NXPI": {
+  "name": "NXP Semiconductors N.V.",
+  "industry": "Semiconductors & Related Devices",
+  "sector": "Technology",
+  "sic": "3674",
+  "cik": "0001413447",
+  "portfolio": false,
+  "verified": true
+ },
+ "HPE": {
+  "name": "Hewlett Packard Enterprise Co",
+  "industry": "Computer & Office Equipment",
+  "sector": "Technology",
+  "sic": "3570",
+  "cik": "0001645590",
+  "portfolio": false,
+  "verified": true
+ },
+ "COR": {
+  "name": "Cencora, Inc.",
+  "industry": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
+  "sector": "Consumer",
+  "sic": "5122",
+  "cik": "0001140859",
+  "portfolio": false,
+  "verified": true
+ },
+ "CSLLY": {
+  "name": "CSL LTD",
+  "industry": "",
+  "sector": "Other",
+  "sic": "",
+  "cik": "0001274152",
+  "portfolio": false,
+  "verified": true
+ },
+ "DDOG": {
+  "name": "Datadog, Inc.",
+  "industry": "Services-Prepackaged Software",
+  "sector": "Technology",
+  "sic": "7372",
+  "cik": "0001561550",
+  "portfolio": false,
+  "verified": true
+ },
+ "TDG": {
+  "name": "TransDigm Group INC",
+  "industry": "Aircraft Parts & Auxiliary Equipment, Nec",
+  "sector": "Industrials",
+  "sic": "3728",
+  "cik": "0001260221",
+  "portfolio": false,
+  "verified": true
+ },
+ "ALL": {
+  "name": "ALLSTATE CORP",
+  "industry": "Fire, Marine & Casualty Insurance",
+  "sector": "Financials",
+  "sic": "6331",
+  "cik": "0000899051",
+  "portfolio": false,
+  "verified": true
+ },
+ "KMB": {
+  "name": "KIMBERLY CLARK CORP",
+  "industry": "Converted Paper & Paperboard Prods (No Contaners/Boxes)",
+  "sector": "Industrials",
+  "sic": "2670",
+  "cik": "0000055785",
+  "portfolio": false,
+  "verified": true
+ },
+ "CAH": {
+  "name": "CARDINAL HEALTH INC",
+  "industry": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
+  "sector": "Consumer",
+  "sic": "5122",
+  "cik": "0000721371",
+  "portfolio": false,
+  "verified": true
+ },
+ "MET": {
+  "name": "METLIFE INC",
+  "industry": "Life Insurance",
+  "sector": "Financials",
+  "sic": "6311",
+  "cik": "0001099219",
+  "portfolio": false,
+  "verified": true
+ },
+ "TRGP": {
+  "name": "Targa Resources Corp.",
+  "industry": "Natural Gas Transmission",
+  "sector": "Utilities",
+  "sic": "4922",
+  "cik": "0001389170",
+  "portfolio": false,
+  "verified": true
+ },
+ "BSX": {
+  "name": "BOSTON SCIENTIFIC CORP",
+  "industry": "Surgical & Medical Instruments & Apparatus",
+  "sector": "Health care",
+  "sic": "3841",
+  "cik": "0000885725",
+  "portfolio": false,
+  "verified": true
+ },
+ "FAST": {
+  "name": "FASTENAL CO",
+  "industry": "Retail-Building Materials, Hardware, Garden Supply",
+  "sector": "Consumer",
+  "sic": "5200",
+  "cik": "0000815556",
+  "portfolio": false,
+  "verified": true
+ },
+ "LNG": {
+  "name": "Cheniere Energy, Inc.",
+  "industry": "Natural Gas Distribution",
+  "sector": "Utilities",
+  "sic": "4924",
+  "cik": "0000003570",
+  "portfolio": false,
+  "verified": true
+ },
+ "AFL": {
+  "name": "AFLAC INC",
+  "industry": "Accident & Health Insurance",
+  "sector": "Financials",
+  "sic": "6321",
+  "cik": "0000004977",
+  "portfolio": false,
+  "verified": true
+ },
+ "CMI": {
+  "name": "CUMMINS INC",
+  "industry": "Engines & Turbines",
+  "sector": "Industrials",
+  "sic": "3510",
+  "cik": "0000026172",
+  "portfolio": false,
+  "verified": true
+ },
+ "CRH": {
+  "name": "CRH PUBLIC LTD CO",
+  "industry": "Cement, Hydraulic",
+  "sector": "Industrials",
+  "sic": "3241",
+  "cik": "0000849395",
+  "portfolio": false,
+  "verified": true
+ },
+ "TEL": {
+  "name": "TE Connectivity plc",
+  "industry": "Wholesale-Electronic Parts & Equipment, Nec",
+  "sector": "Consumer",
+  "sic": "5065",
+  "cik": "0001385157",
+  "portfolio": false,
+  "verified": true
+ },
+ "PSA": {
+  "name": "Public Storage",
+  "industry": "Real Estate Investment Trusts",
+  "sector": "Real estate",
+  "sic": "6798",
+  "cik": "0001393311",
+  "portfolio": false,
+  "verified": true
+ },
+ "NWG": {
+  "name": "NatWest Group plc",
+  "industry": "Commercial Banks, Nec",
+  "sector": "Financials",
+  "sic": "6029",
+  "cik": "0000844150",
+  "portfolio": false,
+  "verified": true
+ },
+ "B": {
+  "name": "BARRICK MINING CORP",
+  "industry": "Gold And Silver Ores",
+  "sector": "Materials",
+  "sic": "1040",
+  "cik": "0000756894",
+  "portfolio": false,
+  "verified": true
+ },
+ "ARGX": {
+  "name": "ARGENX SE",
+  "industry": "Biological Products, (No Diagnostic Substances)",
+  "sector": "Health care",
+  "sic": "2836",
+  "cik": "0001697862",
+  "portfolio": false,
+  "verified": true
+ },
+ "LSEGY": {
+  "name": "London Stock Exchange Group plc",
+  "industry": "",
+  "sector": "Other",
+  "sic": "",
+  "cik": "0001842726",
+  "portfolio": false,
+  "verified": true
+ },
+ "EW": {
+  "name": "Edwards Lifesciences Corp",
+  "industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
+  "sector": "Health care",
+  "sic": "3842",
+  "cik": "0001099800",
+  "portfolio": false,
+  "verified": true
+ },
+ "NDAQ": {
+  "name": "NASDAQ, INC.",
+  "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
+  "sector": "Financials",
+  "sic": "6200",
+  "cik": "0001120193",
+  "portfolio": false,
+  "verified": true
+ },
+ "WPM": {
+  "name": "Wheaton Precious Metals Corp.",
+  "industry": "Gold And Silver Ores",
+  "sector": "Materials",
+  "sic": "1040",
+  "cik": "0001323404",
+  "portfolio": false,
+  "verified": true
+ },
+ "IMO": {
+  "name": "IMPERIAL OIL LTD",
+  "industry": "Petroleum Refining",
+  "sector": "Energy",
+  "sic": "2911",
+  "cik": "0000049938",
+  "portfolio": false,
+  "verified": true
+ },
+ "BE": {
+  "name": "Bloom Energy Corp",
+  "industry": "Electrical Industrial Apparatus",
+  "sector": "Industrials",
+  "sic": "3620",
+  "cik": "0001664703",
+  "portfolio": false,
+  "verified": true
+ },
+ "TFC": {
+  "name": "TRUIST FINANCIAL CORP",
+  "industry": "National Commercial Banks",
+  "sector": "Financials",
+  "sic": "6021",
+  "cik": "0000092230",
+  "portfolio": false,
+  "verified": true
+ },
+ "D": {
+  "name": "DOMINION ENERGY, INC",
+  "industry": "Electric Services",
+  "sector": "Utilities",
+  "sic": "4911",
+  "cik": "0000715957",
+  "portfolio": false,
+  "verified": true
+ },
+ "GWLIF": {
+  "name": "GREAT-WEST LIFECO INC.",
+  "industry": "Life Insurance",
+  "sector": "Financials",
+  "sic": "6311",
+  "cik": "0000850918",
+  "portfolio": false,
+  "verified": true
+ },
+ "_default_portfolio": [
+  "AAPL",
+  "MSFT",
+  "NVDA",
+  "GOOGL",
+  "META",
+  "NFLX",
+  "DIS",
+  "AMZN",
+  "TSLA",
+  "NKE",
+  "MCD",
+  "SBUX",
+  "WMT",
+  "KO",
+  "PG",
+  "KHC",
+  "JNJ",
+  "PFE",
+  "UNH",
+  "JPM",
+  "GS",
+  "V",
+  "XOM",
+  "CVX",
+  "BA",
+  "CAT",
+  "DAL",
+  "NEE",
+  "AMT",
+  "LIN"
+ ]
+}

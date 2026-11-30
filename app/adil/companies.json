@@ -1,0 +1,160 @@
+{
+ "_note": "Short display names. Legal names, industries and sectors come from SEC EDGAR via data/<folder>/companies.json.",
+ "_start_portfolio": {
+  "edgar_20y": [
+   "AAPL",
+   "MSFT",
+   "NVDA",
+   "GOOGL",
+   "META",
+   "DIS",
+   "AMZN",
+   "TSLA",
+   "NKE",
+   "MCD",
+   "SBUX",
+   "WMT",
+   "KO",
+   "PG",
+   "KHC",
+   "JNJ",
+   "UNH",
+   "JPM",
+   "V",
+   "XOM",
+   "CVX",
+   "BA",
+   "NEE",
+   "AMT"
+  ],
+  "live": [
+   "AAPL",
+   "MSFT",
+   "NVDA",
+   "GOOGL",
+   "META",
+   "DIS",
+   "AMZN",
+   "TSLA",
+   "NKE",
+   "MCD",
+   "SBUX",
+   "WMT",
+   "KO",
+   "PG",
+   "KHC",
+   "JNJ",
+   "UNH",
+   "JPM",
+   "V",
+   "XOM",
+   "CVX",
+   "BA",
+   "NEE",
+   "AMT"
+  ]
+ },
+ "AAPL": {
+  "short": "Apple"
+ },
+ "MSFT": {
+  "short": "Microsoft"
+ },
+ "NVDA": {
+  "short": "Nvidia"
+ },
+ "GOOGL": {
+  "short": "Alphabet (Google)"
+ },
+ "META": {
+  "short": "Meta"
+ },
+ "NFLX": {
+  "short": "Netflix"
+ },
+ "DIS": {
+  "short": "Disney"
+ },
+ "AMZN": {
+  "short": "Amazon"
+ },
+ "TSLA": {
+  "short": "Tesla"
+ },
+ "NKE": {
+  "short": "Nike"
+ },
+ "MCD": {
+  "short": "McDonald's"
+ },
+ "SBUX": {
+  "short": "Starbucks"
+ },
+ "WMT": {
+  "short": "Walmart"
+ },
+ "KO": {
+  "short": "Coca-Cola"
+ },
+ "PG": {
+  "short": "Procter & Gamble"
+ },
+ "KHC": {
+  "short": "Kraft Heinz"
+ },
+ "JNJ": {
+  "short": "Johnson & Johnson"
+ },
+ "PFE": {
+  "short": "Pfizer"
+ },
+ "UNH": {
+  "short": "UnitedHealth"
+ },
+ "JPM": {
+  "short": "JPMorgan Chase"
+ },
+ "GS": {
+  "short": "Goldman Sachs"
+ },
+ "V": {
+  "short": "Visa"
+ },
+ "XOM": {
+  "short": "ExxonMobil"
+ },
+ "CVX": {
+  "short": "Chevron"
+ },
+ "BA": {
+  "short": "Boeing"
+ },
+ "CAT": {
+  "short": "Caterpillar"
+ },
+ "DAL": {
+  "short": "Delta Air Lines"
+ },
+ "NEE": {
+  "short": "NextEra Energy"
+ },
+ "AMT": {
+  "short": "American Tower"
+ },
+ "LIN": {
+  "short": "Linde"
+ },
+ "ADI": {
+  "name": "Analog Devices",
+  "sector": "Semiconductors",
+  "verified": false
+ },
+ "ADP": {
+  "name": "Automatic Data Processing",
+  "sector": "Business services",
+  "verified": false
+ },
+ "_demo_date": {
+  "edgar_20y": "2026-10-30"
+ }
+}

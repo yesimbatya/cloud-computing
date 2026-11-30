@@ -1,0 +1,62 @@
+docker :  Image 8k-impact-engine-tools Building 
+At C:\Academic\Year 3 HKUST\Semester 5\COMP4651 Cloud Computing\Project\run_extra_checks.ps1:24 char:64
++ ... he updated benchmark" { docker compose --profile tools build tools })
++                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Image 8k-impact-engine-tools Building :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+#1 [internal] load local bake definitions
+#1 reading from stdin 649B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 816B 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.13-slim-trixie
+#3 DONE 2.5s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 105B done
+#4 DONE 0.0s
+
+#5 [1/7] FROM docker.io/library/python:3.13-slim-trixie@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+#5 resolve docker.io/library/python:3.13-slim-trixie@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 16.95kB 0.0s done
+#6 DONE 0.0s
+
+#7 [5/7] RUN pip install --no-cache-dir -r requirements.txt
+#7 CACHED
+
+#8 [4/7] COPY requirements.txt .
+#8 CACHED
+
+#9 [2/7] RUN apt-get update     && apt-get install -y --no-install-recommends openjdk-21-jre-headless curl     && rm -rf /var/lib/apt/lists/*
+#9 CACHED
+
+#10 [3/7] WORKDIR /app
+#10 CACHED
+
+#11 [6/7] RUN SPARK_LOCAL_IP=127.0.0.1 python -c "from pyspark.sql import SparkSession as S; S.builder.master('local[1]').config('spark.jars.packages','org.apache.spark:spark-sql-kafka-0-10_2.13:4.3.0').getOrCreate().stop()"
+#11 CACHED
+
+#12 [7/7] COPY . .
+#12 DONE 0.0s
+
+#13 exporting to image
+#13 exporting layers
+#13 exporting layers 0.3s done
+#13 exporting manifest sha256:7d7f73ab17c72bd18b16382689bcfce7808f7410d66744af8cd2d5a1cf10cbfb 0.0s done
+#13 exporting config sha256:624494da8bae485a50b1963dd53421f1cbc9154f01d04159e4e0f97d8e3b7548 0.0s done
+#13 exporting attestation manifest sha256:99b60ec39bc6392ca8005e11534f2265b6f844fb713bf3b3c37e39290624ccae 0.0s done
+#13 exporting manifest list sha256:4f2f785b7bf2c82a97281722ccb3e251d2187cc7b6a832feb60564bdc796595e 0.0s done
+#13 naming to docker.io/library/8k-impact-engine-tools:latest done
+#13 unpacking to docker.io/library/8k-impact-engine-tools:latest 0.1s done
+#13 DONE 0.5s
+
+#14 resolving provenance for metadata file
+#14 DONE 0.0s
+ Image 8k-impact-engine-tools Built 

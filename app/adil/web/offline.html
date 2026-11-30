@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>8-K Impact Engine · offline copy</title>
+<meta name="description" content="How the stock market reacted to SEC 8-K filings: an offline copy of the 8-K Impact Engine dashboard.">
+<style>/*CHARTS_CSS*/</style><style>/*APP_CSS*/</style></head>
+<body class="ie">
+<div class="app">
+<aside>
+ <div class="logo"><b>8-K</b>Impact Engine</div>
+ <nav class="main" id="nav">
+  <button data-act="search"><!--I:magnifying-glass-->Search<kbd>/</kbd></button>
+  <button data-act="briefing"><!--I:sun-horizon-->Briefing</button>
+  <button data-r="overview"><!--I:squares-four-->Overview</button>
+  <button data-r="portfolio"><!--I:list-bullets-->Portfolio</button>
+  <button data-r="events"><!--I:diamond-->Event types</button>
+ </nav>
+ <div class="side-label">Your companies · <span id="cocount"></span></div>
+ <div class="sortseg" id="sortseg"><button data-sort="recent">Newest</button><button data-sort="move">Biggest move</button><button data-sort="az">A–Z</button></div>
+ <div class="co-list" id="colist"></div>
+ <div class="foot"><!--LABEL--><br>Offline copy: no server needed. Statistics use only filings whose one-month window had finished by the data date.</div>
+</aside>
+<main id="main"></main>
+</div>
+<script>window.V=/*VIEW*/;window.ICONS=/*ICONS*/;</script>
+<script>/*CHARTS_JS*/</script>
+<script>/*APP_JS*/</script>
+</body></html>

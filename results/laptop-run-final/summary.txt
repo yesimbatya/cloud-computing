@@ -1,0 +1,11 @@
+Final laptop check started 2026-11-29T13:43:29
+stop old stack : exit 0, 6 s
+docker build no cache : exit 0, 257 s
+start stack : exit 0, 12 s
+tests in docker : exit 0, 223 s
+batch real : exit 0, 41 s
+robustness : exit 0, 4 s
+dashboard health : exit 0, 10 s
+live path through kafka : exit 0, 28 s
+clear alerts for the dashboard : exit 0, 0 s
+Final laptop check finished 2026-11-29T13:53:11

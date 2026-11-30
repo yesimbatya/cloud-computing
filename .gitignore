@@ -1,0 +1,16 @@
+__pycache__/
+.pytest_cache/
+.env
+spark-warehouse/
+metastore_db/
+derby.log
+node_modules/
+*.zip
+
+data/*
+!data/.gitkeep
+!data/edgar_20y/
+!data/sample/
+data/edgar_20y/_cache/
+data/sample/_cache/
+data/_edgar_cache/

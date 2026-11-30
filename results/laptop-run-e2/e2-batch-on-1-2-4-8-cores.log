@@ -1,0 +1,56 @@
+docker :  Container 8k-impact-engine-postgres-1 Running 
+At C:\Academic\Year 3 HKUST\Semester 5\COMP4651 Cloud Computing\Project\run_e2_and_kills.ps1:32 char:5
++     docker compose run --rm tools python -m bench.batch --data data/e ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container 8k-i...gres-1 Running :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container 8k-impact-engine-postgres-1 Waiting 
+ Container 8k-impact-engine-postgres-1 Healthy 
+ Container 8k-impact-engine-tools-run-fbc6a7764668 Creating 
+ Container 8k-impact-engine-tools-run-fbc6a7764668 Created 
+1y-pandas-1c-1p-r0 {'seconds': 5.57223593100025, 'peak_tree_rss_mb': 169.85546875, 'tree_cpu_seconds': 6.8999999999999995, 'cpu_equivalents': 1.2382820981453684, 'exit_code': 0}
+1y-spark-1c-16p-r0 {'seconds': 29.401144798000132, 'peak_tree_rss_mb': 1158.84375, 'tree_cpu_seconds': 51.410000000000004, 'cpu_equivalents': 1.7485713686732673, 'exit_code': 0}
+1y-spark-2c-16p-r0 {'seconds': 21.020805139000004, 'peak_tree_rss_mb': 1277.2109375, 'tree_cpu_seconds': 51.88, 'cpu_equivalents': 2.46803106051094, 'exit_code': 0}
+1y-spark-4c-16p-r0 {'seconds': 19.87452548500005, 'peak_tree_rss_mb': 1530.0390625, 'tree_cpu_seconds': 58.970000000000006, 'cpu_equivalents': 2.9671148649313204, 'exit_code': 0}
+1y-spark-8c-16p-r0 {'seconds': 18.325171516999944, 'peak_tree_rss_mb': 2008.375, 'tree_cpu_seconds': 62.9, 'cpu_equivalents': 3.4324371775537683, 'exit_code': 0}
+1y-pandas-1c-1p-r1 {'seconds': 3.8052707759998157, 'peak_tree_rss_mb': 178.03125, 'tree_cpu_seconds': 5.300000000000001, 'cpu_equivalents': 1.3928049571209429, 'exit_code': 0}
+1y-spark-1c-16p-r1 {'seconds': 24.934510197000236, 'peak_tree_rss_mb': 1149.10546875, 'tree_cpu_seconds': 46.22, 'cpu_equivalents': 1.8536558221849704, 'exit_code': 0}
+1y-spark-2c-16p-r1 {'seconds': 19.594644156999493, 'peak_tree_rss_mb': 1248.66015625, 'tree_cpu_seconds': 46.290000000000006, 'cpu_equivalents': 2.3623802315116063, 'exit_code': 0}
+1y-spark-4c-16p-r1 {'seconds': 17.493318390999775, 'peak_tree_rss_mb': 1559.3125, 'tree_cpu_seconds': 50.830000000000005, 'cpu_equivalents': 2.9056808356127437, 'exit_code': 0}
+1y-spark-8c-16p-r1 {'seconds': 21.26219336199938, 'peak_tree_rss_mb': 2007.671875, 'tree_cpu_seconds': 71.83, 'cpu_equivalents': 3.378296809602784, 'exit_code': 0}
+1y-pandas-1c-1p-r2 {'seconds': 5.539582843999597, 'peak_tree_rss_mb': 178.3046875, 'tree_cpu_seconds': 6.949999999999999, 'cpu_equivalents': 1.2546071059354493, 'exit_code': 0}
+1y-spark-1c-16p-r2 {'seconds': 36.640711359000306, 'peak_tree_rss_mb': 1117.1171875, 'tree_cpu_seconds': 59.480000000000004, 'cpu_equivalents': 1.6233309287372646, 'exit_code': 0}
+1y-spark-2c-16p-r2 {'seconds': 26.66321606099973, 'peak_tree_rss_mb': 1238.4765625, 'tree_cpu_seconds': 63.199999999999996, 'cpu_equivalents': 2.3703067122665145, 'exit_code': 0}
+1y-spark-4c-16p-r2 {'seconds': 25.890556939000817, 'peak_tree_rss_mb': 1545.06640625, 'tree_cpu_seconds': 72.21, 'cpu_equivalents': 2.789047766339273, 'exit_code': 0}
+1y-spark-8c-16p-r2 {'seconds': 20.682687852000527, 'peak_tree_rss_mb': 2061.5859375, 'tree_cpu_seconds': 67.46000000000001, 'cpu_equivalents': 3.261665044829991, 'exit_code': 0}
+5y-pandas-1c-1p-r0 {'seconds': 9.271479537000232, 'peak_tree_rss_mb': 242.0234375, 'tree_cpu_seconds': 10.84, 'cpu_equivalents': 1.1691769319815875, 'exit_code': 0}
+5y-spark-1c-16p-r0 {'seconds': 24.95098315500036, 'peak_tree_rss_mb': 1146.15625, 'tree_cpu_seconds': 43.88, 'cpu_equivalents': 1.7586481353223202, 'exit_code': 0}
+5y-spark-2c-16p-r0 {'seconds': 29.906467432999307, 'peak_tree_rss_mb': 1264.51953125, 'tree_cpu_seconds': 70.33999999999999, 'cpu_equivalents': 2.351999618730818, 'exit_code': 0}
+5y-spark-4c-16p-r0 {'seconds': 20.30944197199915, 'peak_tree_rss_mb': 1600.94140625, 'tree_cpu_seconds': 58.199999999999996, 'cpu_equivalents': 2.865662192011035, 'exit_code': 0}
+5y-spark-8c-16p-r0 {'seconds': 14.51653874099975, 'peak_tree_rss_mb': 2026.578125, 'tree_cpu_seconds': 60.94, 'cpu_equivalents': 4.197970403777056, 'exit_code': 0}
+5y-pandas-1c-1p-r1 {'seconds': 8.71205244399971, 'peak_tree_rss_mb': 233.09765625, 'tree_cpu_seconds': 10.17, 'cpu_equivalents': 1.1673483447639745, 'exit_code': 0}
+5y-spark-1c-16p-r1 {'seconds': 24.644543503999557, 'peak_tree_rss_mb': 1123.88671875, 'tree_cpu_seconds': 42.35, 'cpu_equivalents': 1.7184331287421506, 'exit_code': 0}
+5y-spark-2c-16p-r1 {'seconds': 18.181439308000336, 'peak_tree_rss_mb': 1290.40625, 'tree_cpu_seconds': 44.11, 'cpu_equivalents': 2.4261005552288912, 'exit_code': 0}
+5y-spark-4c-16p-r1 {'seconds': 15.876245395000296, 'peak_tree_rss_mb': 1589.484375, 'tree_cpu_seconds': 51.29, 'cpu_equivalents': 3.230612699911536, 'exit_code': 0}
+5y-spark-8c-16p-r1 {'seconds': 14.508938242000113, 'peak_tree_rss_mb': 2032.3671875, 'tree_cpu_seconds': 58.38999999999999, 'cpu_equivalents': 4.024415779162536, 'exit_code': 0}
+5y-pandas-1c-1p-r2 {'seconds': 10.200299987000108, 'peak_tree_rss_mb': 238.51953125, 'tree_cpu_seconds': 11.67, 'cpu_equivalents': 1.1440839989875757, 'exit_code': 0}
+5y-spark-1c-16p-r2 {'seconds': 25.252097806000165, 'peak_tree_rss_mb': 1144.08203125, 'tree_cpu_seconds': 43.95, 'cpu_equivalents': 1.7404494603833278, 'exit_code': 0}
+5y-spark-2c-16p-r2 {'seconds': 18.921779654999227, 'peak_tree_rss_mb': 1349.23828125, 'tree_cpu_seconds': 45.660000000000004, 'cpu_equivalents': 2.4130922583667442, 'exit_code': 0}
+5y-spark-4c-16p-r2 {'seconds': 16.840083202999267, 'peak_tree_rss_mb': 1610.64453125, 'tree_cpu_seconds': 51.629999999999995, 'cpu_equivalents': 3.0658993413289397, 'exit_code': 0}
+5y-spark-8c-16p-r2 {'seconds': 15.446500287000163, 'peak_tree_rss_mb': 2061.44140625, 'tree_cpu_seconds': 64.44, 'cpu_equivalents': 4.171818781127591, 'exit_code': 0}
+20y-pandas-1c-1p-r0 {'seconds': 27.836656770000445, 'peak_tree_rss_mb': 371.11328125, 'tree_cpu_seconds': 29.44, 'cpu_equivalents': 1.0575982684719336, 'exit_code': 0}
+20y-spark-1c-16p-r0 {'seconds': 47.97067078799955, 'peak_tree_rss_mb': 1221.18359375, 'tree_cpu_seconds': 67.92, 'cpu_equivalents': 1.4158651293446374, 'exit_code': 0}
+20y-spark-2c-16p-r0 {'seconds': 29.51401485000042, 'peak_tree_rss_mb': 1397.375, 'tree_cpu_seconds': 68.09, 'cpu_equivalents': 2.3070395656455065, 'exit_code': 0}
+20y-spark-4c-16p-r0 {'seconds': 21.92564674999994, 'peak_tree_rss_mb': 1688.0625, 'tree_cpu_seconds': 73.57, 'cpu_equivalents': 3.3554312371652246, 'exit_code': 0}
+20y-spark-8c-16p-r0 {'seconds': 18.54601357899992, 'peak_tree_rss_mb': 2235.4296875, 'tree_cpu_seconds': 90.57, 'cpu_equivalents': 4.883529261649765, 'exit_code': 0}
+20y-pandas-1c-1p-r1 {'seconds': 27.802082590000282, 'peak_tree_rss_mb': 381.65625, 'tree_cpu_seconds': 29.41, 'cpu_equivalents': 1.0578344231873495, 'exit_code': 0}
+20y-spark-1c-16p-r1 {'seconds': 44.130628574000184, 'peak_tree_rss_mb': 1173.73046875, 'tree_cpu_seconds': 61.78, 'cpu_equivalents': 1.3999347391212562, 'exit_code': 0}
+20y-spark-2c-16p-r1 {'seconds': 28.237409887000467, 'peak_tree_rss_mb': 1407.2890625, 'tree_cpu_seconds': 65.06, 'cpu_equivalents': 2.304035683880177, 'exit_code': 0}
+20y-spark-4c-16p-r1 {'seconds': 21.529485894999198, 'peak_tree_rss_mb': 1687.6328125, 'tree_cpu_seconds': 72.3, 'cpu_equivalents': 3.3581851583735967, 'exit_code': 0}
+20y-spark-8c-16p-r1 {'seconds': 18.312051404999693, 'peak_tree_rss_mb': 2261.67578125, 'tree_cpu_seconds': 88.72, 'cpu_equivalents': 4.844896840764493, 'exit_code': 0}
+20y-pandas-1c-1p-r2 {'seconds': 27.603942218000157, 'peak_tree_rss_mb': 376.81640625, 'tree_cpu_seconds': 29.07, 'cpu_equivalents': 1.0531104496025154, 'exit_code': 0}
+20y-spark-1c-16p-r2 {'seconds': 43.42251400800069, 'peak_tree_rss_mb': 1138.5078125, 'tree_cpu_seconds': 60.93, 'cpu_equivalents': 1.4031891379843535, 'exit_code': 0}
+20y-spark-2c-16p-r2 {'seconds': 30.08708475399999, 'peak_tree_rss_mb': 1340.7734375, 'tree_cpu_seconds': 68.42, 'cpu_equivalents': 2.274065452316837, 'exit_code': 0}
+20y-spark-4c-16p-r2 {'seconds': 26.161218205000296, 'peak_tree_rss_mb': 1681.890625, 'tree_cpu_seconds': 84.6, 'cpu_equivalents': 3.233794364508227, 'exit_code': 0}
+20y-spark-8c-16p-r2 {'seconds': 22.907433041999866, 'peak_tree_rss_mb': 2269.875, 'tree_cpu_seconds': 112.39, 'cpu_equivalents': 4.9062677513424315, 'exit_code': 0}

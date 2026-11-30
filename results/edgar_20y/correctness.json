@@ -1,0 +1,22 @@
+{
+  "data": "data/edgar_20y",
+  "checked_at": "2026-11-28T10:19:49+00:00",
+  "rows_pandas": 233145,
+  "rows_spark": 233145,
+  "rows_matched": 233145,
+  "status_counts": {
+    "complete": 229761,
+    "dropped": 2907,
+    "pending": 477
+  },
+  "status_identical": true,
+  "max_abs_car_difference": 0.0,
+  "stats_rows_pandas": 81,
+  "stats_rows_spark": 81,
+  "stats_n_identical": true,
+  "stats_max_abs_mean_difference": 1.734723475976807e-18,
+  "seconds_pandas": 50.5,
+  "seconds_spark": 49.4,
+  "spark_cores": 2,
+  "all_rows_match": true
+}

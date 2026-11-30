@@ -1,0 +1,7 @@
+E2 and kill test started 2026-11-29T14:29:35
+rebuild tools image : exit 0, 5 s
+start postgres and kafka : exit 0, 5 s
+E2 batch on 1 2 4 8 cores : exit 0, 1021 s
+restart test with 10 kills : exit 0, 170 s
+restart the dashboard : exit 0, 2 s
+E2 and kill test finished 2026-11-29T14:49:38

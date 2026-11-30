@@ -1,0 +1,7 @@
+Extra Kafka checks started 2026-11-29T14:04:48
+rebuild tools image with the updated benchmark : exit 0, 4 s
+start postgres and kafka : exit 0, 4 s
+sustained 1000 per second : exit 0, 91 s
+duplicate test : exit 0, 53 s
+restart the dashboard stream : exit 0, 2 s
+Extra Kafka checks finished 2026-11-29T14:07:23
